@@ -93,8 +93,8 @@ def validate_code(codes):
     if op == 4:
       i += 1
     elif op == 5:
-      numd = (c["value"] + 5) // 6
-      if i + numd >= len(codes):
+      numd = (c["value"] + 2) // 3
+      if i + numd > len(codes):
         return BAD_LEN
       i += numd
 
