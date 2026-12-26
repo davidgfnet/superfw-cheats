@@ -26,19 +26,19 @@
       "code": "42000380+6363 00000030+0002"
     },
     {
-      "title": "Max attack (Requires equipping/removing an item on each character to take effect)",
+      "title": "Max attack (re-equip an item to apply)",
       "code": "42000518+270F 00000004+014C"
     },
     {
-      "title": "Max Defense (Requires equipping/removing an item on each character to take effect)",
+      "title": "Max defense (re-equip an item to apply)",
       "code": "4200051A+270F 00000004+014C"
     },
     {
-      "title": "Max Agility (Requires equipping/removing an item on each character to take effect)",
+      "title": "Max agility (re-equip an item to apply)",
       "code": "4200051C+270F 00000004+014C"
     },
     {
-      "title": "Max Luck (Requires equipping/removing an item on each character to take effect)",
+      "title": "Max luck (re-equip an item to apply)",
       "code": "3200051E+0080 3200066A+0080 320007B6+0080 32000902+0080 32000A4E+0080 32000B9A+0080 32000CE6+0080"
     },
     {
@@ -58,7 +58,7 @@
       "code": "32000257+00FF"
     },
     {
-      "title": "Always have two turns in battle (Only works after gaining access to Djinn)",
+      "title": "Always have two turns in battle (needs Djinn)",
       "code": "32000644+0004 32000790+0004 320008DC+0004 32000A28+0004"
     },
     {

@@ -10,7 +10,7 @@
       "code": "82013270+FFFF"
     },
     {
-      "title": "Hella KI",
+      "title": "Lots of Ki",
       "code": "82013278+FFFF"
     },
     {
@@ -30,7 +30,7 @@
       "code": "8300004C+0729"
     },
     {
-      "title": "Walk through walls (Press L and the direction you want to go)",
+      "title": "Press L+direction to walk through walls",
       "code": "74000130+01BF E30007C2+FFEF 74000130+017F E30007C2+0010 74000130+01DF E30007C0+FFEF 74000130+01EF E30007C0+0010"
     }
   ]

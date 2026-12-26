@@ -22,7 +22,7 @@
       "code": "32003C4C+00FF"
     },
     {
-      "title": "Walk thru walls",
+      "title": "Walk through walls",
       "code": "74000130+03BF E3003E9C+FF40 74000130+037F E3003EA4+00B0 74000130+03DF E3003E98+FF40 74000130+03EF E3003EA0+00B0"
     },
     {

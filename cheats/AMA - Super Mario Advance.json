@@ -10,11 +10,11 @@
       "code": "33001C76+003F"
     },
     {
-      "title": "Invinc.ON Select+L",
+      "title": "Press Select+L for invincibility on",
       "code": "74000130+01FB 82003500+0001 72003500+0001 83001C88+0410"
     },
     {
-      "title": "Invinc.OFF Select+R",
+      "title": "Press Select+R for invincibility off",
       "code": "74000130+02FB 82003500+0000 72003500+0000 83001C88+0400"
     },
     {

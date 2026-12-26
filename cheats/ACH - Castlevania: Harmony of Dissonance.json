@@ -27,7 +27,7 @@
       "code": "32000404+0000 3200001B+0000"
     },
     {
-      "title": "Rare ghost always appears in clock tower B (Hold L when entering room)",
+      "title": "Hold L entering clock tower B for rare ghost",
       "code": "D0000020+0200 32000F22+0001"
     },
     {

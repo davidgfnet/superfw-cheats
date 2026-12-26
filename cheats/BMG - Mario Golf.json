@@ -48,7 +48,7 @@
       "code": "320009D6+0063"
     },
     {
-      "title": "Wireless adaptor option in multiplayer menu/club Exchange Menu (L & R)",
+      "title": "Press L+R for wireless adapter option (multiplayer/club menu)",
       "code": "720083A0+2003 74000130+00FF 330038C8+0002"
     }
   ]
