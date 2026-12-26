@@ -51,10 +51,6 @@
       "code": "83000558+7F09"
     },
     {
-      "title": "Have all Chaos Emeralds",
-      "code": "83000562+FFFF"
-    },
-    {
       "title": "Have all 9 keys",
       "code": "43000552+0909 00000004+0002"
     },
@@ -63,16 +59,12 @@
       "code": "83004120+000B"
     },
     {
-      "title": "Always get a Chaos Emerald",
-      "code": "43004866+0000 00000007+08EC"
-    },
-    {
       "title": "Have all Chaos found",
       "code": "43000544+03FF 00000007+0002"
     },
     {
       "title": "Have all Chaos Emeralds",
-      "code": "83000562+047F"
+      "code": "23000562+047F"
     },
     {
       "title": "Mega jump",
