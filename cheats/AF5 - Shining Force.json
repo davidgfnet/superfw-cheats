@@ -1,0 +1,41 @@
+{
+  "filename": "Shining Force - Resurrection of the Dark Dragon.gba",
+  "game-codes": [
+    "AF5E-00",
+    "AF5P-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP (all)",
+      "code": "420002C0+0063 00000028+0148"
+    },
+    {
+      "title": "Max HP (all)",
+      "code": "420002C4+0063 00000028+0148"
+    },
+    {
+      "title": "Infinite MP (all)",
+      "code": "420002C8+0063 00000028+0148"
+    },
+    {
+      "title": "Max attack (all)",
+      "code": "42000274+0063 00000028+0148"
+    },
+    {
+      "title": "Max defense (all)",
+      "code": "42000278+0063 00000028+0148"
+    },
+    {
+      "title": "Max agility (all)",
+      "code": "4200027C+0063 00000028+0148"
+    },
+    {
+      "title": "Max movement (all)",
+      "code": "42000280+003F 00000028+0148"
+    },
+    {
+      "title": "Max magic resistance (all)",
+      "code": "42000288+0063 00000028+0148"
+    }
+  ]
+}

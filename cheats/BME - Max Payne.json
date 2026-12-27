@@ -1,0 +1,16 @@
+{
+  "filename": "Max Payne.gba",
+  "game-codes": [
+    "BMEE-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite painkillers",
+      "code": "32000034+0009"
+    },
+    {
+      "title": "Unlock DOA & New York Minute modes",
+      "code": "32000030+001F"
+    }
+  ]
+}

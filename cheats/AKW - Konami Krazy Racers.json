@@ -1,0 +1,25 @@
+{
+  "filename": "Konami Krazy Racers.gba",
+  "game-codes": [
+    "AKWE-00",
+    "AKWP-00"
+  ],
+  "codes": [
+    {
+      "title": "Max coins (P1)",
+      "code": "8201BFC2+03E7"
+    },
+    {
+      "title": "Max money in shop",
+      "code": "8201BE68+03E7"
+    },
+    {
+      "title": "Always have red missile",
+      "code": "830001B4+7003"
+    },
+    {
+      "title": "Always max weapon power",
+      "code": "330001B6+0003"
+    }
+  ]
+}

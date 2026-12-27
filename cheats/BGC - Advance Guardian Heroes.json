@@ -1,0 +1,33 @@
+{
+  "filename": "Advance Guardian Heroes.gba",
+  "game-codes": [
+    "BGCE-00",
+    "BGCP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP",
+      "code": "8201509E+03E7"
+    },
+    {
+      "title": "Infinite MP",
+      "code": "820150A0+03E7"
+    },
+    {
+      "title": "Infinite anger gauge",
+      "code": "820150A2+0064"
+    },
+    {
+      "title": "Max points",
+      "code": "820150E4+423F 820150E6+000F"
+    },
+    {
+      "title": "Max stats",
+      "code": "8201514A+FFFF 8201514C+FFFF 8201514E+FFFF 82015150+00FF"
+    },
+    {
+      "title": "Unlock all characters",
+      "code": "420001CC+0101 0000000B+0002"
+    }
+  ]
+}

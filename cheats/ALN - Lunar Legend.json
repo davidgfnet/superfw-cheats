@@ -1,0 +1,21 @@
+{
+  "filename": "Lunar Legend.gba",
+  "game-codes": [
+    "ALNE-00",
+    "ALNJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP (all)",
+      "code": "43004AC2+03E7 00000008+0040 43004AD2+03E7 00000008+0040"
+    },
+    {
+      "title": "Infinite MP (all)",
+      "code": "43004AC4+03E7 00000008+0040 43004AD4+03E7 00000008+0040"
+    },
+    {
+      "title": "Max Sil (money)",
+      "code": "83002C38+423F 83002C3A+000F"
+    }
+  ]
+}

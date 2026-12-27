@@ -1,0 +1,34 @@
+{
+  "filename": "Tekken Advance.gba",
+  "game-codes": [
+    "ATKE-00",
+    "ATKP-00",
+    "ATKJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite time",
+      "code": "83002442+0E10"
+    },
+    {
+      "title": "Low overall time",
+      "code": "83002414+0000"
+    },
+    {
+      "title": "Infinite health (P1)",
+      "code": "830047A2+008C"
+    },
+    {
+      "title": "Infinite health (P2)",
+      "code": "83005852+008C"
+    },
+    {
+      "title": "No health (P1)",
+      "code": "830047A2+0000"
+    },
+    {
+      "title": "No health (P2)",
+      "code": "83005852+0000"
+    }
+  ]
+}
