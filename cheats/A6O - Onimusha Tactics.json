@@ -13,6 +13,14 @@
     {
       "title": "Start battles with 100 exp (all)",
       "code": "8200027A+0064 820002BE+0064 820004DE+0064 82000522+0064 82000566+0064 8200049A+0064"
+    },
+    {
+      "title": "Infinite turns (all)",
+      "code": "43002F1C+0000 0000000A+00EC"
+    },
+    {
+      "title": "Infinite creation gems",
+      "code": "430056AA+6363 00000005+0002"
     }
   ]
 }

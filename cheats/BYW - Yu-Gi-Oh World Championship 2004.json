@@ -14,6 +14,30 @@
       "code": "7201D378+1F40 8201D378+0FA0"
     },
     {
+      "title": "Press Select+Up for instant win",
+      "code": "74000130+03BB 8201D378+0000"
+    },
+    {
+      "title": "Press Select+Down to draw again",
+      "code": "74000130+037B 320154F0+0003"
+    },
+    {
+      "title": "Press Select+Right to access booster menu",
+      "code": "74000130+03EB 320154F0+0009 74000130+03EB 330046F0+0042"
+    },
+    {
+      "title": "Direct attacks deal 50,000",
+      "code": "8201AC1E+C350"
+    },
+    {
+      "title": "Take no direct damage",
+      "code": "8201AC12+0000"
+    },
+    {
+      "title": "Free ritual",
+      "code": "3201AA45+0000"
+    },
+    {
       "title": "Have all cards (enable after starting a game)",
       "code": "42010016+0303 0000023A+0002"
     },

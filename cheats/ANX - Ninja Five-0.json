@@ -14,8 +14,16 @@
       "code": "33001F24+0050"
     },
     {
+      "title": "Have keys",
+      "code": "33001F78+000F"
+    },
+    {
       "title": "Press A for moon jump",
       "code": "D0000020+0001 83000DCC+027A"
+    },
+    {
+      "title": "Press Select+L to skip stage",
+      "code": "74000130+01FB 33003D46+0008 74000130+01FB 33004754+000C"
     },
     {
       "title": "Unlock Time Trial",

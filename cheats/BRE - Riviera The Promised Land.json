@@ -39,8 +39,20 @@
       "code": "320028F6+0000"
     },
     {
+      "title": "Unlock CG collection",
+      "code": "42008570+FFFF 00000003+0002"
+    },
+    {
+      "title": "Unlock item manual",
+      "code": "42008534+FFFF 0000000F+0002"
+    },
+    {
       "title": "Unlock face collection",
       "code": "420084D8+FFFF 00000012+0002"
+    },
+    {
+      "title": "Unlock voice collection",
+      "code": "420086CC+FFFF 0000000B+0002"
     }
   ]
 }

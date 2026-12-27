@@ -59,6 +59,18 @@
     {
       "title": "FF1: Have all armor (enable after starting)",
       "code": "42003CEC+0103 01000046+0004 42003CEE+0063 00000046+0004"
+    },
+    {
+      "title": "FF1: Complete bestiary",
+      "code": "42003E28+80FF 000000C3+0002"
+    },
+    {
+      "title": "FF2: No random battles",
+      "code": "32003D17+0000"
+    },
+    {
+      "title": "FF2: Complete bestiary",
+      "code": "4200376C+80FF 000000A9+0002"
     }
   ]
 }

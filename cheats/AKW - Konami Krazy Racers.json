@@ -24,6 +24,14 @@
     {
       "title": "Always 1st place",
       "code": "330001B8+0000"
+    },
+    {
+      "title": "All license tests complete",
+      "code": "3201BDBA+00FF"
+    },
+    {
+      "title": "Have all rumors",
+      "code": "8201BDBC+FFFF"
     }
   ]
 }

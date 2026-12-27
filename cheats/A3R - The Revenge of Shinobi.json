@@ -20,6 +20,14 @@
     {
       "title": "Have all spirit magic",
       "code": "8200006E+0101 82000070+0101 32000072+0001"
+    },
+    {
+      "title": "Have key",
+      "code": "33000014+0001"
+    },
+    {
+      "title": "Gate open",
+      "code": "33000018+0001"
     }
   ]
 }

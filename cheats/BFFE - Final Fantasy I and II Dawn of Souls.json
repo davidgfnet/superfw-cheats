@@ -37,6 +37,14 @@
       "code": "42002998+0103 01000046+0004 4200299A+0063 00000046+0004"
     },
     {
+      "title": "FF1: Complete bestiary",
+      "code": "42002AD4+80FF 000000C3+0002"
+    },
+    {
+      "title": "FF2: No random battles",
+      "code": "320029C3+0000"
+    },
+    {
       "title": "FF2: Max gil",
       "code": "82002134+423F 82002136+000F"
     },
@@ -59,6 +67,10 @@
     {
       "title": "FF2: Have all items & equipment",
       "code": "42002140+0201 02020061+0002 42002202+6363 00000061+0002"
+    },
+    {
+      "title": "FF2: Complete bestiary",
+      "code": "42002418+80FF 000000A9+0002"
     }
   ]
 }

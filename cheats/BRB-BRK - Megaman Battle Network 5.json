@@ -10,6 +10,10 @@
   ],
   "codes": [
     {
+      "title": "Infinite HP (in battle)",
+      "code": "8203B224+270F"
+    },
+    {
       "title": "Max zenny",
       "code": "82000180+0000 82000182+0000 8200299C+423F 8200299E+000F 820060CC+423F 820060CE+000F"
     },
@@ -22,6 +26,10 @@
       "code": "82035700+4000"
     },
     {
+      "title": "Quick charge",
+      "code": "320340AB+0064"
+    },
+    {
       "title": "99MB regular memory",
       "code": "320052B1+0063"
     },
@@ -32,6 +40,26 @@
     {
       "title": "Allow 30 giga chips in folder",
       "code": "320052B4+001E"
+    },
+    {
+      "title": "10 chips in battle",
+      "code": "3203C88A+000A"
+    },
+    {
+      "title": "Press Select to delete enemies",
+      "code": "D0000020+0004 4203B2FC+0000 00000004+00D8"
+    },
+    {
+      "title": "Always rank S",
+      "code": "32034AAE+000B"
+    },
+    {
+      "title": "Always Full Synchro",
+      "code": "3203C88E+00FF"
+    },
+    {
+      "title": "Have all souls",
+      "code": "320029F8+00FF"
     },
     {
       "title": "Have Navi Customizer",

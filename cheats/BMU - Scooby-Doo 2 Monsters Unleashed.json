@@ -22,6 +22,10 @@
       "code": "D0000020+0001 830016F8+F840 D0000020+0001 830016FA+FFFF"
     },
     {
+      "title": "Complete sneaky stages",
+      "code": "73000962+0100 83000962+0200"
+    },
+    {
       "title": "Access mini games",
       "code": "73001086+0001 83001086+0101"
     },

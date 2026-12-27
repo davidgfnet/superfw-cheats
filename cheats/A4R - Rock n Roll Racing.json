@@ -18,6 +18,10 @@
       "code": "73000E06+0000 33000DF1+0001"
     },
     {
+      "title": "Press Select to kill opponents",
+      "code": "D0000020+0004 43000DE0+0000 00000002+0002"
+    },
+    {
       "title": "Lots of cash",
       "code": "830012EC+5000"
     },

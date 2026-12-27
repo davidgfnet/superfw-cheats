@@ -21,6 +21,10 @@
       "code": "83000E4A+FFFF 83000E4C+FFFF"
     },
     {
+      "title": "Press L+R to reset timer",
+      "code": "74000130+00FF 3300203D+0000"
+    },
+    {
       "title": "Unlock extras menu",
       "code": "33007E52+0001"
     }

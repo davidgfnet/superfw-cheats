@@ -23,6 +23,10 @@
     {
       "title": "Have all spirit attacks (all)",
       "code": "83000E3A+FFFF 83000E3C+FFFF"
+    },
+    {
+      "title": "Press L+R to reset timer",
+      "code": "74000130+00FF 3300203D+0000"
     }
   ]
 }

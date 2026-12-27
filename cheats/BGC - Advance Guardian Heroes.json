@@ -26,6 +26,10 @@
       "code": "8201514A+FFFF 8201514C+FFFF 8201514E+FFFF 82015150+00FF"
     },
     {
+      "title": "Infinite soul shards",
+      "code": "8201A900+FFFF"
+    },
+    {
       "title": "Unlock all characters",
       "code": "420001CC+0101 0000000B+0002"
     },

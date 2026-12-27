@@ -16,6 +16,22 @@
     {
       "title": "Max out all powers",
       "code": "43002858+0707 00000003+0002"
+    },
+    {
+      "title": "Have all characters in Omega Factor",
+      "code": "4300282A+1111 00000017+0002"
+    },
+    {
+      "title": "Unlock extra menus",
+      "code": "33000044+00FF"
+    },
+    {
+      "title": "Unlock all events",
+      "code": "43000014+FFFF 00000018+0002"
+    },
+    {
+      "title": "Unlock all levels & stage select",
+      "code": "830012BA+0200 430012AC+FFFF 00000004+0002"
     }
   ]
 }

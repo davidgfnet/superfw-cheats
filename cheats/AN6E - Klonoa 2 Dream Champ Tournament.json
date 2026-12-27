@@ -5,6 +5,10 @@
   ],
   "codes": [
     {
+      "title": "Invincible",
+      "code": "83005264+0040"
+    },
+    {
       "title": "Multi jump",
       "code": "D0000020+0001 8300524E+FEAA"
     },

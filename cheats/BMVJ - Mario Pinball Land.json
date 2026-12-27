@@ -19,6 +19,10 @@
     {
       "title": "Have all stars",
       "code": "33000014+0023 33005790+0023"
+    },
+    {
+      "title": "Max score",
+      "code": "83000004+E0FF 83000006+05F5"
     }
   ]
 }

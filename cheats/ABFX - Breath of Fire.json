@@ -23,6 +23,10 @@
     {
       "title": "No random battles",
       "code": "8300389C+0000"
+    },
+    {
+      "title": "Quick level gain (all)",
+      "code": "430038DC+FFFF 00000004+0124"
     }
   ]
 }

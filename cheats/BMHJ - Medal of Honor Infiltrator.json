@@ -31,6 +31,10 @@
     {
       "title": "Press R+B for grenades as secondary",
       "code": "74000130+02FD 32011ED4+0004"
+    },
+    {
+      "title": "Press L+B for TNT as secondary",
+      "code": "74000130+01FD 32011ED4+0007"
     }
   ]
 }

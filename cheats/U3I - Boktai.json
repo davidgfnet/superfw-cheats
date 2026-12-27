@@ -14,6 +14,10 @@
       "code": "4203D818+1400 00000007+0002"
     },
     {
+      "title": "Invincible",
+      "code": "33001C41+0001"
+    },
+    {
       "title": "Gun never overheats",
       "code": "8203D86C+0000 8203D86E+0000 8203D872+0000 8203D874+0000"
     },
@@ -26,8 +30,28 @@
       "code": "33001C61+0006"
     },
     {
+      "title": "Infinite grenade effects",
+      "code": "33001C55+0006"
+    },
+    {
+      "title": "Max all grenades",
+      "code": "4203D80A+0063 00000007+0002"
+    },
+    {
       "title": "Max all items & keys",
       "code": "4203DC6E+0063 0000002A+0002"
+    },
+    {
+      "title": "Have all lenses",
+      "code": "8203DCB4+003F"
+    },
+    {
+      "title": "Have all gun frames",
+      "code": "8203DCB8+1113 3203DCBA+0080"
+    },
+    {
+      "title": "Have all batteries",
+      "code": "3203DCD0+00FF"
     }
   ]
 }

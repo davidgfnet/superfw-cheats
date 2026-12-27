@@ -22,6 +22,10 @@
       "code": "83002B6C+0000"
     },
     {
+      "title": "Quick level gain (all)",
+      "code": "43002BAC+FFFF 00000004+0124"
+    },
+    {
       "title": "Max gold",
       "code": "8202DBF0+FFFF"
     }

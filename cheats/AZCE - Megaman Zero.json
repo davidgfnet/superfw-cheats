@@ -29,12 +29,24 @@
       "code": "D0000020+0001 3202B5F8+0080"
     },
     {
+      "title": "Infinite dash",
+      "code": "3202B6B8+0020"
+    },
+    {
       "title": "Max speed",
       "code": "3202B71A+0041"
     },
     {
       "title": "Have all weapons & elements",
       "code": "8202B728+0F0F"
+    },
+    {
+      "title": "Have all weapon skills maxed",
+      "code": "8202B734+0603 8202B736+0204"
+    },
+    {
+      "title": "Quick weapon charge",
+      "code": "7202B6C2+0008 3202B6C2+00FF"
     },
     {
       "title": "Have all sub tanks",
@@ -47,6 +59,18 @@
     {
       "title": "Have all Cyber-Elves",
       "code": "4202B744+FFFF 0000000A+0002"
+    },
+    {
+      "title": "Infinite Cyber-Elves",
+      "code": "4202B758+0000 00000005+0002"
+    },
+    {
+      "title": "Have all Cyber-Elves fully grown",
+      "code": "4202B78A+0202 0000000A+0002"
+    },
+    {
+      "title": "Stop mission timer",
+      "code": "32022CDC+006C"
     },
     {
       "title": "Low game time",

@@ -30,6 +30,10 @@
       "code": "830077B2+0303"
     },
     {
+      "title": "Infinite skill points",
+      "code": "8300774A+03E7"
+    },
+    {
       "title": "Max strength",
       "code": "8300775E+6363"
     },
@@ -40,6 +44,10 @@
     {
       "title": "Have all force skills",
       "code": "4300774E+6969 00000006+0002"
+    },
+    {
+      "title": "All missions open",
+      "code": "83007760+1616"
     }
   ]
 }

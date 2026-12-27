@@ -23,6 +23,26 @@
     {
       "title": "Infinite life",
       "code": "8203D8FA+1388"
+    },
+    {
+      "title": "Infinite grenade effects",
+      "code": "33001C65+0006"
+    },
+    {
+      "title": "Max all grenades",
+      "code": "4203D80A+0063 00000007+0002"
+    },
+    {
+      "title": "Have all lenses",
+      "code": "8203DCB4+003F"
+    },
+    {
+      "title": "Have all gun frames",
+      "code": "8203DCB8+1113 3203DCBA+0080"
+    },
+    {
+      "title": "Have all batteries",
+      "code": "3203DCD0+00FF"
     }
   ]
 }

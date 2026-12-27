@@ -27,6 +27,10 @@
     {
       "title": "Stop timer",
       "code": "32000A2A+0009"
+    },
+    {
+      "title": "Press Select+L to skip level",
+      "code": "74000130+01FB 830000DC+799F"
     }
   ]
 }

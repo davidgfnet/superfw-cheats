@@ -13,6 +13,10 @@
       "code": "32011CA4+0063"
     },
     {
+      "title": "Infinite health (side-scrolling stages)",
+      "code": "3200A7C5+0063"
+    },
+    {
       "title": "Infinite ammo (primary weapon)",
       "code": "32011EE1+0063"
     },
@@ -31,6 +35,10 @@
     {
       "title": "Press R+B for grenades as secondary",
       "code": "74000130+02FD 32011EE4+0004"
+    },
+    {
+      "title": "Press L+B for TNT as secondary",
+      "code": "74000130+01FD 32011EE4+0007"
     }
   ]
 }

@@ -12,6 +12,10 @@
   ],
   "codes": [
     {
+      "title": "Infinite HP (in battle)",
+      "code": "82037294+270F"
+    },
+    {
       "title": "Max HP",
       "code": "820018A0+270F 820018A2+270F"
     },
@@ -28,6 +32,10 @@
       "code": "82001DDC+0000"
     },
     {
+      "title": "Always full custom gauge",
+      "code": "82006CCC+4000"
+    },
+    {
       "title": "99MB regular memory",
       "code": "32001897+0063"
     },
@@ -40,6 +48,14 @@
       "code": "32005785+0014"
     },
     {
+      "title": "10 chips in battle",
+      "code": "32006CAE+000A"
+    },
+    {
+      "title": "Press Select to delete enemies",
+      "code": "D0000020+0004 42037368+0000 00000003+00D4"
+    },
+    {
       "title": "Have all SubChips",
       "code": "42001A30+0404 00000003+0002"
     },
@@ -50,6 +66,10 @@
     {
       "title": "Max Navi Customizer size",
       "code": "32001A21+0002"
+    },
+    {
+      "title": "Low delete time",
+      "code": "32006CE0+0000"
     }
   ]
 }

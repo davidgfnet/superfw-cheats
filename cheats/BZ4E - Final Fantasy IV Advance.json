@@ -9,6 +9,10 @@
       "code": "820072BC+967F 820072BE+0098"
     },
     {
+      "title": "No random battles",
+      "code": "3200E064+0001"
+    },
+    {
       "title": "Max & infinite HP (outside battle)",
       "code": "420069F8+270F 0000000C+0048 420069FA+270F 0000000C+0048"
     },
@@ -19,6 +23,10 @@
     {
       "title": "All items x99",
       "code": "42006EE6+0063 00000030+0004"
+    },
+    {
+      "title": "Complete bestiary",
+      "code": "420073EC+83E7 0000011B+0002"
     },
     {
       "title": "Hold R to walk through walls",

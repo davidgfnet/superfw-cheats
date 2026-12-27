@@ -37,8 +37,16 @@
       "code": "32002C53+0001"
     },
     {
+      "title": "Unlock Golf Course B",
+      "code": "32002C55+0001"
+    },
+    {
       "title": "Unlock Master stages",
       "code": "32002C56+0001"
+    },
+    {
+      "title": "Unlock credits",
+      "code": "32002C57+0001"
     }
   ]
 }

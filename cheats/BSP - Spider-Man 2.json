@@ -15,6 +15,10 @@
       "code": "32001F04+0063"
     },
     {
+      "title": "Invincible",
+      "code": "32001F38+0009"
+    },
+    {
       "title": "Infinite webbing",
       "code": "32010420+0014"
     },
@@ -37,6 +41,14 @@
     {
       "title": "Only need to deliver 1 pizza",
       "code": "7200C664+0005 3200C664+0001"
+    },
+    {
+      "title": "30 thugs defeated",
+      "code": "3200C5A0+001E"
+    },
+    {
+      "title": "Press Select to weaken bosses",
+      "code": "74000130+03FB 8200EB70+0000"
     }
   ]
 }
