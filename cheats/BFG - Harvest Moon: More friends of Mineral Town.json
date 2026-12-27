@@ -7,15 +7,15 @@
   "codes": [
     {
       "title": "Infinite money",
-      "code": "82004090+FFFF"
+      "code": "820068C4+FFFF"
     },
     {
       "title": "Max money",
-      "code": "82004090+E0FF 82004092+5F5E"
+      "code": "820068C4+E0FF 820068C6+05F5"
     },
     {
       "title": "Never negative on the balance sheet",
-      "code": "82004194+0000 82004196+0000"
+      "code": "820069C8+0000 820069CA+0000"
     },
     {
       "title": "Tomorrow's weather: Sunny",

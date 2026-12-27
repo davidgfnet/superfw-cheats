@@ -51,7 +51,7 @@
       "code": "74000130+02EF E2024284+0001 74000130+02DF E2024284+FFFF 74000130+027F E2024286+0001 74000130+02BF E2024286+FFFF"
     },
     {
-      "title": "Press R+B to activate infinite deck cards mode (In-Game)",
+      "title": "Press Right+B to activate infinite deck cards mode (In-Game)",
       "code": "74000130+03ED 82020ECC+0050"
     },
     {

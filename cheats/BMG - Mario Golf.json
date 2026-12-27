@@ -49,7 +49,7 @@
     },
     {
       "title": "Press L+R for wireless adapter option (multiplayer/club menu)",
-      "code": "720083A0+2003 74000130+00FF 330038C8+0002"
+      "code": "74000130+00FF 330038C8+0002"
     }
   ]
 }

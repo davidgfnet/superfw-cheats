@@ -1,0 +1,49 @@
+{
+  "filename": "Shining Soul (USA).gba",
+  "game-codes": [
+    "AHUE-00",
+    "AHUP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP",
+      "code": "830045FA+03E7"
+    },
+    {
+      "title": "Infinite SP",
+      "code": "830045F8+03E7"
+    },
+    {
+      "title": "Infinite status points",
+      "code": "83003D4C+03E7"
+    },
+    {
+      "title": "Infinite skill points",
+      "code": "83003D50+03E7"
+    },
+    {
+      "title": "All skills mastered",
+      "code": "43003D54+0005 00000008+0004"
+    },
+    {
+      "title": "Max STR",
+      "code": "83003D34+0063"
+    },
+    {
+      "title": "Max DEX",
+      "code": "83003D36+0063"
+    },
+    {
+      "title": "Max INT",
+      "code": "83003D38+0063"
+    },
+    {
+      "title": "Max VIT",
+      "code": "83003D3A+0063"
+    },
+    {
+      "title": "All stats maxed",
+      "code": "43003D34+0063 00000004+0002"
+    }
+  ]
+}
