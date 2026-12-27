@@ -1,0 +1,30 @@
+{
+  "filename": "Spider-Man 2.gba",
+  "game-codes": [
+    "BSPE-00",
+    "BSPX-00",
+    "BSPI-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "32001F20+0014"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "32001F04+0063"
+    },
+    {
+      "title": "Max XP",
+      "code": "820021D8+270F"
+    },
+    {
+      "title": "Press A for mega jump",
+      "code": "D0000020+0001 E2001F16+FFFD"
+    },
+    {
+      "title": "Walk through walls",
+      "code": "74000130+03DF E2001F12+FFFD 74000130+03EF E2001F12+0002"
+    }
+  ]
+}

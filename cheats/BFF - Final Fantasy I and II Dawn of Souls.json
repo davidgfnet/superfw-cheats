@@ -1,0 +1,52 @@
+{
+  "filename": "Final Fantasy I & II - Dawn of Souls.gba",
+  "game-codes": [
+    "BFFE-00"
+  ],
+  "codes": [
+    {
+      "title": "FF1: No random battles",
+      "code": "42001A18+0000 00000002+0002"
+    },
+    {
+      "title": "FF1: Max gil",
+      "code": "82002AB4+423F 82002AB6+000F"
+    },
+    {
+      "title": "FF1: Max & infinite HP",
+      "code": "420026E0+03E7 00000004+0048 420026E2+03E7 00000004+0048"
+    },
+    {
+      "title": "FF1: Max AGL/INT/STA/LCK",
+      "code": "420026EA+6363 00000004+0048 420026EC+6363 00000004+0048"
+    },
+    {
+      "title": "FF1: Have all items",
+      "code": "420027EC+0101 0100002B+0004 420027EE+0063 0000002B+0004"
+    },
+    {
+      "title": "FF2: Max gil",
+      "code": "82002134+423F 82002136+000F"
+    },
+    {
+      "title": "FF2: Max & infinite HP",
+      "code": "42001F42+270F 00000004+0080 42001F44+270F 00000004+0080"
+    },
+    {
+      "title": "FF2: Max & infinite MP",
+      "code": "42001F46+03E7 00000004+0080 42001F48+03E7 00000004+0080"
+    },
+    {
+      "title": "FF2: Max stats",
+      "code": "42001F4A+6363 00000004+0080 42001F4C+6363 00000004+0080 42001F4E+6363 00000004+0080"
+    },
+    {
+      "title": "FF2: Max weapon skills",
+      "code": "42001F7A+1000 00000008+0002 42001FFA+1000 00000008+0002 4200207A+1000 00000008+0002 420020FA+1000 00000008+0002"
+    },
+    {
+      "title": "FF2: Have all items & equipment",
+      "code": "42002140+0201 02020061+0002 42002202+6363 00000061+0002"
+    }
+  ]
+}

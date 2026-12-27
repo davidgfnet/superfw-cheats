@@ -1,0 +1,25 @@
+{
+  "filename": "Rock n' Roll Racing.gba",
+  "game-codes": [
+    "A4RE-00",
+    "A4RP-00"
+  ],
+  "codes": [
+    {
+      "title": "No damage",
+      "code": "33000DDF+000C"
+    },
+    {
+      "title": "Infinite ammo",
+      "code": "43000D90+0700 00000008+0004"
+    },
+    {
+      "title": "Lots of cash",
+      "code": "830012EC+5000"
+    },
+    {
+      "title": "Max points",
+      "code": "330001A8+0063 330001AA+0063"
+    }
+  ]
+}

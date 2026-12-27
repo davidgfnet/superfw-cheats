@@ -1,0 +1,29 @@
+{
+  "filename": "Scooby-Doo 2 - Monsters Unleashed.gba",
+  "game-codes": [
+    "BMUE-00",
+    "BMUX-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite tries",
+      "code": "33006831+0007"
+    },
+    {
+      "title": "Max Scooby Snacks",
+      "code": "8300682E+6363"
+    },
+    {
+      "title": "Multi jump",
+      "code": "D0000020+0001 830016F8+F840 D0000020+0001 830016FA+FFFF"
+    },
+    {
+      "title": "Access mini games",
+      "code": "73001086+0001 83001086+0101"
+    },
+    {
+      "title": "Access special battles",
+      "code": "73001088+0100 83001088+0101"
+    }
+  ]
+}

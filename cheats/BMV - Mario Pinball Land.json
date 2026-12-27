@@ -1,0 +1,25 @@
+{
+  "filename": "Mario Pinball Land.gba",
+  "game-codes": [
+    "BMVE-00",
+    "BMVP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite lives",
+      "code": "33000000+0003 3300579C+0003"
+    },
+    {
+      "title": "Max yellow coins",
+      "code": "83000008+03E7 83000018+03E7"
+    },
+    {
+      "title": "Max blue coins",
+      "code": "8300000C+03E7 8300001C+03E7"
+    },
+    {
+      "title": "Have all stars",
+      "code": "33000014+0023 3300578C+0023"
+    }
+  ]
+}

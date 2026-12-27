@@ -1,0 +1,28 @@
+{
+  "filename": "Spider-Man - Mysterio's Menace.gba",
+  "game-codes": [
+    "ASEE-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "82003158+0096"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "820000B8+000A"
+    },
+    {
+      "title": "Infinite web cartridges",
+      "code": "8200317C+0003"
+    },
+    {
+      "title": "Infinite web meter",
+      "code": "82003184+0064"
+    },
+    {
+      "title": "Have armor suit",
+      "code": "32003178+0096"
+    }
+  ]
+}

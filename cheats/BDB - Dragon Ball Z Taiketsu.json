@@ -1,0 +1,40 @@
+{
+  "filename": "Dragon Ball Z - Taiketsu.gba",
+  "game-codes": [
+    "BDBE-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health (P1)",
+      "code": "330035C6+0029"
+    },
+    {
+      "title": "Infinite time",
+      "code": "33004F8E+0000"
+    },
+    {
+      "title": "Max Z points (P1)",
+      "code": "8300356C+423F 8300356E+000F"
+    },
+    {
+      "title": "Unlock all fighters",
+      "code": "83000A5C+FFFF"
+    },
+    {
+      "title": "Unlock all bios",
+      "code": "330002A9+000F"
+    },
+    {
+      "title": "Unlock all images",
+      "code": "330002AA+0014"
+    },
+    {
+      "title": "Unlock all modes",
+      "code": "330002AC+0003"
+    },
+    {
+      "title": "Unlock all settings",
+      "code": "330002AD+0007"
+    }
+  ]
+}
