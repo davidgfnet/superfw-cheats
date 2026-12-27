@@ -1,0 +1,18 @@
+{
+  "filename": "Onimusha Tactics.gba",
+  "game-codes": [
+    "A6OE-00",
+    "A6OP-00",
+    "A6OJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Start battles with max HP/SP (all)",
+      "code": "82000286+03E7 82000288+03E7 820002CA+03E7 820002CC+03E7 820004EA+03E7 820004EC+03E7 8200052E+03E7 82000530+03E7 82000572+03E7 82000574+03E7 820004A6+03E7 820004A8+03E7"
+    },
+    {
+      "title": "Start battles with 100 exp (all)",
+      "code": "8200027A+0064 820002BE+0064 820004DE+0064 82000522+0064 82000566+0064 8200049A+0064"
+    }
+  ]
+}

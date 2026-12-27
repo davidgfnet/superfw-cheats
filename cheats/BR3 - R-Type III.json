@@ -1,0 +1,16 @@
+{
+  "filename": "R-Type III - The Third Lightning.gba",
+  "game-codes": [
+    "BR3E-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite lives",
+      "code": "330043C6+0007"
+    },
+    {
+      "title": "Press A for charged shot",
+      "code": "74000130+03FE 830040D4+0200"
+    }
+  ]
+}

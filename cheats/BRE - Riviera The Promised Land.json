@@ -1,0 +1,22 @@
+{
+  "filename": "Riviera - The Promised Land.gba",
+  "game-codes": [
+    "BREE-00",
+    "BREJ-00",
+    "BREJ-01"
+  ],
+  "codes": [
+    {
+      "title": "1-hit kills",
+      "code": "42002770+0000 00000004+0058"
+    },
+    {
+      "title": "Overdrive always at level 3",
+      "code": "820028E2+0180 820028E4+0180"
+    },
+    {
+      "title": "Overdrive always empty",
+      "code": "820028E2+0000"
+    }
+  ]
+}

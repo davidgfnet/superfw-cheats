@@ -1,0 +1,24 @@
+{
+  "filename": "Super Ghouls'n Ghosts.gba",
+  "game-codes": [
+    "AG5E-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite lives",
+      "code": "32005F1C+0009"
+    },
+    {
+      "title": "Infinite armor",
+      "code": "32020463+0066 32020464+00EE"
+    },
+    {
+      "title": "Invincible",
+      "code": "32001388+0002"
+    },
+    {
+      "title": "Stop timer",
+      "code": "32000A2A+0009"
+    }
+  ]
+}

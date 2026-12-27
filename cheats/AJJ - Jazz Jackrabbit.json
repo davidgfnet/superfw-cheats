@@ -1,0 +1,36 @@
+{
+  "filename": "Jazz Jackrabbit.gba",
+  "game-codes": [
+    "AJJE-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "33002566+00FF"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "33002568+000A"
+    },
+    {
+      "title": "Infinite carrots",
+      "code": "330034DC+0009"
+    },
+    {
+      "title": "Infinite credits",
+      "code": "830058F0+C350"
+    },
+    {
+      "title": "Have all weapons",
+      "code": "430034E4+0101 00000003+0002"
+    },
+    {
+      "title": "Have all keys",
+      "code": "830028F0+0202 330028F2+0002"
+    },
+    {
+      "title": "Press B for moon jump",
+      "code": "D0000020+0002 83002550+FB70"
+    }
+  ]
+}

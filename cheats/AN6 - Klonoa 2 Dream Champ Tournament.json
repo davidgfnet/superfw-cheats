@@ -1,0 +1,20 @@
+{
+  "filename": "Klonoa 2 - Dream Champ Tournament.gba",
+  "game-codes": [
+    "AN6E-00"
+  ],
+  "codes": [
+    {
+      "title": "Multi jump",
+      "code": "D0000020+0001 8300524E+FEAA"
+    },
+    {
+      "title": "Have all items in level",
+      "code": "73005220+0003 83005220+151F 33005230+0001"
+    },
+    {
+      "title": "Access all areas",
+      "code": "320008AA+00CC"
+    }
+  ]
+}

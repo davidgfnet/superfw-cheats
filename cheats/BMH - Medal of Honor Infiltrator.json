@@ -1,0 +1,24 @@
+{
+  "filename": "Medal of Honor - Infiltrator.gba",
+  "game-codes": [
+    "BMHE-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite lives",
+      "code": "32003C38+0009"
+    },
+    {
+      "title": "Infinite health (top-down stages)",
+      "code": "32011CA4+0063"
+    },
+    {
+      "title": "Infinite ammo (primary weapon)",
+      "code": "32011EE1+0063"
+    },
+    {
+      "title": "Max ammo (primary weapon)",
+      "code": "32011EE2+0063"
+    }
+  ]
+}
