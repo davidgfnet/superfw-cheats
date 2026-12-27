@@ -1,0 +1,27 @@
+{
+  "filename": "Mega Man Battle Network 5.gba",
+  "game-codes": [
+    "BRBE-00",
+    "BRKE-00",
+    "BRBP-00",
+    "BRKP-00"
+  ],
+  "codes": [
+    {
+      "title": "Max zenny",
+      "code": "82000180+0000 82000182+0000 8200299C+423F 8200299E+000F 820060CC+423F 820060CE+000F"
+    },
+    {
+      "title": "Max BugFrags",
+      "code": "8200266C+0000 8200266E+0000 820029A0+869F 820029A2+0001 820060D4+869F 820060D6+0001"
+    },
+    {
+      "title": "99MB regular memory",
+      "code": "320052B1+0063"
+    },
+    {
+      "title": "Have Navi Customizer",
+      "code": "32002C98+00FF"
+    }
+  ]
+}

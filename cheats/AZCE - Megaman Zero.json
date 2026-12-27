@@ -1,0 +1,52 @@
+{
+  "filename": "Mega Man Zero.gba",
+  "game-codes": [
+    "AZCE-00"
+  ],
+  "codes": [
+    {
+      "title": "Invincible",
+      "code": "3202B634+0080"
+    },
+    {
+      "title": "Infinite health",
+      "code": "3202B62C+0020"
+    },
+    {
+      "title": "Max health",
+      "code": "3202B723+0020"
+    },
+    {
+      "title": "Infinite retries",
+      "code": "3202A5D0+0009"
+    },
+    {
+      "title": "Max crystals",
+      "code": "8202B79E+270F"
+    },
+    {
+      "title": "Press A for moon jump",
+      "code": "D0000020+0001 3202B5F8+0080"
+    },
+    {
+      "title": "Have all weapons & elements",
+      "code": "8202B728+0F0F"
+    },
+    {
+      "title": "Have all sub tanks",
+      "code": "3202B71B+0004"
+    },
+    {
+      "title": "Have all Cyber-Elves",
+      "code": "4202B744+FFFF 0000000A+0002"
+    },
+    {
+      "title": "Low game time",
+      "code": "8202A5D8+0000"
+    },
+    {
+      "title": "Press Select+R to access trans server",
+      "code": "74000130+02FB 320236E2+0002"
+    }
+  ]
+}

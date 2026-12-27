@@ -1,0 +1,44 @@
+{
+  "filename": "Pokemon - Emerald Version.gba",
+  "game-codes": [
+    "BPEE-00",
+    "BPED-00",
+    "BPEF-00",
+    "BPEI-00",
+    "BPES-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite PP",
+      "code": "420240A8+6363 00000002+0002"
+    },
+    {
+      "title": "One-hit KO (single battles)",
+      "code": "A2024104+0000 82024104+0001"
+    },
+    {
+      "title": "1st Pokemon Max Stats",
+      "code": "42024542+03E7 00000007+0002"
+    },
+    {
+      "title": "2nd Pokemon Max Stats",
+      "code": "420245A6+03E7 00000007+0002"
+    },
+    {
+      "title": "3rd Pokemon Max Stats",
+      "code": "4202460A+03E7 00000007+0002"
+    },
+    {
+      "title": "4th Pokemon Max Stats",
+      "code": "4202466E+03E7 00000007+0002"
+    },
+    {
+      "title": "5th Pokemon Max Stats",
+      "code": "420246D2+03E7 00000007+0002"
+    },
+    {
+      "title": "6th Pokemon Max Stats",
+      "code": "42024736+03E7 00000007+0002"
+    }
+  ]
+}

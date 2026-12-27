@@ -1,0 +1,69 @@
+{
+  "filename": "Pokemon - Ruby & Sapphire Version.gba",
+  "game-codes": [
+    "AXVE-00",
+    "AXVE-01",
+    "AXVE-02",
+    "AXPE-00",
+    "AXPE-01",
+    "AXPE-02"
+  ],
+  "codes": [
+    {
+      "title": "Max money",
+      "code": "82025BC4+423F 82025BC6+000F"
+    },
+    {
+      "title": "Infinite PP",
+      "code": "42024AA4+6363 00000002+0002"
+    },
+    {
+      "title": "One-hit KO (single battles)",
+      "code": "A2024B00+0000 82024B00+0001"
+    },
+    {
+      "title": "1st Pokemon Max Stats",
+      "code": "430043B6+03E7 00000007+0002"
+    },
+    {
+      "title": "2nd Pokemon Max Stats",
+      "code": "4300441A+03E7 00000007+0002"
+    },
+    {
+      "title": "3rd Pokemon Max Stats",
+      "code": "4300447E+03E7 00000007+0002"
+    },
+    {
+      "title": "4th Pokemon Max Stats",
+      "code": "430044E2+03E7 00000007+0002"
+    },
+    {
+      "title": "5th Pokemon Max Stats",
+      "code": "43004546+03E7 00000007+0002"
+    },
+    {
+      "title": "6th Pokemon Max Stats",
+      "code": "430045AA+03E7 00000007+0002"
+    },
+    {
+      "title": "Have all Poke Balls x99",
+      "code": "42025D34+0001 0001000C+0004 42025D36+0063 0000000C+0004"
+    },
+    {
+      "title": "Bag items x99 (first 18)",
+      "code": "A2025C94+0000 82025C96+0063 A2025C98+0000 82025C9A+0063 A2025C9C+0000 82025C9E+0063 A2025CA0+0000 82025CA2+0063 A2025CA4+0000 82025CA6+0063 A2025CA8+0000 82025CAA+0063 A2025CAC+0000 82025CAE+0063 A2025CB0+0000 82025CB2+0063 A2025CB4+0000 82025CB6+0063 A2025CB8+0000 82025CBA+0063 A2025CBC+0000 82025CBE+0063 A2025CC0+0000 82025CC2+0063 A2025CC4+0000 82025CC6+0063 A2025CC8+0000 82025CCA+0063 A2025CCC+0000 82025CCE+0063 A2025CD0+0000 82025CD2+0063 A2025CD4+0000 82025CD6+0063 A2025CD8+0000 82025CDA+0063"
+    },
+    {
+      "title": "Have all berries x99",
+      "code": "42025E74+0085 0001002B+0004 42025E76+0063 0000002B+0004"
+    },
+    {
+      "title": "PC items x99 (first 18)",
+      "code": "A2025BCC+0000 82025BCE+0063 A2025BD0+0000 82025BD2+0063 A2025BD4+0000 82025BD6+0063 A2025BD8+0000 82025BDA+0063 A2025BDC+0000 82025BDE+0063 A2025BE0+0000 82025BE2+0063 A2025BE4+0000 82025BE6+0063 A2025BE8+0000 82025BEA+0063 A2025BEC+0000 82025BEE+0063 A2025BF0+0000 82025BF2+0063 A2025BF4+0000 82025BF6+0063 A2025BF8+0000 82025BFA+0063 A2025BFC+0000 82025BFE+0063 A2025C00+0000 82025C02+0063 A2025C04+0000 82025C06+0063 A2025C08+0000 82025C0A+0063 A2025C0C+0000 82025C0E+0063 A2025C10+0000 82025C12+0063"
+    },
+    {
+      "title": "Have all badges",
+      "code": "22026A54+7F80"
+    }
+  ]
+}

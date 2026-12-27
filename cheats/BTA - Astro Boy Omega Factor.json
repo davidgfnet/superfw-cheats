@@ -1,0 +1,21 @@
+{
+  "filename": "Astro Boy - Omega Factor.gba",
+  "game-codes": [
+    "BTAE-00",
+    "BTAP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "33002802+002C"
+    },
+    {
+      "title": "Infinite EX power",
+      "code": "3300280A+0063"
+    },
+    {
+      "title": "Max out all powers",
+      "code": "43002858+0707 00000003+0002"
+    }
+  ]
+}

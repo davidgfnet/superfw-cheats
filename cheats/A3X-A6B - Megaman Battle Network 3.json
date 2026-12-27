@@ -1,0 +1,35 @@
+{
+  "filename": "Mega Man Battle Network 3.gba",
+  "game-codes": [
+    "A3XE-00",
+    "A6BE-00",
+    "A3XP-00",
+    "A6BP-00"
+  ],
+  "codes": [
+    {
+      "title": "Max HP",
+      "code": "820018A0+270F 820018A2+270F"
+    },
+    {
+      "title": "Max zenny",
+      "code": "820018F4+967F 820018F6+0098"
+    },
+    {
+      "title": "Max BugFrags",
+      "code": "820018F8+270F"
+    },
+    {
+      "title": "99MB regular memory",
+      "code": "32001897+0063"
+    },
+    {
+      "title": "Have all SubChips",
+      "code": "42001A30+0404 00000003+0002"
+    },
+    {
+      "title": "Have Navi Customizer",
+      "code": "32000041+00C8"
+    }
+  ]
+}
