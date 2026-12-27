@@ -1,0 +1,20 @@
+{
+  "filename": "Spyro - Season of Ice (Europe).gba",
+  "game-codes": [
+    "ASYP-00"
+  ],
+  "codes": [
+    {
+      "title": "Press and hold Select for sky jump",
+      "code": "D0000020+0004 33001C54+0003"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "330014A4+0063"
+    },
+    {
+      "title": "Infinite health Spyro",
+      "code": "33001CA0+0004"
+    }
+  ]
+}

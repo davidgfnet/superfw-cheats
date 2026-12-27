@@ -1,7 +1,6 @@
 {
-  "filename": "Digimon - Battle Spirit.gba",
+  "filename": "Digimon - Battle Spirit (Europe).gba",
   "game-codes": [
-    "A8SE-00",
     "A8SP-00"
   ],
   "codes": [
@@ -11,7 +10,7 @@
     },
     {
       "title": "Stop timer",
-      "code": "83004500+1C4A"
+      "code": "83004510+1C4A"
     },
     {
       "title": "Moon jump",

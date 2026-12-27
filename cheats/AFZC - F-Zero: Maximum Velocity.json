@@ -1,0 +1,16 @@
+{
+  "filename": "F-Zero - Maximum Velocity (China).gba",
+  "game-codes": [
+    "AFZC-00"
+  ],
+  "codes": [
+    {
+      "title": "Have all vehicles",
+      "code": "32008957+00FF"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "33002B8A+0004"
+    }
+  ]
+}

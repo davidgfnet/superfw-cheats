@@ -1,0 +1,51 @@
+{
+  "filename": "Pokemon - FireRed / LeafGreen Version (Japan).gba",
+  "game-codes": [
+    "BPRJ-00",
+    "BPRJ-01",
+    "BPGJ-00",
+    "BPGJ-01"
+  ],
+  "codes": [
+    {
+      "title": "Weak opponents",
+      "code": "42023FE2+0000 00000006+0064"
+    },
+    {
+      "title": "Infinite PP",
+      "code": "42023B68+6363 00000002+0002"
+    },
+    {
+      "title": "Ride Bike Over Water",
+      "code": "72036D70+0100 32036D77+0000"
+    },
+    {
+      "title": "1st Pokemon Max Stats",
+      "code": "4202423A+03E7 00000007+0002"
+    },
+    {
+      "title": "2nd Pokemon Max Stats",
+      "code": "4202429E+03E7 00000007+0002"
+    },
+    {
+      "title": "3rd Pokemon Max Stats",
+      "code": "42024302+03E7 00000007+0002"
+    },
+    {
+      "title": "4th Pokemon Max Stats",
+      "code": "42024366+03E7 00000007+0002"
+    },
+    {
+      "title": "5th Pokemon Max Stats",
+      "code": "420243CA+03E7 00000007+0002"
+    },
+    {
+      "title": "6th Pokemon Max Stats",
+      "code": "4202442E+03E7 00000007+0002"
+    },
+    {
+      "title": "Infinite Safari Time",
+      "code": "8203990E+0258"
+    }
+  ]
+}

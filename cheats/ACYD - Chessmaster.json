@@ -1,0 +1,24 @@
+{
+  "filename": "Chessmaster (Germany).gba",
+  "game-codes": [
+    "ACYD-00"
+  ],
+  "codes": [
+    {
+      "title": "Time always 0:00 (white)",
+      "code": "32012288+0000"
+    },
+    {
+      "title": "Quick time gain (white)",
+      "code": "32012288+00FF"
+    },
+    {
+      "title": "Time always 0:00 (black)",
+      "code": "32011970+0000"
+    },
+    {
+      "title": "Quick time gain (black)",
+      "code": "32011970+00FF"
+    }
+  ]
+}

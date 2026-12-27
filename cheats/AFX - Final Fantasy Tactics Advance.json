@@ -2,8 +2,7 @@
   "filename": "Final Fantasy Tactics Advance.gba",
   "game-codes": [
     "AFXE-00",
-    "AFXP-00",
-    "AFXJ-00"
+    "AFXP-00"
   ],
   "codes": [
     {
@@ -18,7 +17,6 @@
       "title": "No laws in battle",
       "code": "42003C34+0000 00000003+0002"
     },
-
     {
       "title": "Max HP (all)",
       "code": "4200009A+03E7 00000014+0108"

@@ -1,9 +1,6 @@
 {
-  "filename": "Banjo-Kazooie - Grunty's Revenge.gba",
+  "filename": "Banjo-Kazooie - Grunty's Revenge (Europe).gba",
   "game-codes": [
-    "BKZE-00",
-    "BKZI-00",
-    "BKZS-00",
     "BKZX-00"
   ],
   "codes": [
@@ -17,7 +14,7 @@
     },
     {
       "title": "Stop timer",
-      "code": "32036056+0032 32036058+0032 3203F93B+0032"
+      "code": "32036056+0032 32036058+0032 3203F93F+0032"
     },
     {
       "title": "Infinite eggs",

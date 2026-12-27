@@ -1,0 +1,76 @@
+{
+  "filename": "The Lord of the Rings - The Return of the King (Japan).gba",
+  "game-codes": [
+    "BLRJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Max Exp",
+      "code": "83003E18+967F 83003E1A+0098"
+    },
+    {
+      "title": "Infinite HP",
+      "code": "83003E1C+270F"
+    },
+    {
+      "title": "Max HP",
+      "code": "83003D70+270F"
+    },
+    {
+      "title": "Infinite Spirit points",
+      "code": "83003E1E+03E7"
+    },
+    {
+      "title": "Max Spirit points",
+      "code": "83003D72+03E7"
+    },
+    {
+      "title": "Infinite jewels",
+      "code": "83003E24+FFFF"
+    },
+    {
+      "title": "Max enemies killed",
+      "code": "83003E26+FFFF"
+    },
+    {
+      "title": "Infinite Skill points",
+      "code": "33003E3E+0063"
+    },
+    {
+      "title": "Infinite Stats points",
+      "code": "33003E3D+0063"
+    },
+    {
+      "title": "Max Melee armor",
+      "code": "83003D5E+03E7"
+    },
+    {
+      "title": "Max Missile armor",
+      "code": "83003D60+03E7"
+    },
+    {
+      "title": "Max Healing herbs",
+      "code": "33003E4A+0099"
+    },
+    {
+      "title": "Full Ent Water",
+      "code": "33003E49+00FD"
+    },
+    {
+      "title": "Have Mithril Whetstone",
+      "code": "33003E48+0007"
+    },
+    {
+      "title": "Have all Runes",
+      "code": "83003E2E+FFFF"
+    },
+    {
+      "title": "Have all Artifacts",
+      "code": "330058C3+00FF"
+    },
+    {
+      "title": "Have all bonus maps",
+      "code": "330058BC+00FF 330058BF+00FF"
+    }
+  ]
+}

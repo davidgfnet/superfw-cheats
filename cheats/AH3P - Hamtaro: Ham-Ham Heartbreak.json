@@ -1,0 +1,24 @@
+{
+  "filename": "Hamtaro - Ham-Ham Heartbreak (Europe).gba",
+  "game-codes": [
+    "AH3P-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite sunflower seeds",
+      "code": "8201DC52+03E7"
+    },
+    {
+      "title": "Infinite acorns",
+      "code": "8201DC54+03E7"
+    },
+    {
+      "title": "Infinite rocks",
+      "code": "8201DC56+03E7"
+    },
+    {
+      "title": "Press Select during transitions to advance forward",
+      "code": "D0000020+0004 32004580+0001"
+    }
+  ]
+}

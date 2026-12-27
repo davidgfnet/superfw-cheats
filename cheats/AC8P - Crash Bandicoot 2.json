@@ -1,0 +1,48 @@
+{
+  "filename": "Crash Bandicoot 2 - N-Tranced (Europe).gba",
+  "game-codes": [
+    "AC8P-00"
+  ],
+  "codes": [
+    {
+      "title": "100% Health",
+      "code": "73005904+1C00 33005924+0064"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "32002708+0063"
+    },
+    {
+      "title": "Start with 20 boxes",
+      "code": "72002704+0000 32002704+0014"
+    },
+    {
+      "title": "Low trial time",
+      "code": "32002730+0000 32002728+0001 7201DE14+003C 3201DE20+0000"
+    },
+    {
+      "title": "Have 2 masks",
+      "code": "3200270C+0002"
+    },
+    {
+      "title": "Have 3 masks (Invincible)",
+      "code": "3200270C+0003 72015086+0000 32015085+002F"
+    },
+    {
+      "title": "Have all powers",
+      "code": "320027E7+00FF"
+    },
+    {
+      "title": "Have all gem shards",
+      "code": "320027E6+00FF 32006770+0001"
+    },
+    {
+      "title": "Have all crystals+relics+gems",
+      "code": "420027E8+01FF 00000018+0004"
+    },
+    {
+      "title": "Moon jump",
+      "code": "D0000020+0001 32015078+0080"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "filename": "Dual Blades (Japan).gba",
+  "game-codes": [
+    "AB9J-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite time",
+      "code": "830029AA+0063"
+    },
+    {
+      "title": "Infinite health (P1)",
+      "code": "83002998+6FFF"
+    },
+    {
+      "title": "No health (P1)",
+      "code": "83002998+0000"
+    },
+    {
+      "title": "Infinite pow (P1)",
+      "code": "830029AE+6FFF"
+    },
+    {
+      "title": "No pow (P1)",
+      "code": "830029AE+0000"
+    },
+    {
+      "title": "Infinite health (P2)",
+      "code": "830043B4+6FFF"
+    },
+    {
+      "title": "No health (P2)",
+      "code": "830043B4+0000"
+    },
+    {
+      "title": "Infinite pow (P2)",
+      "code": "830043CA+6FFF"
+    },
+    {
+      "title": "No pow (P2)",
+      "code": "830043CA+0000"
+    }
+  ]
+}

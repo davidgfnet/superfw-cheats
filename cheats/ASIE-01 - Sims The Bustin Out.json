@@ -1,0 +1,124 @@
+{
+  "filename": "Sims, The - Bustin' Out (USA, Rev 1).gba",
+  "game-codes": [
+    "ASIE-01"
+  ],
+  "codes": [
+    {
+      "title": "Infinite money",
+      "code": "83003944+FFFF"
+    },
+    {
+      "title": "Max money",
+      "code": "83003944+967F 83003946+0098"
+    },
+    {
+      "title": "Max popularity",
+      "code": "83003972+7FF8"
+    },
+    {
+      "title": "Hunger meter never goes down",
+      "code": "330039F3+0063"
+    },
+    {
+      "title": "Shower meter never goes down",
+      "code": "330039F7+0063"
+    },
+    {
+      "title": "Bed meter never goes down",
+      "code": "330039FB+0063"
+    },
+    {
+      "title": "Relationship meter never goes down",
+      "code": "330039FF+0063"
+    },
+    {
+      "title": "Rest meter never goes down",
+      "code": "33003A03+0063"
+    },
+    {
+      "title": "Bathroom meter never goes down",
+      "code": "33003A07+0063"
+    },
+    {
+      "title": "TV meter never goes down",
+      "code": "33003A0B+0063"
+    },
+    {
+      "title": "House meter never goes down",
+      "code": "33003A0F+0063"
+    },
+    {
+      "title": "Max aluminum cans",
+      "code": "33003A20+0063"
+    },
+    {
+      "title": "Max old glass jars",
+      "code": "33003A21+0063"
+    },
+    {
+      "title": "Max mechanical cogs",
+      "code": "33003A22+0063"
+    },
+    {
+      "title": "Max nuclear fuel rods",
+      "code": "33003A23+0063"
+    },
+    {
+      "title": "Max 3-Eared mice",
+      "code": "33003A24+0063"
+    },
+    {
+      "title": "Max Neat",
+      "code": "3300396A+000A"
+    },
+    {
+      "title": "Max Outgoing",
+      "code": "3300396B+000A"
+    },
+    {
+      "title": "Max Active",
+      "code": "3300396C+000A"
+    },
+    {
+      "title": "Max Playful",
+      "code": "3300396D+000A"
+    },
+    {
+      "title": "Max Nice",
+      "code": "3300396E+000A"
+    },
+    {
+      "title": "Max Cooking",
+      "code": "330039DB+000A"
+    },
+    {
+      "title": "Max Mechanical",
+      "code": "330039DF+000A"
+    },
+    {
+      "title": "Max Creativity",
+      "code": "330039E3+000A"
+    },
+    {
+      "title": "Max Body",
+      "code": "330039E7+000A"
+    },
+    {
+      "title": "Max Logic",
+      "code": "330039EB+000A"
+    },
+    {
+      "title": "Max Charisma",
+      "code": "330039EF+000A"
+    },
+    {
+      "title": "Max Affection",
+      "code": "43003978+6400 00000018+0004"
+    },
+    {
+      "title": "Press R to speed up time",
+      "code": "74000130+02FF E300394C+0010"
+    }
+  ]
+}

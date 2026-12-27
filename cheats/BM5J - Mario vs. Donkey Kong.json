@@ -1,34 +1,32 @@
 {
-  "filename": "Mario vs. Donkey Kong.gba",
+  "filename": "Mario vs. Donkey Kong (Japan).gba",
   "game-codes": [
-    "BM5E-00",
-    "BM5J-00",
-    "BM5P-00"
+    "BM5J-00"
   ],
   "codes": [
     {
       "title": "Infinite time",
-      "code": "83000B54+4500"
+      "code": "83000BB4+4500"
     },
     {
       "title": "Have bonus packages",
-      "code": "83001A30+0202 33001A32+0002"
+      "code": "83001AA0+0202 33001AA2+0002"
     },
     {
       "title": "Have T O Y letters",
-      "code": "83001A34+0101 33001A33+0001"
+      "code": "83001AA4+0101 33001AA3+0001"
     },
     {
       "title": "Have mini Marios in the box",
-      "code": "33001BA0+0006"
+      "code": "33001C10+0006"
     },
     {
       "title": "Infinite Lives",
-      "code": "33000BBC+0009"
+      "code": "33000C1C+0009"
     },
     {
       "title": "Infinite key time",
-      "code": "83001A80+0300"
+      "code": "83001AF0+0300"
     },
     {
       "title": "Press Select to cripple DK",

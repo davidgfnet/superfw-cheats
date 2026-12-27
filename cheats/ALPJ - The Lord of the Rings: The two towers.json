@@ -1,0 +1,48 @@
+{
+  "filename": "The Lord of the Rings - The Two Towers (Japan).gba",
+  "game-codes": [
+    "ALPJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP",
+      "code": "830036D8+03E7"
+    },
+    {
+      "title": "Maximum HP",
+      "code": "8300373C+03E7"
+    },
+    {
+      "title": "Infinite SP",
+      "code": "830036DA+03E7"
+    },
+    {
+      "title": "Maximum SP",
+      "code": "8300373E+03E7"
+    },
+    {
+      "title": "Infinite attribute points",
+      "code": "330036E7+00FF"
+    },
+    {
+      "title": "Infinite skill points",
+      "code": "330036E8+00FF"
+    },
+    {
+      "title": "Quick Exp. gain",
+      "code": "330036D6+00FF"
+    },
+    {
+      "title": "Hyper Mode",
+      "code": "33003A34+0000"
+    },
+    {
+      "title": "All artifacts",
+      "code": "3300479F+00FF"
+    },
+    {
+      "title": "50,000 Gems",
+      "code": "830036DC+C350"
+    }
+  ]
+}

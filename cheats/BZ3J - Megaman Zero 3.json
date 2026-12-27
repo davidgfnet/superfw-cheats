@@ -1,0 +1,156 @@
+{
+  "filename": "Mega Man Zero 3 (Japan).gba",
+  "game-codes": [
+    "BZ3J-00"
+  ],
+  "codes": [
+    {
+      "title": "Unlock bonus Mini-Game menu",
+      "code": "820021CA+443E"
+    },
+    {
+      "title": "Enable all minigames",
+      "code": "820021CA+443E 820021CC+504A 820021CE+5C56 320021D0+0061"
+    },
+    {
+      "title": "No misses (Ciel Mini-Game)",
+      "code": "32031973+0000"
+    },
+    {
+      "title": "Press L+R to refill timer (Leviathan Mini-Game)",
+      "code": "74000130+00FF 8203194C+0708"
+    },
+    {
+      "title": "Infinite lives (Phantom Mini-Game)",
+      "code": "72031A00+0203 82031A00+0303"
+    },
+    {
+      "title": "Infinite lives (Zero, Copy X & Harpuia Mini-Games)",
+      "code": "72031938+0002 82031938+0003"
+    },
+    {
+      "title": "Unlock EXE Enemies in Cyberspace",
+      "code": "820021F0+FFFF"
+    },
+    {
+      "title": "Infinite lives (Mini-Game 1)",
+      "code": "32031938+0004"
+    },
+    {
+      "title": "Infinite double jumps",
+      "code": "32037D7A+0000"
+    },
+    {
+      "title": "Low game time",
+      "code": "82036F7C+0000"
+    },
+    {
+      "title": "S Rank",
+      "code": "32036F71+0006"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "32036F70+0009"
+    },
+    {
+      "title": "Invincible",
+      "code": "32037CF4+0002"
+    },
+    {
+      "title": "Infinite health",
+      "code": "32037D04+0020"
+    },
+    {
+      "title": "Have double health bar",
+      "code": "32036D05+0001"
+    },
+    {
+      "title": "Infinite crystals",
+      "code": "82037D1A+270F"
+    },
+    {
+      "title": "Infinite Dash",
+      "code": "32037D70+00FF"
+    },
+    {
+      "title": "Have reserve tanks",
+      "code": "82037D1C+2020 82037D1E+2020"
+    },
+    {
+      "title": "Have all weapons",
+      "code": "32037D2A+000F"
+    },
+    {
+      "title": "Have all armor upgrades",
+      "code": "32037D2B+00FF 82037D2C+FFFF"
+    },
+    {
+      "title": "Have all EX parts",
+      "code": "82037D28+FFFF"
+    },
+    {
+      "title": "Have all chips",
+      "code": "42036E78+FFFF 00000017+0002"
+    },
+    {
+      "title": "Have all HP upgrades",
+      "code": "42036ED8+0F0F 00000004+0002"
+    },
+    {
+      "title": "Spike protection upgrade",
+      "code": "82036EF2+0F0F"
+    },
+    {
+      "title": "Have all Cyber-Elves used",
+      "code": "42036ED8+0F0F 00000025+0002"
+    },
+    {
+      "title": "Quick weapon charge",
+      "code": "72037D3C+0606 82037D3C+C8C8"
+    },
+    {
+      "title": "Have all Elves fully grown",
+      "code": "42036ED8+0505 00000025+0002"
+    },
+    {
+      "title": "Jump through ceilings",
+      "code": "74000130+03FE E2037CB8+FCB0"
+    },
+    {
+      "title": "Hold L+A for moon-jump",
+      "code": "72001EB0+FE01 32037C6E+0000"
+    },
+    {
+      "title": "Infinite time in timed events",
+      "code": "8202FFE4+0690"
+    },
+    {
+      "title": "1-Kill needed to pass timed event",
+      "code": "7202FFE8+0000 8202FFE8+0018"
+    },
+    {
+      "title": "Press Select to drain boss' energy",
+      "code": "74000130+03FB 8203BB04+0001 74000130+03FB 8203BA20+0001"
+    },
+    {
+      "title": "Jump to last stage",
+      "code": "8202FDC4+FFAF"
+    },
+    {
+      "title": "Insane full base makeover",
+      "code": "420021A6+FFFF 00000025+0002"
+    },
+    {
+      "title": "Boss has triple health (use Select+Start)",
+      "code": "74000130+03F3 3203BB04+0060 74000130+03F3 3203BA20+0060"
+    },
+    {
+      "title": "255 enemies killed, scores an extra 15 points",
+      "code": "3202FE2E+00FF"
+    },
+    {
+      "title": "Zero damage taken, scores another extra 15 points",
+      "code": "3202FE2E+0000"
+    }
+  ]
+}

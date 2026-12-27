@@ -1,0 +1,20 @@
+{
+  "filename": "Kingdom Hearts - Chain of Memories (Europe).gba",
+  "game-codes": [
+    "B8CP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite Mobile Points",
+      "code": "8203A334+869F 8203A336+0001"
+    },
+    {
+      "title": "Only 1 exp for level up",
+      "code": "8203A2C4+0001"
+    },
+    {
+      "title": "Max HP",
+      "code": "8203A2B8+03E7"
+    }
+  ]
+}

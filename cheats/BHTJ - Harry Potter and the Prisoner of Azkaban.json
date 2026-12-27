@@ -1,0 +1,28 @@
+{
+  "filename": "Harry Potter and the Prisoner of Azkaban (Japan).gba",
+  "game-codes": [
+    "BHTJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Quick Level-Up",
+      "code": "830026F0+03E7"
+    },
+    {
+      "title": "Infinite Sickles (Cash)",
+      "code": "830031E0+270F"
+    },
+    {
+      "title": "Max Cards",
+      "code": "43003238+0909 00000019+0002"
+    },
+    {
+      "title": "Almost all Cards",
+      "code": "4300326A+FFFF 00000003+0002 83003270+0BFF"
+    },
+    {
+      "title": "Full Folio Bruti",
+      "code": "430031F0+0303 0000001B+0002"
+    }
+  ]
+}

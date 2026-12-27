@@ -1,0 +1,40 @@
+{
+  "filename": "Pokemon Mystery Dungeon - Red Rescue Team (Japan).gba",
+  "game-codes": [
+    "B24J-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP",
+      "code": "420041AA+03E7 00000004+0208"
+    },
+    {
+      "title": "Infinite Belly",
+      "code": "820042D8+0063"
+    },
+    {
+      "title": "Max Belly size",
+      "code": "820042DC+00FF"
+    },
+    {
+      "title": "Max experience",
+      "code": "420041B4+967F 00000002+0208 420041B6+0098 00000002+0208"
+    },
+    {
+      "title": "Max Pokedollars",
+      "code": "82038518+423F 8203851A+000F"
+    },
+    {
+      "title": "1st Pokemon level 100",
+      "code": "320041A5+0064"
+    },
+    {
+      "title": "Set encounter rate to max",
+      "code": "32004162+0023"
+    },
+    {
+      "title": "Max stats for all Pokemon (in battle)",
+      "code": "420041B0+FFFF 00000004+0208 420041B2+FFFF 00000004+0208"
+    }
+  ]
+}

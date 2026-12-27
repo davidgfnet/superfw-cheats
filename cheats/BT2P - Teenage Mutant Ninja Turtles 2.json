@@ -1,17 +1,12 @@
 {
-  "filename": "Teenage Mutant Ninja Turtles 2 - Battle Nexus.gba",
+  "filename": "Teenage Mutant Ninja Turtles 2 - Battle Nexus (Europe).gba",
   "game-codes": [
-    "BT2E-00",
     "BT2P-00"
   ],
   "codes": [
     {
       "title": "Invincible",
-      "code": "3201548E+0003 3300090A+0003 83000908+0001"
-    },
-    {
-      "title": "Infinite time",
-      "code": "33006370+0063"
+      "code": "320154BE+0003 3300090A+0003 83000908+0001"
     },
     {
       "title": "Infinite health",
@@ -19,7 +14,7 @@
     },
     {
       "title": "Infinite bombs",
-      "code": "32019F2C+0003 330009F4+0003"
+      "code": "32019F58+0003 330009F4+0003"
     },
     {
       "title": "Have all stages unlocked",
@@ -59,7 +54,7 @@
     },
     {
       "title": "Walk through walls",
-      "code": "74000130+03DB E20105A8+FD40 74000130+03EB E20105A8+0360"
+      "code": "74000130+03DB E20105D8+FD40 74000130+03EB E20105D8+0360"
     },
     {
       "title": "Press Up+Select to have weapon & all cards",
@@ -87,11 +82,11 @@
     },
     {
       "title": "Shoot charged shots on vehicles",
-      "code": "72015490+0001 82015490+0003 82019F10+1500 830009D4+1500"
+      "code": "720154C0+0001 820154C0+0003 82019F3C+1500 830009D4+1500"
     },
     {
       "title": "Infinite health - vehicle levels",
-      "code": "3201544E+0048 32019EE1+0048"
+      "code": "3201547E+0048 32019F0D+0048"
     }
   ]
 }

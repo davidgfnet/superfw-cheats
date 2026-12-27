@@ -1,7 +1,6 @@
 {
-  "filename": "The Incredibles.gba",
+  "filename": "The Incredibles (Europe).gba",
   "game-codes": [
-    "BICE-00",
     "BICX-00"
   ],
   "codes": [
@@ -11,11 +10,11 @@
     },
     {
       "title": "Infinite health",
-      "code": "3201DBE5+0020"
+      "code": "3201DBF5+0020"
     },
     {
       "title": "Infinite super bar",
-      "code": "3201DC31+0020"
+      "code": "3201DC41+0020"
     },
     {
       "title": "Infinite double jumps",

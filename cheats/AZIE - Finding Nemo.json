@@ -1,0 +1,20 @@
+{
+  "filename": "Finding Nemo (USA).gba",
+  "game-codes": [
+    "AZIE-00"
+  ],
+  "codes": [
+    {
+      "title": "Unlock all levels",
+      "code": "32003404+000C"
+    },
+    {
+      "title": "Max bubble rings",
+      "code": "82002F64+03E7"
+    },
+    {
+      "title": "Max star rings",
+      "code": "82002F68+03E7"
+    }
+  ]
+}

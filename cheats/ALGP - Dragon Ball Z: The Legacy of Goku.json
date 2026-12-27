@@ -1,0 +1,36 @@
+{
+  "filename": "Dragon Ball Z - The Legacy of Goku (Europe).gba",
+  "game-codes": [
+    "ALGP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP",
+      "code": "82013270+FFFF"
+    },
+    {
+      "title": "Lots of Ki",
+      "code": "82013278+FFFF"
+    },
+    {
+      "title": "Infinite flight power",
+      "code": "830007A8+6300"
+    },
+    {
+      "title": "Quick level gain",
+      "code": "820132A8+FFFF"
+    },
+    {
+      "title": "Have Saiyan hair",
+      "code": "8200389C+1F64 83000A00+A9F4"
+    },
+    {
+      "title": "Have all powers",
+      "code": "8300004C+0729"
+    },
+    {
+      "title": "Press L+direction to walk through walls",
+      "code": "74000130+01BF E30007BE+FFEF 74000130+017F E30007BE+0010 74000130+01DF E30007BC+FFEF 74000130+01EF E30007BC+0010"
+    }
+  ]
+}

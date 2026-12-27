@@ -1,0 +1,20 @@
+{
+  "filename": "ChuChu Rocket! (Japan).gba",
+  "game-codes": [
+    "ACRJ-00"
+  ],
+  "codes": [
+    {
+      "title": "All normal stage challenges complete",
+      "code": "830042A8+FFFF 830042AA+FFFF"
+    },
+    {
+      "title": "All original stage challenges complete",
+      "code": "830042AC+FFFF 830042AE+FFFF"
+    },
+    {
+      "title": "Infinite time (stage challenge)",
+      "code": "83002DB8+3B03"
+    }
+  ]
+}

@@ -1,8 +1,7 @@
 {
-  "filename": "Daredevil.gba",
+  "filename": "Daredevil (Germany).gba",
   "game-codes": [
-    "AVLD-00",
-    "AVLE-00"
+    "AVLD-00"
   ],
   "codes": [
     {
@@ -15,11 +14,11 @@
     },
     {
       "title": "Infinite sense",
-      "code": "8300640E+0384"
+      "code": "8300641E+0384"
     },
     {
       "title": "Infinite lives",
-      "code": "33005296+0009"
+      "code": "330052A6+0009"
     },
     {
       "title": "Multi jump",
@@ -27,15 +26,15 @@
     },
     {
       "title": "Have billy club",
-      "code": "33005294+0001 33006492+0010"
+      "code": "330052A4+0001 330064A2+0010"
     },
     {
       "title": "Have double strength",
-      "code": "33006496+0010"
+      "code": "330064A6+0010"
     },
     {
       "title": "Unlock All Secrets",
-      "code": "43006580+0101 00000014+0002"
+      "code": "43006590+0101 00000014+0002"
     }
   ]
 }
