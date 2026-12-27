@@ -14,6 +14,10 @@
       "code": "83003A26+0000 33004DA8+0007"
     },
     {
+      "title": "Max ship speed",
+      "code": "33004D9D+0004"
+    },
+    {
       "title": "Quick score gain",
       "code": "83004D3C+FFFF"
     },

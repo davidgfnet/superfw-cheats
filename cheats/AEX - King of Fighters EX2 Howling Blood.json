@@ -14,6 +14,14 @@
       "code": "3200AA74+0066"
     },
     {
+      "title": "1-hit death (P1)",
+      "code": "7200A818+0066 8200A818+0001"
+    },
+    {
+      "title": "1-hit death (P2)",
+      "code": "7200AA74+0066 8200AA74+0001"
+    },
+    {
       "title": "Infinite power (P1)",
       "code": "8200A7C8+9000 8200A830+9000"
     },

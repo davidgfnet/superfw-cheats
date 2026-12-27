@@ -6,6 +6,10 @@
   ],
   "codes": [
     {
+      "title": "Weak opponent",
+      "code": "7201D378+1F40 8201D378+0FA0"
+    },
+    {
       "title": "Access all duelists",
       "code": "42011426+6300 0000001C+0004"
     }

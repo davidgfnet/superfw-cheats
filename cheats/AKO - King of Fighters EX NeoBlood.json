@@ -20,6 +20,14 @@
       "code": "820023F8+0064"
     },
     {
+      "title": "1-hit death (P1)",
+      "code": "720023E0+0064 820023E0+0001"
+    },
+    {
+      "title": "1-hit death (P2)",
+      "code": "720023F8+0064 820023F8+0001"
+    },
+    {
       "title": "Max special (P1)",
       "code": "820023EC+03E7"
     },

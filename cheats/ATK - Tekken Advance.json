@@ -23,12 +23,32 @@
       "code": "83005852+008C"
     },
     {
+      "title": "1-hit death (P1)",
+      "code": "730047A2+008C 830047A2+0001"
+    },
+    {
+      "title": "1-hit death (P2)",
+      "code": "73005852+008C 83005852+0001"
+    },
+    {
       "title": "No health (P1)",
       "code": "830047A2+0000"
     },
     {
       "title": "No health (P2)",
       "code": "83005852+0000"
+    },
+    {
+      "title": "P1 needs 1 win to win",
+      "code": "7300244E+0000 3300244E+0001"
+    },
+    {
+      "title": "P1 never wins",
+      "code": "3300244E+0000"
+    },
+    {
+      "title": "P2 never wins",
+      "code": "3300244F+0000"
     }
   ]
 }

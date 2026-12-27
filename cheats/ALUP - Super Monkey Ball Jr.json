@@ -21,6 +21,18 @@
       "code": "82002C4C+E0FF 82002C4E+05F5"
     },
     {
+      "title": "Unlock Monkey Fight",
+      "code": "32002C51+0001"
+    },
+    {
+      "title": "Unlock Monkey Bowling",
+      "code": "32002C52+0001"
+    },
+    {
+      "title": "Unlock Monkey Golf",
+      "code": "32002C53+0001"
+    },
+    {
       "title": "Unlock Master stages",
       "code": "32002C56+0001"
     }

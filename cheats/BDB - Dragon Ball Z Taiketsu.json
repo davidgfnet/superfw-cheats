@@ -9,6 +9,10 @@
       "code": "330035C6+0029"
     },
     {
+      "title": "Press Select for 1-hit kill (P2)",
+      "code": "D0000020+0004 330037F2+0001"
+    },
+    {
       "title": "Infinite time",
       "code": "33004F8E+0000"
     },
@@ -27,6 +31,10 @@
     {
       "title": "Unlock all images",
       "code": "330002AA+0014"
+    },
+    {
+      "title": "Unlock all songs",
+      "code": "330002AB+0009"
     },
     {
       "title": "Unlock all modes",
