@@ -1,0 +1,16 @@
+{
+  "filename": "Yu Yu Hakusho - Ghostfiles - Spirit Detective.gba",
+  "game-codes": [
+    "BYYE-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health (all)",
+      "code": "43001020+2710 00000004+0008"
+    },
+    {
+      "title": "Unlock extras menu",
+      "code": "33007E52+0001"
+    }
+  ]
+}

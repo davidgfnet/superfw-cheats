@@ -1,0 +1,26 @@
+{
+  "filename": "Klonoa - Empire of Dreams.gba",
+  "game-codes": [
+    "AKLE-00",
+    "AKLP-00",
+    "AKLJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "33005220+0003"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "3300526C+0003"
+    },
+    {
+      "title": "Infinite health & have all items",
+      "code": "83005220+73DF"
+    },
+    {
+      "title": "Press A to float",
+      "code": "D0000020+0001 83005248+FDF2"
+    }
+  ]
+}

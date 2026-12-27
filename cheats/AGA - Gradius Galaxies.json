@@ -1,0 +1,25 @@
+{
+  "filename": "Gradius Galaxies.gba",
+  "game-codes": [
+    "AGAE-00",
+    "AGAP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite lives",
+      "code": "83004D46+0009"
+    },
+    {
+      "title": "Have all powerups",
+      "code": "83003A26+0000 33004DA8+0007"
+    },
+    {
+      "title": "Quick score gain",
+      "code": "83004D3C+FFFF"
+    },
+    {
+      "title": "Max score",
+      "code": "83004D3C+423F 83004D3E+000F"
+    }
+  ]
+}

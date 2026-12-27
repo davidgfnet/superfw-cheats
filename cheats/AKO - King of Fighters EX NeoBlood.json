@@ -1,0 +1,43 @@
+{
+  "filename": "The King of Fighters EX - NeoBlood.gba",
+  "game-codes": [
+    "AKOE-00",
+    "AKOE-01",
+    "AKOP-00",
+    "AKOJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite time",
+      "code": "82000A8A+FFFF"
+    },
+    {
+      "title": "Infinite health (P1)",
+      "code": "820023E0+0064"
+    },
+    {
+      "title": "Infinite health (P2)",
+      "code": "820023F8+0064"
+    },
+    {
+      "title": "Max special (P1)",
+      "code": "820023EC+03E7"
+    },
+    {
+      "title": "No special (P1)",
+      "code": "820023EC+0000"
+    },
+    {
+      "title": "Max special (P2)",
+      "code": "82002404+03E7"
+    },
+    {
+      "title": "No special (P2)",
+      "code": "82002404+0000"
+    },
+    {
+      "title": "Press L+R+Start for instant win",
+      "code": "74000130+00F7 320023F8+0000"
+    }
+  ]
+}

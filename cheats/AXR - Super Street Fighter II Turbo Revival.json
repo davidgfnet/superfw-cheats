@@ -1,0 +1,46 @@
+{
+  "filename": "Super Street Fighter II Turbo - Revival.gba",
+  "game-codes": [
+    "AXRE-00",
+    "AXRP-00",
+    "AXRP-01"
+  ],
+  "codes": [
+    {
+      "title": "Infinite time",
+      "code": "33002254+0063"
+    },
+    {
+      "title": "Infinite health (P1)",
+      "code": "830064C2+00B4"
+    },
+    {
+      "title": "Infinite health (P2)",
+      "code": "830068D2+00B4"
+    },
+    {
+      "title": "Max super meter (P1)",
+      "code": "330066D4+0030"
+    },
+    {
+      "title": "No super meter (P1)",
+      "code": "330066D4+0000"
+    },
+    {
+      "title": "Max super meter (P2)",
+      "code": "33006AE4+0030"
+    },
+    {
+      "title": "No super meter (P2)",
+      "code": "33006AE4+0000"
+    },
+    {
+      "title": "P1 needs 1 win to win",
+      "code": "7300677C+0000 8300677C+0001"
+    },
+    {
+      "title": "Max VS points",
+      "code": "820071C8+270F"
+    }
+  ]
+}

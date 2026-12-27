@@ -1,0 +1,45 @@
+{
+  "filename": "The King of Fighters EX2 - Howling Blood.gba",
+  "game-codes": [
+    "AEXE-00",
+    "AEXJ-01"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health (P1)",
+      "code": "3200A818+0066"
+    },
+    {
+      "title": "Infinite health (P2)",
+      "code": "3200AA74+0066"
+    },
+    {
+      "title": "Infinite power (P1)",
+      "code": "8200A7C8+9000 8200A830+9000"
+    },
+    {
+      "title": "No power (P1)",
+      "code": "8200A7C8+0000 8200A830+0000"
+    },
+    {
+      "title": "Infinite power (P2)",
+      "code": "8200AA24+9000 8200AA8C+9000"
+    },
+    {
+      "title": "No power (P2)",
+      "code": "8200AA24+0000 8200AA8C+0000"
+    },
+    {
+      "title": "Infinite striker bombs (P1)",
+      "code": "3200A8D7+0005"
+    },
+    {
+      "title": "Infinite striker bombs (P2)",
+      "code": "3200AB33+0005"
+    },
+    {
+      "title": "No striker bombs (P2)",
+      "code": "3200AB33+0000"
+    }
+  ]
+}

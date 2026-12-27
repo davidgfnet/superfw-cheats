@@ -1,0 +1,29 @@
+{
+  "filename": "Ninja Five-0.gba",
+  "game-codes": [
+    "ANXE-00",
+    "ANXP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "33001F10+0050"
+    },
+    {
+      "title": "Max energy",
+      "code": "33001F24+0050"
+    },
+    {
+      "title": "Press A for moon jump",
+      "code": "D0000020+0001 83000DCC+027A"
+    },
+    {
+      "title": "Unlock Time Trial",
+      "code": "33003C0A+0001 43003C04+FFFF 00000003+0002"
+    },
+    {
+      "title": "Unlock all difficulties",
+      "code": "83003C02+FFFF"
+    }
+  ]
+}

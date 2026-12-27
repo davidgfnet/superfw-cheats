@@ -1,0 +1,21 @@
+{
+  "filename": "Fire Emblem - The Sacred Stones.gba",
+  "game-codes": [
+    "BE8E-00",
+    "BE8P-00"
+  ],
+  "codes": [
+    {
+      "title": "Max & infinite HP (all allies)",
+      "code": "4202BE5E+6363 00000016+0048"
+    },
+    {
+      "title": "Max stats (all allies)",
+      "code": "4202BE60+6363 00000016+0048 4202BE62+6363 00000016+0048 4202BE64+6363 00000016+0048"
+    },
+    {
+      "title": "Quick level up",
+      "code": "3203A4F5+0063"
+    }
+  ]
+}

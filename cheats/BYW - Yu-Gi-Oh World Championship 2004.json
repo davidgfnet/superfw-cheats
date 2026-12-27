@@ -1,0 +1,13 @@
+{
+  "filename": "Yu-Gi-Oh! - World Championship Tournament 2004.gba",
+  "game-codes": [
+    "BYWE-00",
+    "BYWP-00"
+  ],
+  "codes": [
+    {
+      "title": "Access all duelists",
+      "code": "42011426+6300 0000001C+0004"
+    }
+  ]
+}
