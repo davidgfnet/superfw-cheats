@@ -1,0 +1,45 @@
+{
+  "filename": "Star Wars - Episode III - Revenge of the Sith.gba",
+  "game-codes": [
+    "BE3E-00",
+    "BE3P-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "830077AE+6D6D"
+    },
+    {
+      "title": "Max health",
+      "code": "8300775A+6D6D"
+    },
+    {
+      "title": "Infinite force",
+      "code": "830077B0+7373"
+    },
+    {
+      "title": "Max force",
+      "code": "8300775C+7373"
+    },
+    {
+      "title": "Full fury meter",
+      "code": "830077B4+6868"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "830077B2+0303"
+    },
+    {
+      "title": "Max strength",
+      "code": "8300775E+6363"
+    },
+    {
+      "title": "Have all fury attacks",
+      "code": "83007764+0303"
+    },
+    {
+      "title": "Have all force skills",
+      "code": "4300774E+6969 00000006+0002"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "filename": "Super Monkey Ball Jr. (Europe).gba",
+  "game-codes": [
+    "ALUP-00"
+  ],
+  "codes": [
+    {
+      "title": "Stop timer",
+      "code": "33001A20+0005"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "32002ADC+0004"
+    },
+    {
+      "title": "Press Select to skip stage",
+      "code": "D0000020+0004 33001C94+0001"
+    },
+    {
+      "title": "Max play points",
+      "code": "82002C4C+E0FF 82002C4E+05F5"
+    },
+    {
+      "title": "Unlock Master stages",
+      "code": "32002C56+0001"
+    }
+  ]
+}

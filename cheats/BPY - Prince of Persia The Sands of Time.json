@@ -1,0 +1,34 @@
+{
+  "filename": "Prince of Persia - The Sands of Time.gba",
+  "game-codes": [
+    "BPYE-00",
+    "BPYE-01",
+    "BPYP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP",
+      "code": "33007772+0084"
+    },
+    {
+      "title": "Max HP/strength/defense",
+      "code": "330077C8+0003"
+    },
+    {
+      "title": "Infinite Sands of Time meter",
+      "code": "33007771+0080"
+    },
+    {
+      "title": "Have all medals",
+      "code": "8300777C+FFFF 8300777E+FFFF"
+    },
+    {
+      "title": "Have all items",
+      "code": "830077C0+FFFF"
+    },
+    {
+      "title": "Have magical rings",
+      "code": "330077C2+0003"
+    }
+  ]
+}

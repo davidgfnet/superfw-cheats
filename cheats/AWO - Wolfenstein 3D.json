@@ -1,0 +1,24 @@
+{
+  "filename": "Wolfenstein 3D.gba",
+  "game-codes": [
+    "AWOE-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "8200B0E2+0064"
+    },
+    {
+      "title": "Infinite ammo",
+      "code": "8200B0E4+0063"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "8200B0E0+0005"
+    },
+    {
+      "title": "Have all keys",
+      "code": "8200B0E6+FFFF"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "filename": "Star Wars - The New Droid Army.gba",
+  "game-codes": [
+    "A2WE-00",
+    "A2WP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite force",
+      "code": "72025F68+0001 32025FC5+00FF 72025D38+0001 32025D95+00FF 72025D58+0001 32025DB5+00FF"
+    },
+    {
+      "title": "Max force",
+      "code": "72025F68+0001 32025FD9+00FF 72025D38+0001 32025DA9+00FF 72025D58+0001 32025DC9+00FF"
+    },
+    {
+      "title": "Powers use no force",
+      "code": "72025F68+0001 82025FCC+0000 72025D38+0001 82025D9C+0000 72025D58+0001 82025DBC+0000"
+    }
+  ]
+}
