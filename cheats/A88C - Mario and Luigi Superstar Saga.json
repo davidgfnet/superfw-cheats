@@ -9,12 +9,40 @@
       "code": "820048E0+270F"
     },
     {
+      "title": "Quick Level Up (In-Battle)",
+      "code": "83003FA2+FFFF"
+    },
+    {
       "title": "Hold Select For Stat Bonus Always +9",
       "code": "74000130+03FB 33003FC2+0009"
     },
     {
       "title": "Press R+A For 9 Spirits (HooHoo Mountain)",
       "code": "74000130+02FE 32004EFC+0009"
+    },
+    {
+      "title": "Infinite Lives In Jump Rope Game",
+      "code": "830068AA+0000 8300692A+0000"
+    },
+    {
+      "title": "Have All Weapons/Abilities",
+      "code": "82004338+FFFF"
+    },
+    {
+      "title": "Have Map",
+      "code": "2200433C+0032"
+    },
+    {
+      "title": "Have All Items",
+      "code": "420048E2+6363 0000000D+0002"
+    },
+    {
+      "title": "Have All Beans",
+      "code": "82004902+6363 82004904+6363"
+    },
+    {
+      "title": "Have All Key Items",
+      "code": "4200490A+FFFF 00000004+0002"
     },
     {
       "title": "Access Debug Room",

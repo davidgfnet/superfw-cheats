@@ -9,6 +9,10 @@
       "code": "33003516+0029"
     },
     {
+      "title": "Press Select for 1-hit kill (P2)",
+      "code": "D0000020+0004 33003742+0001"
+    },
+    {
       "title": "Infinite time",
       "code": "33004EDE+0000"
     },
@@ -19,6 +23,26 @@
     {
       "title": "Unlock all fighters",
       "code": "83000A5C+FFFF"
+    },
+    {
+      "title": "Unlock all bios",
+      "code": "330002A9+000F"
+    },
+    {
+      "title": "Unlock all images",
+      "code": "330002AA+0014"
+    },
+    {
+      "title": "Unlock all songs",
+      "code": "330002AB+0009"
+    },
+    {
+      "title": "Unlock all modes",
+      "code": "330002AC+0003"
+    },
+    {
+      "title": "Unlock all settings",
+      "code": "330002AD+0007"
     }
   ]
 }

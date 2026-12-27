@@ -5,6 +5,10 @@
   ],
   "codes": [
     {
+      "title": "Low completion time",
+      "code": "8300013C+0100"
+    },
+    {
       "title": "Stop event timer",
       "code": "8300090C+00DA"
     },

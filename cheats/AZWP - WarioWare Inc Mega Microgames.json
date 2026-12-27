@@ -17,8 +17,16 @@
       "code": "83000EC4+0088 830048B4+0088"
     },
     {
+      "title": "Complete grid",
+      "code": "42000100+0101 00000078+0002"
+    },
+    {
       "title": "Have all levels cleared",
       "code": "42000028+0003 0000000A+0008 42000BF0+0100 0000000A+0038"
+    },
+    {
+      "title": "Unlock all extras",
+      "code": "42000078+0003 00000011+0008"
     }
   ]
 }

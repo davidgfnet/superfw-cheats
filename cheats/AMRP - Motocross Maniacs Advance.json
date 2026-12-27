@@ -35,6 +35,10 @@
     {
       "title": "Unlock all players",
       "code": "33006D40+0003"
+    },
+    {
+      "title": "Unlock all cups",
+      "code": "83006D4E+FFFF"
     }
   ]
 }

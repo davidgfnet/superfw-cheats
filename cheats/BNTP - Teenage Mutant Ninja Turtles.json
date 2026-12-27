@@ -13,8 +13,16 @@
       "code": "320030ED+0048"
     },
     {
+      "title": "Press Select to weaken bosses",
+      "code": "D0000020+0004 33004902+0000"
+    },
+    {
       "title": "Walk on air",
       "code": "D0000020+0004 820053EC+13D9 D0000020+0200 820053EC+83D9"
+    },
+    {
+      "title": "1-hit destroys sewer door",
+      "code": "8202D04C+0001"
     },
     {
       "title": "Max score",
@@ -37,8 +45,28 @@
       "code": "74000130+027F 83005570+0003"
     },
     {
+      "title": "1-hit kills enemies/bosses",
+      "code": "43004902+0000 00000006+0098"
+    },
+    {
       "title": "Mega jump",
       "code": "D0000020+0001 E200538C+0030"
+    },
+    {
+      "title": "Infinite bombs for car",
+      "code": "7202D19C+0003 8202D19C+0000"
+    },
+    {
+      "title": "Maximum power bar",
+      "code": "830055CC+1F00 8202FFAC+2000"
+    },
+    {
+      "title": "Have all 100 crystals (Michelangelo)",
+      "code": "7202D0C8+0000 8202D0C8+0064"
+    },
+    {
+      "title": "Max speed bar (Raph)",
+      "code": "D0000020+0002 8202E334+4400"
     }
   ]
 }

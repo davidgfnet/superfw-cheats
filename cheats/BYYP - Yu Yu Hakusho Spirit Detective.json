@@ -11,6 +11,10 @@
     {
       "title": "Infinite spirit energy (all)",
       "code": "43001012+2710 00000004+0008"
+    },
+    {
+      "title": "Unlock extras menu",
+      "code": "33007E52+0001"
     }
   ]
 }

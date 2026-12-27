@@ -5,12 +5,20 @@
   ],
   "codes": [
     {
+      "title": "Unlimited time",
+      "code": "83000BFC+0509"
+    },
+    {
       "title": "Unlimited hearts",
       "code": "3300191C+0008"
     },
     {
       "title": "Max heart gauge",
       "code": "33001920+0008"
+    },
+    {
+      "title": "Max coins",
+      "code": "83000C04+0909 83000C06+0909"
     },
     {
       "title": "Press R+L+Right for max medals",
@@ -23,6 +31,26 @@
     {
       "title": "Press Select+L+R to reduce Boss HP to 2",
       "code": "D0000020+0304 33000A4D+0002"
+    },
+    {
+      "title": "Have Upper-Right Gem Piece",
+      "code": "33000C13+0001"
+    },
+    {
+      "title": "Have Lower-Right Gem Piece",
+      "code": "33000C14+0001"
+    },
+    {
+      "title": "Have Upper-Left Gem Piece",
+      "code": "33000C15+0001"
+    },
+    {
+      "title": "Have Lower-Left Gem Piece",
+      "code": "33000C16+0001"
+    },
+    {
+      "title": "Have Compact Disc",
+      "code": "33000C17+0001"
     },
     {
       "title": "Press R+L+Down To Have Key",
