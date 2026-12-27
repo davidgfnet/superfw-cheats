@@ -6,8 +6,16 @@
   ],
   "codes": [
     {
+      "title": "Infinite LP",
+      "code": "8201BFB4+1F40"
+    },
+    {
       "title": "Weak opponent",
       "code": "7201D378+1F40 8201D378+0FA0"
+    },
+    {
+      "title": "Have all cards (enable after starting a game)",
+      "code": "42010016+0303 0000023A+0002"
     },
     {
       "title": "Access all duelists",

@@ -19,6 +19,10 @@
     {
       "title": "Max all items & keys",
       "code": "4203DC6E+0063 0000002A+0002"
+    },
+    {
+      "title": "Infinite life",
+      "code": "8203D8FA+1388"
     }
   ]
 }

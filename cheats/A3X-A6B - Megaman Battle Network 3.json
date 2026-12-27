@@ -24,8 +24,20 @@
       "code": "820018F8+270F"
     },
     {
+      "title": "No random battles",
+      "code": "82001DDC+0000"
+    },
+    {
       "title": "99MB regular memory",
       "code": "32001897+0063"
+    },
+    {
+      "title": "Allow 30 mega chips in folder",
+      "code": "32005784+001E"
+    },
+    {
+      "title": "Allow 20 giga chips in folder",
+      "code": "32005785+0014"
     },
     {
       "title": "Have all SubChips",
@@ -34,6 +46,10 @@
     {
       "title": "Have Navi Customizer",
       "code": "32000041+00C8"
+    },
+    {
+      "title": "Max Navi Customizer size",
+      "code": "32001A21+0002"
     }
   ]
 }

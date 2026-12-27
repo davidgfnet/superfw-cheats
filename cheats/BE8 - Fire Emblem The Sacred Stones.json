@@ -6,6 +6,10 @@
   ],
   "codes": [
     {
+      "title": "Max gold",
+      "code": "8202BCF8+423F 8202BCFA+000F"
+    },
+    {
       "title": "Max & infinite HP (all allies)",
       "code": "4202BE5E+6363 00000016+0048"
     },
@@ -16,6 +20,18 @@
     {
       "title": "Quick level up",
       "code": "3203A4F5+0063"
+    },
+    {
+      "title": "Infinite turns (allies 1-4)",
+      "code": "7202BE58+0002 3202BE58+0000 7202BE58+0042 3202BE58+0000 7202BEA0+0002 3202BEA0+0000 7202BEA0+0042 3202BEA0+0000 7202BEE8+0002 3202BEE8+0000 7202BEE8+0042 3202BEE8+0000 7202BF30+0002 3202BF30+0000 7202BF30+0042 3202BF30+0000"
+    },
+    {
+      "title": "All weapons in supply",
+      "code": "4203A81C+6301 00010059+0002"
+    },
+    {
+      "title": "All items in supply",
+      "code": "4203A81C+635A 00010062+0002"
     }
   ]
 }

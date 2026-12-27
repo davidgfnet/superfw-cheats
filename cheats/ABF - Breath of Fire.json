@@ -18,6 +18,10 @@
       "code": "43002BA8+03E7 00000004+0124 43002BAA+03E7 00000004+0124"
     },
     {
+      "title": "No random battles",
+      "code": "83002B6C+0000"
+    },
+    {
       "title": "Max gold",
       "code": "8202DBF0+FFFF"
     }

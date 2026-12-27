@@ -62,6 +62,26 @@
     {
       "title": "Have all badges",
       "code": "220267B4+7F80"
+    },
+    {
+      "title": "Max coins",
+      "code": "82025928+270F"
+    },
+    {
+      "title": "Have running shoes",
+      "code": "220267C0+0001"
+    },
+    {
+      "title": "Can fly to all towns",
+      "code": "220267B4+8000 220267B6+7FFF"
+    },
+    {
+      "title": "Infinite Safari Time",
+      "code": "82038506+0258"
+    },
+    {
+      "title": "Infinite Safari Balls",
+      "code": "32038504+001E"
     }
   ]
 }

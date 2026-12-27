@@ -13,6 +13,10 @@
       "code": "32002ADC+0004"
     },
     {
+      "title": "Infinite continues",
+      "code": "32002C58+00FF"
+    },
+    {
       "title": "Press Select to skip stage",
       "code": "D0000020+0004 33001C54+0001"
     },

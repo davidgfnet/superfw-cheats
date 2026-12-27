@@ -49,6 +49,10 @@
     {
       "title": "P2 never wins",
       "code": "3300244F+0000"
+    },
+    {
+      "title": "Start on last stage",
+      "code": "7300244A+0000 8300244A+0009"
     }
   ]
 }

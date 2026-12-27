@@ -7,8 +7,24 @@
   ],
   "codes": [
     {
+      "title": "Max trigger points",
+      "code": "320091CF+0010"
+    },
+    {
       "title": "1-hit kills",
       "code": "42002770+0000 00000004+0058"
+    },
+    {
+      "title": "Max HP (all)",
+      "code": "420069F8+270F 00000005+00A0"
+    },
+    {
+      "title": "Max strength & magic (all)",
+      "code": "420069FC+6363 00000005+00A0"
+    },
+    {
+      "title": "Max agility & vitality (all)",
+      "code": "420069FE+6363 00000005+00A0"
     },
     {
       "title": "Overdrive always at level 3",
@@ -17,6 +33,14 @@
     {
       "title": "Overdrive always empty",
       "code": "820028E2+0000"
+    },
+    {
+      "title": "Always rank S",
+      "code": "320028F6+0000"
+    },
+    {
+      "title": "Unlock face collection",
+      "code": "420084D8+FFFF 00000012+0002"
     }
   ]
 }

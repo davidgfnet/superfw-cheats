@@ -29,6 +29,10 @@
       "code": "D0000020+0001 3202B5F8+0080"
     },
     {
+      "title": "Max speed",
+      "code": "3202B71A+0041"
+    },
+    {
       "title": "Have all weapons & elements",
       "code": "8202B728+0F0F"
     },

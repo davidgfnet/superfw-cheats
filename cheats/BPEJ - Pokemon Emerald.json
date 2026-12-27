@@ -35,6 +35,18 @@
     {
       "title": "6th Pokemon Max Stats",
       "code": "420243DA+03E7 00000007+0002"
+    },
+    {
+      "title": "No random battles",
+      "code": "32037274+0000"
+    },
+    {
+      "title": "Infinite Safari Time",
+      "code": "82039D1A+0258"
+    },
+    {
+      "title": "Infinite Safari Balls",
+      "code": "32039D18+001E"
     }
   ]
 }

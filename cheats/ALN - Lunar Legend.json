@@ -16,6 +16,10 @@
     {
       "title": "Max Sil (money)",
       "code": "83002C38+423F 83002C3A+000F"
+    },
+    {
+      "title": "No random battles",
+      "code": "830025D4+03E7"
     }
   ]
 }

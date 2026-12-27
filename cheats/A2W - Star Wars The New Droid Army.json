@@ -20,6 +20,10 @@
     {
       "title": "Powers use no force",
       "code": "72025F68+0001 82025FCC+0000 72025D38+0001 82025D9C+0000 72025D58+0001 82025DBC+0000"
+    },
+    {
+      "title": "Have all Jedi powers",
+      "code": "3201B0B8+0007"
     }
   ]
 }

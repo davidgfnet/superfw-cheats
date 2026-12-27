@@ -14,6 +14,14 @@
       "code": "82025BC4+423F 82025BC6+000F"
     },
     {
+      "title": "Max coins",
+      "code": "82025BC8+270F"
+    },
+    {
+      "title": "No random battles",
+      "code": "3202E8C0+0000"
+    },
+    {
       "title": "Infinite PP",
       "code": "42024AA4+6363 00000002+0002"
     },
@@ -62,8 +70,28 @@
       "code": "A2025BCC+0000 82025BCE+0063 A2025BD0+0000 82025BD2+0063 A2025BD4+0000 82025BD6+0063 A2025BD8+0000 82025BDA+0063 A2025BDC+0000 82025BDE+0063 A2025BE0+0000 82025BE2+0063 A2025BE4+0000 82025BE6+0063 A2025BE8+0000 82025BEA+0063 A2025BEC+0000 82025BEE+0063 A2025BF0+0000 82025BF2+0063 A2025BF4+0000 82025BF6+0063 A2025BF8+0000 82025BFA+0063 A2025BFC+0000 82025BFE+0063 A2025C00+0000 82025C02+0063 A2025C04+0000 82025C06+0063 A2025C08+0000 82025C0A+0063 A2025C0C+0000 82025C0E+0063 A2025C10+0000 82025C12+0063"
     },
     {
+      "title": "Have running shoes",
+      "code": "22026A60+0001"
+    },
+    {
       "title": "Have all badges",
       "code": "22026A54+7F80"
+    },
+    {
+      "title": "Can fly to all towns",
+      "code": "22026A54+8000 22026A56+7FFF"
+    },
+    {
+      "title": "Quick egg hatch",
+      "code": "320287EA+00FE"
+    },
+    {
+      "title": "Infinite Safari Time",
+      "code": "8203880A+0258"
+    },
+    {
+      "title": "Infinite Safari Balls",
+      "code": "32038808+001E"
     }
   ]
 }

@@ -29,6 +29,14 @@
     {
       "title": "Walk through walls",
       "code": "74000130+03DF E2001F12+FFFD 74000130+03EF E2001F12+0002"
+    },
+    {
+      "title": "Infinite pizza delivery time",
+      "code": "7200C550+6900 8200C550+6930"
+    },
+    {
+      "title": "Only need to deliver 1 pizza",
+      "code": "7200C664+0005 3200C664+0001"
     }
   ]
 }

@@ -19,6 +19,18 @@
     {
       "title": "Max ammo (primary weapon)",
       "code": "32011EE2+0063"
+    },
+    {
+      "title": "Infinite ammo (secondary weapon)",
+      "code": "32011EE5+0063"
+    },
+    {
+      "title": "Max ammo (secondary weapon)",
+      "code": "32011EE6+0063"
+    },
+    {
+      "title": "Press R+B for grenades as secondary",
+      "code": "74000130+02FD 32011EE4+0004"
     }
   ]
 }

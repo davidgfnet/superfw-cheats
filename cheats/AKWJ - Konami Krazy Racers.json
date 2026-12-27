@@ -19,6 +19,10 @@
     {
       "title": "Always max weapon power",
       "code": "330001B6+0003"
+    },
+    {
+      "title": "Always 1st place",
+      "code": "330001B8+0000"
     }
   ]
 }

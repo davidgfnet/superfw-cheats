@@ -19,6 +19,10 @@
     {
       "title": "Max gold",
       "code": "8202D9F0+FFFF"
+    },
+    {
+      "title": "No random battles",
+      "code": "83002B8C+0000"
     }
   ]
 }

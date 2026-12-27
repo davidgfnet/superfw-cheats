@@ -9,6 +9,10 @@
       "code": "330035C6+0029"
     },
     {
+      "title": "Max power (P1)",
+      "code": "330035C5+0060"
+    },
+    {
       "title": "Press Select for 1-hit kill (P2)",
       "code": "D0000020+0004 330037F2+0001"
     },
@@ -19,6 +23,10 @@
     {
       "title": "Max Z points (P1)",
       "code": "8300356C+423F 8300356E+000F"
+    },
+    {
+      "title": "Max Z points in store",
+      "code": "830001BC+967F 830001BE+0098"
     },
     {
       "title": "Unlock all fighters",

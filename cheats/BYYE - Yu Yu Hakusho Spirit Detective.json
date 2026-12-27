@@ -13,6 +13,14 @@
       "code": "43001022+2710 00000004+0008"
     },
     {
+      "title": "Max level (all)",
+      "code": "43001026+0018 00000004+0008"
+    },
+    {
+      "title": "Have all spirit attacks (all)",
+      "code": "83000E4A+FFFF 83000E4C+FFFF"
+    },
+    {
       "title": "Unlock extras menu",
       "code": "33007E52+0001"
     }

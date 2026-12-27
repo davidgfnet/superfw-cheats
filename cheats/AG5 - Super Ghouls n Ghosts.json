@@ -17,6 +17,14 @@
       "code": "32001388+0002"
     },
     {
+      "title": "Infinite health",
+      "code": "3202044A+0001"
+    },
+    {
+      "title": "Infinite double jump",
+      "code": "720214BC+0001 820214BC+0000"
+    },
+    {
       "title": "Stop timer",
       "code": "32000A2A+0009"
     }

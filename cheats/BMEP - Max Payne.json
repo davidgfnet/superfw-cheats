@@ -11,6 +11,14 @@
     {
       "title": "Unlock DOA & New York Minute modes",
       "code": "32000030+001F"
+    },
+    {
+      "title": "Infinite bullet time",
+      "code": "32005361+00FF"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "3200003C+0005"
     }
   ]
 }

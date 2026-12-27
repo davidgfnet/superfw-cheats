@@ -15,6 +15,10 @@
     {
       "title": "Infinite time",
       "code": "3200170E+0063"
+    },
+    {
+      "title": "Infinite credits",
+      "code": "320016A5+0005"
     }
   ]
 }

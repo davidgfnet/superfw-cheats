@@ -43,6 +43,14 @@
     {
       "title": "Unlock all settings",
       "code": "330002AD+0007"
+    },
+    {
+      "title": "Max power (P1)",
+      "code": "33003515+0060"
+    },
+    {
+      "title": "Max Z points in store",
+      "code": "830001BC+967F 830001BE+0098"
     }
   ]
 }

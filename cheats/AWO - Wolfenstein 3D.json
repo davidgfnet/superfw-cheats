@@ -17,8 +17,16 @@
       "code": "8200B0E0+0005"
     },
     {
+      "title": "Have all weapons",
+      "code": "8200B0E8+0003"
+    },
+    {
       "title": "Have all keys",
       "code": "8200B0E6+FFFF"
+    },
+    {
+      "title": "Max score",
+      "code": "8200B0D8+423F 8200B0DA+000F"
     }
   ]
 }

@@ -17,6 +17,14 @@
       "code": "D0000020+0004 33004902+0000"
     },
     {
+      "title": "Have all crystals",
+      "code": "83001C90+FFFF 33001C92+00FF"
+    },
+    {
+      "title": "Unlock all stages",
+      "code": "33001C8D+0027 33001C8E+0049"
+    },
+    {
       "title": "Walk on air",
       "code": "D0000020+0004 820053EC+13D9 D0000020+0200 820053EC+83D9"
     },

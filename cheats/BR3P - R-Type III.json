@@ -11,6 +11,14 @@
     {
       "title": "Press A for charged shot",
       "code": "74000130+03FE 830040DC+0200"
+    },
+    {
+      "title": "Invincible",
+      "code": "330043C4+000F"
+    },
+    {
+      "title": "Never overheat",
+      "code": "730040D8+0005 830040D8+0004"
     }
   ]
 }

@@ -15,6 +15,14 @@
     {
       "title": "Access all areas",
       "code": "320008AA+00CC"
+    },
+    {
+      "title": "All visions complete",
+      "code": "42000870+9E9E 00000019+0002"
+    },
+    {
+      "title": "All visions rank S",
+      "code": "42000860+FFFF 00000008+0002"
     }
   ]
 }

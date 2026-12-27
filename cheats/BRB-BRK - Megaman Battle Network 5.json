@@ -18,12 +18,28 @@
       "code": "8200266C+0000 8200266E+0000 820029A0+869F 820029A2+0001 820060D4+869F 820060D6+0001"
     },
     {
+      "title": "Always full custom gauge",
+      "code": "82035700+4000"
+    },
+    {
       "title": "99MB regular memory",
       "code": "320052B1+0063"
     },
     {
+      "title": "Allow 30 mega chips in folder",
+      "code": "320052B3+001E"
+    },
+    {
+      "title": "Allow 30 giga chips in folder",
+      "code": "320052B4+001E"
+    },
+    {
       "title": "Have Navi Customizer",
       "code": "32002C98+00FF"
+    },
+    {
+      "title": "Walk through walls",
+      "code": "82013774+0000"
     }
   ]
 }

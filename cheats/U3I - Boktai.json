@@ -6,8 +6,16 @@
   ],
   "codes": [
     {
+      "title": "Infinite life",
+      "code": "8203D8FA+1388"
+    },
+    {
       "title": "Infinite gun power",
       "code": "4203D818+1400 00000007+0002"
+    },
+    {
+      "title": "Gun never overheats",
+      "code": "8203D86C+0000 8203D86E+0000 8203D872+0000 8203D874+0000"
     },
     {
       "title": "Always max sun meter",

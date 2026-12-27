@@ -28,6 +28,10 @@
     {
       "title": "Unlock all characters",
       "code": "420001CC+0101 0000000B+0002"
+    },
+    {
+      "title": "Unlock Time Attack & Endless modes",
+      "code": "320001F6+007F"
     }
   ]
 }
