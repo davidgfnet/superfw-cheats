@@ -1,0 +1,20 @@
+{
+  "filename": "Konami Wai Wai Racing Advance (Japan).gba",
+  "game-codes": [
+    "AKWJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Max coins (P1)",
+      "code": "8201BFBE+03E7"
+    },
+    {
+      "title": "Always have red missile",
+      "code": "830001B4+7003"
+    },
+    {
+      "title": "Always max weapon power",
+      "code": "330001B6+0003"
+    }
+  ]
+}

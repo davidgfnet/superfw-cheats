@@ -1,0 +1,48 @@
+{
+  "filename": "Shining Force - Kuroki Ryuu no Fukkatsu (Japan).gba",
+  "game-codes": [
+    "AF5J-00"
+  ],
+  "codes": [
+    {
+      "title": "Max money",
+      "code": "82000054+423F 82000056+000F"
+    },
+    {
+      "title": "Infinite HP (all)",
+      "code": "420002C0+0063 00000028+0158"
+    },
+    {
+      "title": "Max HP (all)",
+      "code": "420002C4+0063 00000028+0158"
+    },
+    {
+      "title": "Infinite MP (all)",
+      "code": "420002C8+0063 00000028+0158"
+    },
+    {
+      "title": "Max attack (all)",
+      "code": "42000274+0063 00000028+0158"
+    },
+    {
+      "title": "Max defense (all)",
+      "code": "42000278+0063 00000028+0158"
+    },
+    {
+      "title": "Max agility (all)",
+      "code": "4200027C+0063 00000028+0158"
+    },
+    {
+      "title": "Max movement (all)",
+      "code": "42000280+003F 00000028+0158"
+    },
+    {
+      "title": "Max magic resistance (all)",
+      "code": "42000288+0063 00000028+0158"
+    },
+    {
+      "title": "Quick level up (all)",
+      "code": "42000370+0063 00000028+0158"
+    }
+  ]
+}

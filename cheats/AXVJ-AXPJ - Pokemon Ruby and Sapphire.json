@@ -1,0 +1,19 @@
+{
+  "filename": "Pocket Monsters - Sapphire (Japan).gba",
+  "game-codes": [
+    "AXPJ-00",
+    "AXPJ-01",
+    "AXVJ-00",
+    "AXVJ-01"
+  ],
+  "codes": [
+    {
+      "title": "Max money",
+      "code": "82025924+423F 82025926+000F"
+    },
+    {
+      "title": "Have all badges",
+      "code": "220267B4+7F80"
+    }
+  ]
+}

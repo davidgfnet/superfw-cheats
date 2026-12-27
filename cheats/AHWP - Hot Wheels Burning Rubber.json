@@ -1,0 +1,20 @@
+{
+  "filename": "Hot Wheels - Burnin' Rubber (Europe).gba",
+  "game-codes": [
+    "AHWP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite lives",
+      "code": "830022AE+0004 830022B0+0004"
+    },
+    {
+      "title": "Max money earned",
+      "code": "830046D0+00FF"
+    },
+    {
+      "title": "Always low time",
+      "code": "8300563C+0000"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "filename": "Waliou Xunbao Ji (China).gba",
+  "game-codes": [
+    "AWAC-00"
+  ],
+  "codes": [
+    {
+      "title": "Unlimited hearts",
+      "code": "3300191C+0008"
+    },
+    {
+      "title": "Max heart gauge",
+      "code": "33001920+0008"
+    },
+    {
+      "title": "Press R+L+Right for max medals",
+      "code": "D0000020+0310 83000014+03E7"
+    },
+    {
+      "title": "Press Select+L+R to reduce Boss HP to 1",
+      "code": "D0000020+0304 33000A4D+0001"
+    },
+    {
+      "title": "Press Select+L+R to reduce Boss HP to 2",
+      "code": "D0000020+0304 33000A4D+0002"
+    },
+    {
+      "title": "Press R+L+Down To Have Key",
+      "code": "D0000020+0380 33000C18+0001 D0000020+0380 33000B8C+0001 D0000020+0380 33000B8E+004B"
+    },
+    {
+      "title": "Press R+L+Up To Open Level Exit",
+      "code": "D0000020+0340 33000C19+0001"
+    },
+    {
+      "title": "Press Select+R+Up for Normal Wario",
+      "code": "D0000020+0144 330018A4+0000"
+    },
+    {
+      "title": "Press Select+R+Down for Swimming Wario",
+      "code": "D0000020+0184 330018A4+0001"
+    },
+    {
+      "title": "Press Select+R+Right for Burning Wario",
+      "code": "D0000020+0114 330018A4+0002"
+    },
+    {
+      "title": "Press Select+R+Left for Fat Wario",
+      "code": "D0000020+0124 330018A4+0003"
+    },
+    {
+      "title": "Press Select+L+Up for Frozen Wario",
+      "code": "D0000020+0244 330018A4+0004"
+    },
+    {
+      "title": "Press Select+L+Down for Zombie Wario",
+      "code": "D0000020+0284 330018A4+0005"
+    },
+    {
+      "title": "Press Select+L+Right for Snowball Wario",
+      "code": "D0000020+0214 330018A4+0006"
+    },
+    {
+      "title": "Press Select+L+Left for Spinning Wario",
+      "code": "D0000020+0224 330018A4+0007"
+    },
+    {
+      "title": "Press Select+Up for Floating Wario",
+      "code": "D0000020+0044 330018A4+0008"
+    },
+    {
+      "title": "Press Select+Down for Bat Wario",
+      "code": "D0000020+0084 330018A4+0009"
+    },
+    {
+      "title": "Press Select+Right for Flat Wario",
+      "code": "D0000020+0014 330018A4+000A"
+    },
+    {
+      "title": "Access Debug Room And Then Enter The Level",
+      "code": "3300000F+0002"
+    },
+    {
+      "title": "Palette Swap for Debug Room",
+      "code": "35000000+00F4 35000001+00CD"
+    }
+  ]
+}

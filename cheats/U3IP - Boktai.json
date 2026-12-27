@@ -1,0 +1,20 @@
+{
+  "filename": "Boktai - The Sun Is in Your Hand (Europe).gba",
+  "game-codes": [
+    "U3IP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite gun power",
+      "code": "4203D818+1400 00000007+0002"
+    },
+    {
+      "title": "Always max sun meter",
+      "code": "33001C34+0008"
+    },
+    {
+      "title": "Infinite item effects",
+      "code": "33001C71+0006"
+    }
+  ]
+}

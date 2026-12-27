@@ -1,0 +1,20 @@
+{
+  "filename": "Made in Wario (Japan).gba",
+  "game-codes": [
+    "AZWJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite lives",
+      "code": "330039E5+0004"
+    },
+    {
+      "title": "Slow timer",
+      "code": "83000EC4+00CC 830048B4+00CC"
+    },
+    {
+      "title": "Real slow timer",
+      "code": "83000EC4+0088 830048B4+0088"
+    }
+  ]
+}

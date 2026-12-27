@@ -1,0 +1,16 @@
+{
+  "filename": "SpongeBob SquarePants - Creature from the Krusty Krab (Europe).gba",
+  "game-codes": [
+    "BQ4P-00"
+  ],
+  "codes": [
+    {
+      "title": "Max lives",
+      "code": "320017FE+0009 33006FF0+0009"
+    },
+    {
+      "title": "Collect only 1 hot rod part",
+      "code": "3200183A+0005"
+    }
+  ]
+}

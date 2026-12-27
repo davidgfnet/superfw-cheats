@@ -1,0 +1,20 @@
+{
+  "filename": "Double Dragon Advance (Japan).gba",
+  "game-codes": [
+    "BDDJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "32037C32+0064"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "320016AD+0009"
+    },
+    {
+      "title": "Infinite time",
+      "code": "3200170E+0063"
+    }
+  ]
+}

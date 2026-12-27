@@ -1,0 +1,60 @@
+{
+  "filename": "Final Fantasy I, II Advance (Japan).gba",
+  "game-codes": [
+    "BFFJ-01"
+  ],
+  "codes": [
+    {
+      "title": "FF1: No random battles",
+      "code": "420019B8+0000 00000002+0002"
+    },
+    {
+      "title": "FF1: Max gil",
+      "code": "82002A4C+423F 82002A4E+000F"
+    },
+    {
+      "title": "FF1: Max & infinite HP",
+      "code": "42002684+03E7 00000004+0044 42002686+03E7 00000004+0044"
+    },
+    {
+      "title": "FF1: Max & infinite MP",
+      "code": "42002688+03E7 00000004+0044 4200268A+03E7 00000004+0044"
+    },
+    {
+      "title": "FF1: Max AGL/INT/STA/LCK",
+      "code": "4200268E+6363 00000004+0044 42002690+6363 00000004+0044"
+    },
+    {
+      "title": "FF1: Have all items",
+      "code": "42002784+0101 0100002B+0004 42002786+0063 0000002B+0004"
+    },
+    {
+      "title": "FF1: Have all weapons",
+      "code": "42002830+0102 01000040+0004 42002832+0063 00000040+0004"
+    },
+    {
+      "title": "FF2: Max gil",
+      "code": "820020DC+423F 820020DE+000F"
+    },
+    {
+      "title": "FF2: Max & infinite HP",
+      "code": "42001EEA+270F 00000004+0080 42001EEC+270F 00000004+0080"
+    },
+    {
+      "title": "FF2: Max & infinite MP",
+      "code": "42001EEE+03E7 00000004+0080 42001EF0+03E7 00000004+0080"
+    },
+    {
+      "title": "FF2: Max stats",
+      "code": "42001EF2+6363 00000004+0080 42001EF4+6363 00000004+0080 42001EF6+6363 00000004+0080"
+    },
+    {
+      "title": "FF2: Max weapon skills",
+      "code": "42001F22+1000 00000008+0002 42001FA2+1000 00000008+0002 42002022+1000 00000008+0002 420020A2+1000 00000008+0002"
+    },
+    {
+      "title": "FF2: Have all items & equipment",
+      "code": "420020E8+0201 02020061+0002 420021AA+6363 00000061+0002"
+    }
+  ]
+}

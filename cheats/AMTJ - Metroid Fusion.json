@@ -1,0 +1,84 @@
+{
+  "filename": "Metroid Fusion (Japan).gba",
+  "game-codes": [
+    "AMTJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Stop event timer",
+      "code": "8300090C+00DA"
+    },
+    {
+      "title": "Invincible",
+      "code": "3300127D+0001"
+    },
+    {
+      "title": "Fast shoot (No pause between shots)",
+      "code": "33001282+0000"
+    },
+    {
+      "title": "Always run at super speed",
+      "code": "83001286+A001"
+    },
+    {
+      "title": "Super Dash much sooner",
+      "code": "33001287+009D"
+    },
+    {
+      "title": "Super Dash always charged",
+      "code": "33001310+005F"
+    },
+    {
+      "title": "Moon jump",
+      "code": "74000130+03FE 83001294+0040"
+    },
+    {
+      "title": "Infinite health",
+      "code": "83001344+0833"
+    },
+    {
+      "title": "Max health",
+      "code": "83001346+0833"
+    },
+    {
+      "title": "Infinite missiles",
+      "code": "83001348+03E7"
+    },
+    {
+      "title": "Max missiles",
+      "code": "8300134A+03E7"
+    },
+    {
+      "title": "Infinite Super-Bombs",
+      "code": "3300134C+0063"
+    },
+    {
+      "title": "Max Super-Bombs",
+      "code": "3300134D+0063"
+    },
+    {
+      "title": "Turn off all missiles/bombs",
+      "code": "3300134F+0000"
+    },
+    {
+      "title": "Have all weapons/suits/abilities",
+      "code": "4300134E+FFFF 00000003+0002"
+    },
+    {
+      "title": "100% item finding rate",
+      "code": "33001552+0064"
+    },
+    {
+      "title": "Time is always 00:00",
+      "code": "820382E4+0000"
+    },
+    {
+      "title": "Have the final suit with no side effects",
+      "code": "83004D5C+02FF 83004D5E+01BE 83004D60+00D3 83004D66+020F 83004D70+0108 83004D74+31E8 83004D76+28A6"
+    },
+    {
+      "title": "Access Debug-Room",
+      "code": "3203821D+0007 3203821F+0000"
+    }
+  ]
+}

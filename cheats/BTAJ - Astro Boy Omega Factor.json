@@ -1,0 +1,20 @@
+{
+  "filename": "Astro Boy - Tetsuwan Atom - Atom Heart no Himitsu (Japan).gba",
+  "game-codes": [
+    "BTAJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "330043CA+002C"
+    },
+    {
+      "title": "Infinite EX power",
+      "code": "330043D2+0063"
+    },
+    {
+      "title": "Max out all powers",
+      "code": "43004420+0707 00000003+0002"
+    }
+  ]
+}

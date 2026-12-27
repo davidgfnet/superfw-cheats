@@ -1,0 +1,28 @@
+{
+  "filename": "Spider-Man - Mysterio no Kyoui (Japan).gba",
+  "game-codes": [
+    "ASEJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "820031B4+0096"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "820000B8+000A"
+    },
+    {
+      "title": "Infinite web cartridges",
+      "code": "820031D8+0003"
+    },
+    {
+      "title": "Infinite web meter",
+      "code": "820031E0+0064"
+    },
+    {
+      "title": "Have armor suit",
+      "code": "320031D4+0096"
+    }
+  ]
+}

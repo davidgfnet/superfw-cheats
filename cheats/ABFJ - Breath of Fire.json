@@ -1,0 +1,24 @@
+{
+  "filename": "Breath of Fire - Ryuu no Senshi (Japan).gba",
+  "game-codes": [
+    "ABFJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP (all)",
+      "code": "43002BC6+03E7 00000004+0124"
+    },
+    {
+      "title": "Max HP (all)",
+      "code": "43002BC4+03E7 00000004+0124"
+    },
+    {
+      "title": "Max & infinite AP (all)",
+      "code": "43002BC8+03E7 00000004+0124 43002BCA+03E7 00000004+0124"
+    },
+    {
+      "title": "Max gold",
+      "code": "8202D9F0+FFFF"
+    }
+  ]
+}

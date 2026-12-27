@@ -1,0 +1,60 @@
+{
+  "filename": "Ready 2 Rumble Boxing - Round 2 (Europe).gba",
+  "game-codes": [
+    "AR2P-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite time",
+      "code": "8200DA48+0059"
+    },
+    {
+      "title": "Infinite health (P1)",
+      "code": "82008FCC+4400"
+    },
+    {
+      "title": "No health (P1)",
+      "code": "82008FCC+0000"
+    },
+    {
+      "title": "Max stamina (P1)",
+      "code": "82008FCE+4400"
+    },
+    {
+      "title": "No stamina (P1)",
+      "code": "82008FCE+0000"
+    },
+    {
+      "title": "Max Rumble meter (P1)",
+      "code": "8200D9CC+0006"
+    },
+    {
+      "title": "No Rumble meter (P1)",
+      "code": "8200D9CC+0000"
+    },
+    {
+      "title": "No stamina (P2/CPU)",
+      "code": "8200B51E+0000"
+    },
+    {
+      "title": "Max Rumble meter (P2/CPU)",
+      "code": "8200DA08+0006"
+    },
+    {
+      "title": "No Rumble meter (P2/CPU)",
+      "code": "8200DA08+0000"
+    },
+    {
+      "title": "Infinite health (P2/CPU)",
+      "code": "8200B51C+4400"
+    },
+    {
+      "title": "No health (P2/CPU)",
+      "code": "8200B51C+0000"
+    },
+    {
+      "title": "Max stamina (P2/CPU)",
+      "code": "8200B51E+4400"
+    }
+  ]
+}

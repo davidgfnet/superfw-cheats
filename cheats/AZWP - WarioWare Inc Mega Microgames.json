@@ -1,0 +1,24 @@
+{
+  "filename": "WarioWare, Inc. - Minigame Mania (Europe).gba",
+  "game-codes": [
+    "AZWP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite lives",
+      "code": "330039E5+0004"
+    },
+    {
+      "title": "Slow timer",
+      "code": "83000EC4+00CC 830048B4+00CC"
+    },
+    {
+      "title": "Real slow timer",
+      "code": "83000EC4+0088 830048B4+0088"
+    },
+    {
+      "title": "Have all levels cleared",
+      "code": "42000028+0003 0000000A+0008 42000BF0+0100 0000000A+0038"
+    }
+  ]
+}

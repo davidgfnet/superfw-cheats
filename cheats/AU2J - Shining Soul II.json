@@ -1,0 +1,52 @@
+{
+  "filename": "Shining Soul II (Japan).gba",
+  "game-codes": [
+    "AU2J-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP",
+      "code": "83003E4C+270F"
+    },
+    {
+      "title": "Infinite SP",
+      "code": "83003E4A+270F"
+    },
+    {
+      "title": "Infinite status points",
+      "code": "82003C12+03E7"
+    },
+    {
+      "title": "Infinite skill points",
+      "code": "32003C28+00FF"
+    },
+    {
+      "title": "All skills mastered",
+      "code": "42003C2C+0007 00000008+0004"
+    },
+    {
+      "title": "Max STR",
+      "code": "82003C08+03E7"
+    },
+    {
+      "title": "Max DEX",
+      "code": "82003C0A+03E7"
+    },
+    {
+      "title": "Max INT",
+      "code": "82003C0C+03E7"
+    },
+    {
+      "title": "Max VIT",
+      "code": "82003C0E+03E7"
+    },
+    {
+      "title": "Max all stats",
+      "code": "42003C08+03E7 00000004+0002"
+    },
+    {
+      "title": "Walk through walls",
+      "code": "74000130+03BF E3003E18+FF40 74000130+037F E3003E20+00B0 74000130+03DF E3003E14+FF40 74000130+03EF E3003E1C+00B0"
+    }
+  ]
+}

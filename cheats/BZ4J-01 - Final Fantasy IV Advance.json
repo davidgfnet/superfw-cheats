@@ -1,0 +1,28 @@
+{
+  "filename": "Final Fantasy IV Advance (Japan).gba",
+  "game-codes": [
+    "BZ4J-01"
+  ],
+  "codes": [
+    {
+      "title": "Max gil",
+      "code": "82006C24+967F 82006C26+0098"
+    },
+    {
+      "title": "Max & infinite HP (outside battle)",
+      "code": "42006360+270F 0000000C+0048 42006362+270F 0000000C+0048"
+    },
+    {
+      "title": "Max & infinite MP (outside battle)",
+      "code": "42006364+03E7 0000000C+0048 42006366+03E7 0000000C+0048"
+    },
+    {
+      "title": "All items x99",
+      "code": "4200684E+0063 00000030+0004"
+    },
+    {
+      "title": "Hold R to walk through walls",
+      "code": "74000130+02EF E200DD30+0001 74000130+02DF E200DD30+FFFF 74000130+02BF E200DD34+FFFF 74000130+027F E200DD34+0001 74000130+02EF E2017504+0001 74000130+02DF E2017504+FFFF 74000130+02BF E2017506+FFFF 74000130+027F E2017506+0001 74000130+02EF E2017514+0001 74000130+02DF E2017514+FFFF 74000130+02BF E2017516+FFFF 74000130+027F E2017516+0001"
+    }
+  ]
+}

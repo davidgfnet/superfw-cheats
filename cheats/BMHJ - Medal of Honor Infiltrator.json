@@ -1,0 +1,24 @@
+{
+  "filename": "Medal of Honor Advance (Japan).gba",
+  "game-codes": [
+    "BMHJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite lives",
+      "code": "32003C38+0009"
+    },
+    {
+      "title": "Infinite health (top-down stages)",
+      "code": "32011C94+0063"
+    },
+    {
+      "title": "Infinite ammo (primary weapon)",
+      "code": "32011ED1+0063"
+    },
+    {
+      "title": "Max ammo (primary weapon)",
+      "code": "32011ED2+0063"
+    }
+  ]
+}

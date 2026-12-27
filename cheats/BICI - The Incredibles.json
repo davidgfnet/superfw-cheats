@@ -1,0 +1,28 @@
+{
+  "filename": "Incredibili, Gli - Una 'Normale' Famiglia di Supereroi (Italy).gba",
+  "game-codes": [
+    "BICI-00"
+  ],
+  "codes": [
+    {
+      "title": "Invincible",
+      "code": "3201D5B1+0099"
+    },
+    {
+      "title": "Infinite health",
+      "code": "3201DBF5+0020"
+    },
+    {
+      "title": "Infinite super bar",
+      "code": "3201DC41+0020"
+    },
+    {
+      "title": "Infinite double jumps",
+      "code": "3201D517+0001"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "3201D5FB+0063"
+    }
+  ]
+}

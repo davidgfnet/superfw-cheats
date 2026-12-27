@@ -1,0 +1,16 @@
+{
+  "filename": "Yu Yu Hakusho - Ghostfiles - Spirit Detective (Europe).gba",
+  "game-codes": [
+    "BYYP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health (all)",
+      "code": "43001010+2710 00000004+0008"
+    },
+    {
+      "title": "Infinite spirit energy (all)",
+      "code": "43001012+2710 00000004+0008"
+    }
+  ]
+}

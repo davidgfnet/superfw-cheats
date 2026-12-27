@@ -1,0 +1,108 @@
+{
+  "filename": "Mario Kart Advance (Japan).gba",
+  "game-codes": [
+    "AMKJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Always low Time",
+      "code": "83006000+0000"
+    },
+    {
+      "title": "Infinite retries",
+      "code": "3300000C+0003"
+    },
+    {
+      "title": "Max Coins",
+      "code": "33004090+0063"
+    },
+    {
+      "title": "Always have single Green Shell",
+      "code": "83004092+1000"
+    },
+    {
+      "title": "Always have triple Green Shell",
+      "code": "83004092+1001"
+    },
+    {
+      "title": "Always have single Red Shell",
+      "code": "83004092+1002"
+    },
+    {
+      "title": "Always have triple Red Shell",
+      "code": "83004092+1003"
+    },
+    {
+      "title": "Always have Blue Shell",
+      "code": "83004092+1004"
+    },
+    {
+      "title": "Always have Single Banana",
+      "code": "83004092+1005"
+    },
+    {
+      "title": "Always have Triple Banana",
+      "code": "83004092+1006"
+    },
+    {
+      "title": "Always have Single Mushroom",
+      "code": "83004092+1007"
+    },
+    {
+      "title": "Always have Triple Mushroom",
+      "code": "83004092+1008"
+    },
+    {
+      "title": "Always have Star",
+      "code": "83004092+100A"
+    },
+    {
+      "title": "Always have Ghost",
+      "code": "83004092+100B"
+    },
+    {
+      "title": "Always have Lightning Bolt",
+      "code": "83004092+100C"
+    },
+    {
+      "title": "Can Drive More Places",
+      "code": "83003F9D+0040"
+    },
+    {
+      "title": "Always Babomb (Has Mario Portrait)",
+      "code": "83003F64+0008"
+    },
+    {
+      "title": "Always Bowser",
+      "code": "83003F64+0002"
+    },
+    {
+      "title": "Always Donkey Kong",
+      "code": "83003F64+0004"
+    },
+    {
+      "title": "Always Luigi",
+      "code": "83003F64+0001"
+    },
+    {
+      "title": "Always Mario",
+      "code": "83003F64+0000"
+    },
+    {
+      "title": "Always Princess Peach",
+      "code": "83003F64+0003"
+    },
+    {
+      "title": "Always Toad",
+      "code": "83003F64+0006"
+    },
+    {
+      "title": "Always Wario",
+      "code": "83003F64+0005"
+    },
+    {
+      "title": "Always Yoshi",
+      "code": "83003F64+0007"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "filename": "Breath of Fire (Europe).gba",
+  "game-codes": [
+    "ABFX-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP (all)",
+      "code": "430038D6+03E7 00000004+0124"
+    },
+    {
+      "title": "Max HP (all)",
+      "code": "430038D4+03E7 00000004+0124"
+    },
+    {
+      "title": "Max & infinite AP (all)",
+      "code": "430038D8+03E7 00000004+0124 430038DA+03E7 00000004+0124"
+    },
+    {
+      "title": "Max gold",
+      "code": "8202DBF0+FFFF"
+    }
+  ]
+}

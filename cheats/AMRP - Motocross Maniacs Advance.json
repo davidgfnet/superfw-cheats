@@ -1,0 +1,40 @@
+{
+  "filename": "Maniac Racers Advance (Europe).gba",
+  "game-codes": [
+    "AMRP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite nitros",
+      "code": "33005D52+0063"
+    },
+    {
+      "title": "Infinite gas",
+      "code": "83005D5A+1600"
+    },
+    {
+      "title": "Infinite retries",
+      "code": "33005BEC+0009"
+    },
+    {
+      "title": "Extra nitro boost",
+      "code": "73005D06+0008 83005D06+000E"
+    },
+    {
+      "title": "Have 200 cup points",
+      "code": "33005BD4+00C8"
+    },
+    {
+      "title": "Start with 5000 action points",
+      "code": "73005D60+0000 83005D60+1388"
+    },
+    {
+      "title": "Press Select+L to end race",
+      "code": "74000130+01FB 33004059+000B"
+    },
+    {
+      "title": "Unlock all players",
+      "code": "33006D40+0003"
+    }
+  ]
+}

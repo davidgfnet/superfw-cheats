@@ -1,0 +1,20 @@
+{
+  "filename": "Monsters, Inc. (Europe).gba",
+  "game-codes": [
+    "AMXX-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite lives",
+      "code": "330028A4+0009"
+    },
+    {
+      "title": "Infinite laugh canisters",
+      "code": "330029A0+0003"
+    },
+    {
+      "title": "Infinite candies",
+      "code": "330029BC+0063"
+    }
+  ]
+}

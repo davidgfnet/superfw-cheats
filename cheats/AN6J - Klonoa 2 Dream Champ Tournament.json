@@ -1,0 +1,20 @@
+{
+  "filename": "Kaze no Klonoa G2 - Dream Champ Tournament (Japan).gba",
+  "game-codes": [
+    "AN6J-00"
+  ],
+  "codes": [
+    {
+      "title": "Multi jump",
+      "code": "D0000020+0001 8300525E+FEAA"
+    },
+    {
+      "title": "Have all items in level",
+      "code": "73005230+0003 83005230+151F 33005240+0001"
+    },
+    {
+      "title": "Access all areas",
+      "code": "320008AA+00CC"
+    }
+  ]
+}

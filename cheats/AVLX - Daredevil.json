@@ -1,0 +1,40 @@
+{
+  "filename": "Daredevil (Europe).gba",
+  "game-codes": [
+    "AVLX-00"
+  ],
+  "codes": [
+    {
+      "title": "Invincible",
+      "code": "32008F88+0002"
+    },
+    {
+      "title": "Infinite health",
+      "code": "32008F84+002C"
+    },
+    {
+      "title": "Infinite sense",
+      "code": "8300642E+0384"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "330052B6+0009"
+    },
+    {
+      "title": "Multi jump",
+      "code": "72008F82+002D 32008F82+0021"
+    },
+    {
+      "title": "Have billy club",
+      "code": "330052B4+0001 330064B2+0010"
+    },
+    {
+      "title": "Have double strength",
+      "code": "330064B6+0010"
+    },
+    {
+      "title": "Unlock All Secrets",
+      "code": "430065A0+0101 00000014+0002"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "filename": "Mr. Incredible (Japan).gba",
+  "game-codes": [
+    "BICJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Invincible",
+      "code": "3201F241+0099"
+    },
+    {
+      "title": "Infinite health",
+      "code": "3201F885+0020"
+    },
+    {
+      "title": "Infinite super bar",
+      "code": "3201F8D1+0020"
+    },
+    {
+      "title": "Infinite double jumps",
+      "code": "3201F1A7+0001"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "3201F28B+0063"
+    }
+  ]
+}

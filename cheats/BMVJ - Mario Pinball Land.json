@@ -1,0 +1,24 @@
+{
+  "filename": "Super Mario Ball (Japan).gba",
+  "game-codes": [
+    "BMVJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite lives",
+      "code": "33000000+0003 330057A0+0003"
+    },
+    {
+      "title": "Max yellow coins",
+      "code": "83000008+03E7 83000018+03E7"
+    },
+    {
+      "title": "Max blue coins",
+      "code": "8300000C+03E7 8300001C+03E7"
+    },
+    {
+      "title": "Have all stars",
+      "code": "33000014+0023 33005790+0023"
+    }
+  ]
+}

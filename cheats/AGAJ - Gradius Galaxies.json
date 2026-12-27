@@ -1,0 +1,28 @@
+{
+  "filename": "Gradius Generation (Japan).gba",
+  "game-codes": [
+    "AGAJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite lives",
+      "code": "83004D66+0009"
+    },
+    {
+      "title": "Have all powerups",
+      "code": "83003A36+0000 33004DC8+0007"
+    },
+    {
+      "title": "Max ship speed",
+      "code": "33004DBD+0004"
+    },
+    {
+      "title": "Quick score gain",
+      "code": "83004D5C+FFFF"
+    },
+    {
+      "title": "Max score",
+      "code": "83004D5C+423F 83004D5E+000F"
+    }
+  ]
+}

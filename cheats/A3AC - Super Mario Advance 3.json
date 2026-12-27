@@ -1,0 +1,28 @@
+{
+  "filename": "Yaoxi Dao (China).gba",
+  "game-codes": [
+    "A3AC-00"
+  ],
+  "codes": [
+    {
+      "title": "Have all items",
+      "code": "8300629A+0201 8300629C+0403 8300629E+0605 830062A0+0807 330062A2+0009"
+    },
+    {
+      "title": "Infinite Flutter",
+      "code": "73006DE0+0000 83006DE0+0004"
+    },
+    {
+      "title": "Moon Jump",
+      "code": "74000130+03FE 33006D9C+0080"
+    },
+    {
+      "title": "Red Coins 20/20",
+      "code": "73006B14+0D00 33006AE6+0014"
+    },
+    {
+      "title": "Stop Countdown",
+      "code": "73006F3A+0000 83006F3A+8000"
+    }
+  ]
+}

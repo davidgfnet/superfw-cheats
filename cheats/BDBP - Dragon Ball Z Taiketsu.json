@@ -1,0 +1,24 @@
+{
+  "filename": "Dragon Ball Z - Taiketsu (Europe).gba",
+  "game-codes": [
+    "BDBP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health (P1)",
+      "code": "33003516+0029"
+    },
+    {
+      "title": "Infinite time",
+      "code": "33004EDE+0000"
+    },
+    {
+      "title": "Max Z points (P1)",
+      "code": "830034BC+423F 830034BE+000F"
+    },
+    {
+      "title": "Unlock all fighters",
+      "code": "83000A5C+FFFF"
+    }
+  ]
+}
