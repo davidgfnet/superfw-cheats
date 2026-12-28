@@ -1,0 +1,21 @@
+{
+  "filename": "Shaman King - Legacy of the Spirits.gba",
+  "game-codes": [
+    "BHLE-00",
+    "BWSE-00"
+  ],
+  "codes": [
+    {
+      "title": "Max money",
+      "code": "8201D580+423F 8201D582+000F"
+    },
+    {
+      "title": "Full spirit book",
+      "code": "42022B30+FFFF 00000060+0002"
+    },
+    {
+      "title": "One-hit kills",
+      "code": "4201F07C+0000 00000006+00F4"
+    }
+  ]
+}

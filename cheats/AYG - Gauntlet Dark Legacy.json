@@ -1,0 +1,24 @@
+{
+  "filename": "Gauntlet - Dark Legacy.gba",
+  "game-codes": [
+    "AYGE-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "330009D1+000F 330009D2+0027"
+    },
+    {
+      "title": "Infinite potions",
+      "code": "330009DF+0090"
+    },
+    {
+      "title": "Start with 50000 coins",
+      "code": "730009D4+0000 830009D4+C350"
+    },
+    {
+      "title": "Level 99",
+      "code": "330009D9+0063"
+    }
+  ]
+}

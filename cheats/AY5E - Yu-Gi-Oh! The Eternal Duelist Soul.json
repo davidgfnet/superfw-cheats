@@ -1,0 +1,44 @@
+{
+  "filename": "Yu-Gi-Oh! - The Eternal Duelist Soul.gba",
+  "game-codes": [
+    "AY5E-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite LP (P1)",
+      "code": "820192E4+1F40"
+    },
+    {
+      "title": "Start with 10000 LP",
+      "code": "72015EE8+0001 820192E4+2710"
+    },
+    {
+      "title": "Press Start for instant win",
+      "code": "D0000020+0008 8201A048+0000"
+    },
+    {
+      "title": "Press L+A to access draw phase",
+      "code": "74000130+01FE 32015EE8+0002"
+    },
+    {
+      "title": "Weak opponents (4000 LP)",
+      "code": "7201A048+1F40 8201A048+0FA0"
+    },
+    {
+      "title": "Opponent's attacks do no damage",
+      "code": "82018462+0000"
+    },
+    {
+      "title": "Always start first",
+      "code": "32020DCE+0000"
+    },
+    {
+      "title": "Have 9 of all cards in trunk",
+      "code": "42011C2C+0009 00000334+0004"
+    },
+    {
+      "title": "Unlock all duelists",
+      "code": "42013CF4+0063 00000018+0004 32013D82+00FF"
+    }
+  ]
+}

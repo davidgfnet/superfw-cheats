@@ -1,0 +1,81 @@
+{
+  "filename": "Shaman King - Master of Spirits 2.gba",
+  "game-codes": [
+    "B2ME-00",
+    "B2MP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP",
+      "code": "83001A60+03E7 830064A4+03E7"
+    },
+    {
+      "title": "Max HP",
+      "code": "830064A6+03E7 830064A4+03E7"
+    },
+    {
+      "title": "Infinite SP",
+      "code": "830064AC+03E7 830064AA+03E7"
+    },
+    {
+      "title": "Max attack",
+      "code": "830064AE+03E7"
+    },
+    {
+      "title": "Max defense",
+      "code": "830064B0+03E7"
+    },
+    {
+      "title": "Invincible",
+      "code": "33001A5D+0002"
+    },
+    {
+      "title": "Infinite oxygen",
+      "code": "830064DC+4000"
+    },
+    {
+      "title": "Max money",
+      "code": "83006510+967F 83006512+0098"
+    },
+    {
+      "title": "Have 99 of all materials",
+      "code": "830065A6+6363 830065A8+6363 330065AA+0063"
+    },
+    {
+      "title": "Have all spirits",
+      "code": "330065AB+00FF 430065AC+FFFF 00000006+0002"
+    },
+    {
+      "title": "Have all spirit EX items",
+      "code": "330065B9+00FF 330065BA+00FF"
+    },
+    {
+      "title": "Have all clothes",
+      "code": "330065B8+00FF"
+    },
+    {
+      "title": "Have all books of learning",
+      "code": "3300650C+0007"
+    },
+    {
+      "title": "Have all cards",
+      "code": "4300658C+FFFF 00000004+0002"
+    },
+    {
+      "title": "Have 10 decks",
+      "code": "3300658A+000A"
+    },
+    {
+      "title": "Use all 10 slots",
+      "code": "330065A4+000A"
+    },
+    {
+      "title": "Unlock all bosses in training",
+      "code": "430065D4+0003 00000015+0004"
+    },
+    {
+      "title": "Hold A for moon jump",
+      "code": "D0000020+0001 83001A7C+03C0 D0000020+0001 83001A7E+0000"
+    }
+  ]
+}

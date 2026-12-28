@@ -1,0 +1,29 @@
+{
+  "filename": "Baldur's Gate - Dark Alliance.gba",
+  "game-codes": [
+    "BGDE-00",
+    "BGDP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "83000B54+270F"
+    },
+    {
+      "title": "Infinite energy",
+      "code": "83000B56+270F"
+    },
+    {
+      "title": "Max all stats",
+      "code": "43000B5E+FFFF 00000003+0002"
+    },
+    {
+      "title": "Max skill points",
+      "code": "33000BA9+00FA"
+    },
+    {
+      "title": "Max EXP",
+      "code": "83000B50+967F 83000B52+0098"
+    }
+  ]
+}

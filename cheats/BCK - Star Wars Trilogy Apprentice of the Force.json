@@ -1,0 +1,49 @@
+{
+  "filename": "Star Wars Trilogy - Apprentice of the Force.gba",
+  "game-codes": [
+    "BCKE-00",
+    "BCKP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "330077EA+005A"
+    },
+    {
+      "title": "Max health bar",
+      "code": "330077E9+005A"
+    },
+    {
+      "title": "Infinite health (ship)",
+      "code": "33004433+0064"
+    },
+    {
+      "title": "Infinite R2-D2 repairs (ship)",
+      "code": "33004432+0003 330077E1+0003"
+    },
+    {
+      "title": "Infinite boost (ship)",
+      "code": "33004431+0064"
+    },
+    {
+      "title": "Infinite health (R2-D2)",
+      "code": "230077E6+0030"
+    },
+    {
+      "title": "Infinite Force bar",
+      "code": "330077A5+000F"
+    },
+    {
+      "title": "Infinite ammo",
+      "code": "330077E5+000A"
+    },
+    {
+      "title": "Have all Force powers and lightsaber",
+      "code": "830077DE+FFFF"
+    },
+    {
+      "title": "Press Select for low boss energy",
+      "code": "74000130+03FB 330077EB+0001"
+    }
+  ]
+}

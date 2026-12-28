@@ -1,0 +1,73 @@
+{
+  "filename": "Shaman King - Master of Spirits.gba",
+  "game-codes": [
+    "BSOE-00",
+    "BSOP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP",
+      "code": "83003636+00FF 830022BA+00FF"
+    },
+    {
+      "title": "Max HP",
+      "code": "830022BA+00FF"
+    },
+    {
+      "title": "Infinite SP",
+      "code": "830022BE+00FF"
+    },
+    {
+      "title": "Max SP",
+      "code": "830022C0+00FF"
+    },
+    {
+      "title": "Max attack",
+      "code": "330022C2+00FF"
+    },
+    {
+      "title": "Max defense",
+      "code": "330022C4+00FF"
+    },
+    {
+      "title": "Invincible",
+      "code": "33003630+0003"
+    },
+    {
+      "title": "Max yen",
+      "code": "83002310+FFFF"
+    },
+    {
+      "title": "Max leaves",
+      "code": "33002358+0063"
+    },
+    {
+      "title": "Max stones",
+      "code": "33002359+0063"
+    },
+    {
+      "title": "Max bones",
+      "code": "3300235A+0063"
+    },
+    {
+      "title": "Have all spirits",
+      "code": "4300235C+FFFF 00000004+0002 33002364+00FF 3300235B+00FF"
+    },
+    {
+      "title": "Have all 5 spirit slots",
+      "code": "33002365+001F"
+    },
+    {
+      "title": "All characters in house",
+      "code": "33001E2F+00FF 43001E30+FFFF 00000003+0002"
+    },
+    {
+      "title": "All stages open",
+      "code": "43002316+00FF 00000008+0002 43001DDE+0909 00000026+0002"
+    },
+    {
+      "title": "Press A for moon jump",
+      "code": "D0000020+0001 83003654+0320 D0000020+0001 83003656+0000"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "filename": "Robopon 2.gba",
+  "game-codes": [
+    "ACVE-00",
+    "ARPE-00"
+  ],
+  "codes": [
+    {
+      "title": "Max money",
+      "code": "82010004+967F 82010006+0098"
+    },
+    {
+      "title": "Infinite batteries",
+      "code": "8201013A+0009"
+    },
+    {
+      "title": "Keep play time at 0",
+      "code": "82010000+0000"
+    },
+    {
+      "title": "Keep save count at 0",
+      "code": "8201069C+0000"
+    }
+  ]
+}

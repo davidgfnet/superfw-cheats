@@ -1,0 +1,27 @@
+{
+  "filename": "Medabots AX.gba",
+  "game-codes": [
+    "AK8E-00",
+    "AK8P-00",
+    "AK9E-00",
+    "AK9P-00"
+  ],
+  "codes": [
+    {
+      "title": "Max Medaforce (leader)",
+      "code": "320100B0+0033"
+    },
+    {
+      "title": "Max Medaforce (partner)",
+      "code": "320103C8+0033"
+    },
+    {
+      "title": "Infinite rounds (leader)",
+      "code": "8201003A+0A0A"
+    },
+    {
+      "title": "Infinite rounds (partner)",
+      "code": "82010352+0A0A"
+    }
+  ]
+}

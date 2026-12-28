@@ -1,0 +1,25 @@
+{
+  "filename": "Phantasy Star Collection.gba",
+  "game-codes": [
+    "AYCE-00",
+    "AYCP-00"
+  ],
+  "codes": [
+    {
+      "title": "PS3: Infinite mesetas",
+      "code": "82003FBC+E0FF 82003FBE+05F5"
+    },
+    {
+      "title": "PS3: No random battles",
+      "code": "32003FC0+0010"
+    },
+    {
+      "title": "PS3: Max party EXP gain",
+      "code": "82002CFC+FFFF"
+    },
+    {
+      "title": "PS3: Have all characters",
+      "code": "32002FD8+0004 72003D7E+0000 42003D7E+C000 00000004+0080"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "filename": "Sigma Star Saga.gba",
+  "game-codes": [
+    "B3GE-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health (ship)",
+      "code": "830002E0+4000"
+    },
+    {
+      "title": "Press L+R for debug menu",
+      "code": "74000130+00FF 33001630+0002"
+    },
+    {
+      "title": "Press Select+Start to finish the game",
+      "code": "74000130+03F3 33001630+0024"
+    }
+  ]
+}

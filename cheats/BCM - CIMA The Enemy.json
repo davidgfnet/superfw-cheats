@@ -1,0 +1,24 @@
+{
+  "filename": "CIMA - The Enemy.gba",
+  "game-codes": [
+    "BCME-00"
+  ],
+  "codes": [
+    {
+      "title": "Max brown jewels",
+      "code": "3201FF84+0063"
+    },
+    {
+      "title": "Max blue jewels",
+      "code": "3201FF85+0063"
+    },
+    {
+      "title": "Max red jewels",
+      "code": "3201FF86+0063"
+    },
+    {
+      "title": "Max white jewels",
+      "code": "3201FF87+0063"
+    }
+  ]
+}
