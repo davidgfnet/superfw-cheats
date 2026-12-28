@@ -1,0 +1,55 @@
+{
+  "filename": "Megaman - Battle Network 4 Red Sun/Blue Moon.gba",
+  "game-codes": [
+    "B4BE-00",
+    "B4BP-00",
+    "B4BJ-00",
+    "B4BJ-01",
+    "B4WE-00",
+    "B4WP-00",
+    "B4WJ-00",
+    "B4WJ-01"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP",
+      "code": "8203B1A4+270F 82035844+270F"
+    },
+    {
+      "title": "Invincible (in battle)",
+      "code": "72035810+0C04 32039A28+000C"
+    },
+    {
+      "title": "Max BugFrags after battle",
+      "code": "8203B840+FE00"
+    },
+    {
+      "title": "Always full custom gauge",
+      "code": "32036415+0040"
+    },
+    {
+      "title": "Quick charge",
+      "code": "72035B52+0001 32035B52+0081"
+    },
+    {
+      "title": "Chips deal 5000 damage",
+      "code": "42035CBE+1388 00000005+0002"
+    },
+    {
+      "title": "Always buster level S",
+      "code": "3203582E+000B"
+    },
+    {
+      "title": "Always low delete time",
+      "code": "72035842+0003 82035850+0000"
+    },
+    {
+      "title": "Always full Synchro",
+      "code": "3203BEC0+00FF"
+    },
+    {
+      "title": "Press Select+Up to delete enemies",
+      "code": "74000130+03BB 32035815+0000"
+    }
+  ]
+}

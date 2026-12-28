@@ -1,0 +1,60 @@
+{
+  "filename": "Dragon Ball Z - Buu's Fury.gba",
+  "game-codes": [
+    "BG3E-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP (all)",
+      "code": "43001576+270F 00000008+0068"
+    },
+    {
+      "title": "Max HP (all)",
+      "code": "43001578+270F 00000008+0068"
+    },
+    {
+      "title": "Infinite EP (all)",
+      "code": "4300157A+270F 00000008+0068"
+    },
+    {
+      "title": "Max EP (all)",
+      "code": "4300157C+270F 00000008+0068"
+    },
+    {
+      "title": "Max stats (all)",
+      "code": "43001588+FFFF 00000008+0068 4300158A+5AFF 00000008+0068"
+    },
+    {
+      "title": "Max EXP (all)",
+      "code": "43001584+C9FF 00000008+0068 43001586+3B9A 00000008+0068"
+    },
+    {
+      "title": "Max zeni",
+      "code": "8300155C+E0FF 8300155E+05F5"
+    },
+    {
+      "title": "Infinite transformation (all)",
+      "code": "43001564+0000 00000008+0068"
+    },
+    {
+      "title": "Infinite fusion time",
+      "code": "83001840+466D"
+    },
+    {
+      "title": "Can attack anywhere",
+      "code": "33001988+0001"
+    },
+    {
+      "title": "Have all characters",
+      "code": "43001560+0003 00000008+0068"
+    },
+    {
+      "title": "Have all Dragon Balls",
+      "code": "830010CA+FFFF"
+    },
+    {
+      "title": "Have all inventory items",
+      "code": "4300106A+0101 00000010+0002 8300108A+0201 4300108C+0101 00000018+0002"
+    }
+  ]
+}

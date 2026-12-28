@@ -1,0 +1,48 @@
+{
+  "filename": "Dragon Ball Z - The Legacy of Goku II (Europe).gba",
+  "game-codes": [
+    "ALFP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP (all)",
+      "code": "430010B8+03E7 00000006+001C"
+    },
+    {
+      "title": "Max HP (all)",
+      "code": "430010BA+03E7 00000006+001C"
+    },
+    {
+      "title": "Infinite EP (all)",
+      "code": "430010BC+03E7 00000006+001C"
+    },
+    {
+      "title": "Max EP (all)",
+      "code": "430010BE+03E7 00000006+001C"
+    },
+    {
+      "title": "Max stats (all)",
+      "code": "430010C2+6400 00000006+001C 430010C4+6400 00000006+001C 430010C6+6400 00000006+001C"
+    },
+    {
+      "title": "Max EXP (all)",
+      "code": "430010C8+E0FF 00000006+001C 430010CA+05F5 00000006+001C"
+    },
+    {
+      "title": "Infinite transformation",
+      "code": "830010B4+0000"
+    },
+    {
+      "title": "Can always attack",
+      "code": "83000CFC+0001"
+    },
+    {
+      "title": "Have all characters and abilities",
+      "code": "430010CC+007F 00000005+001C 83001158+0043"
+    },
+    {
+      "title": "Press L to find all Namekians",
+      "code": "74000130+01FF 83001184+43FF"
+    }
+  ]
+}

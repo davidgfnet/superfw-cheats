@@ -1,0 +1,68 @@
+{
+  "filename": "Tactics Ogre - The Knight of Lodis.gba",
+  "game-codes": [
+    "ATOE-00"
+  ],
+  "codes": [
+    {
+      "title": "Max Goth",
+      "code": "82001184+E0FF 82001186+05F5"
+    },
+    {
+      "title": "Infinite HP (main character)",
+      "code": "82001460+03E7"
+    },
+    {
+      "title": "Max HP (main character)",
+      "code": "82001462+03E7"
+    },
+    {
+      "title": "Infinite MP (main character)",
+      "code": "82001464+03E7"
+    },
+    {
+      "title": "Max MP (main character)",
+      "code": "82001466+03E7"
+    },
+    {
+      "title": "Max STR (main character)",
+      "code": "82001468+03E7"
+    },
+    {
+      "title": "Max INT (main character)",
+      "code": "8200146A+03E7"
+    },
+    {
+      "title": "Max AGL (main character)",
+      "code": "8200146C+03E7"
+    },
+    {
+      "title": "Level 50 (main character)",
+      "code": "32001472+0032"
+    },
+    {
+      "title": "Quick level up (any action)",
+      "code": "3202B2CA+0064"
+    },
+    {
+      "title": "Control all units in battle",
+      "code": "3200122D+0000"
+    },
+    {
+      "title": "Press Select for more turns",
+      "code": "74000130+03FB 42001AAC+0000 00000008+001C"
+    },
+    {
+      "title": "Have all class medals (main character)",
+      "code": "82000034+FFFF 82000036+FFFF"
+    },
+    {
+      "title": "Have all emblems (main character)",
+      "code": "82000038+FFFF 8200003A+FFFF"
+    },
+    {
+      "title": "Play time always 0:00",
+      "code": "3200118D+0000 8200118E+0000"
+    }
+  ]
+}

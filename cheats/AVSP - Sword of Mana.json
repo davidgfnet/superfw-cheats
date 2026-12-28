@@ -1,0 +1,46 @@
+{
+  "filename": "Sword of Mana (Europe).gba",
+  "game-codes": [
+    "AVSP-00",
+    "AVSX-00",
+    "AVSY-00"
+  ],
+  "codes": [
+    {
+      "title": "Max lucre",
+      "code": "82020D30+869F 82020D32+0001"
+    },
+    {
+      "title": "Level up always in menu",
+      "code": "32020402+008B"
+    },
+    {
+      "title": "Max spirit wisdom",
+      "code": "42020ECE+6363 00000007+0002"
+    },
+    {
+      "title": "Have 99 of all items",
+      "code": "42020D68+0063 00000064+0002 42020E60+0063 00000011+0002"
+    },
+    {
+      "title": "Have 99 of all accessories",
+      "code": "42020E30+0063 00000018+0002"
+    },
+    {
+      "title": "Complete monster album",
+      "code": "42020F48+0001 0000007A+0002"
+    },
+    {
+      "title": "Hold B+direction to walk through walls",
+      "code": "74000140+03DD E2001670+FFFE 74000140+03ED E2001670+0002 74000140+03BD E2001672+FFFE 74000140+037D E2001672+0002"
+    },
+    {
+      "title": "Press Select+Up to fly",
+      "code": "74000140+03BB 820003F4+0001"
+    },
+    {
+      "title": "Press Select+Down to stop flying",
+      "code": "74000140+037B 820003F4+0000"
+    }
+  ]
+}

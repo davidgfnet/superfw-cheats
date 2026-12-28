@@ -1,0 +1,107 @@
+{
+  "filename": "Megaman - Battle Network 6 Cybeast Gregar/Falzar.gba",
+  "game-codes": [
+    "BR5E-00",
+    "BR5P-00",
+    "BR6E-00",
+    "BR6P-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP",
+      "code": "8200480C+270F 8203A9D4+270F"
+    },
+    {
+      "title": "Max HP",
+      "code": "8200480E+270F 8200480A+270F"
+    },
+    {
+      "title": "Invincible (in battle)",
+      "code": "32038519+00FF"
+    },
+    {
+      "title": "Max zenny",
+      "code": "82000060+0000 82000062+0000 82001BDC+423F 82001BDE+000F 82005028+423F 8200502A+000F"
+    },
+    {
+      "title": "Max BugFrags",
+      "code": "820018B8+0000 820018BA+0000 82001BE0+270F 82001BE2+0000 82005030+270F 82005032+0000"
+    },
+    {
+      "title": "No random battles",
+      "code": "82001C16+0001"
+    },
+    {
+      "title": "Walk through walls",
+      "code": "82011D14+0001"
+    },
+    {
+      "title": "Always full custom gauge",
+      "code": "820352A0+4000"
+    },
+    {
+      "title": "10 chips in battle",
+      "code": "3203CE0A+000A"
+    },
+    {
+      "title": "Infinite chips in battle",
+      "code": "820349C0+0000"
+    },
+    {
+      "title": "Infinite Navi chip",
+      "code": "820349AC+0000"
+    },
+    {
+      "title": "Chips deal 5000 damage",
+      "code": "420349CE+1388 00000005+0002"
+    },
+    {
+      "title": "Always full Synchro",
+      "code": "3203CE0E+00FF"
+    },
+    {
+      "title": "Infinite Beast Out",
+      "code": "3203CE21+0003"
+    },
+    {
+      "title": "Always berserk",
+      "code": "3203CE2C+001A"
+    },
+    {
+      "title": "Always rank S",
+      "code": "3203489E+000B"
+    },
+    {
+      "title": "Always 0 delete time",
+      "code": "820348C0+0000"
+    },
+    {
+      "title": "Press Select to delete enemies",
+      "code": "D0000020+0004 4203AAAC+0000 00000003+00D8"
+    },
+    {
+      "title": "99MB regular memory",
+      "code": "32004795+0063"
+    },
+    {
+      "title": "Allow 30 mega chips in folder",
+      "code": "320047D7+001E"
+    },
+    {
+      "title": "Infinite Rush Food",
+      "code": "32003160+0009"
+    },
+    {
+      "title": "Have 99 of all chips",
+      "code": "4200223C+6363 000000CA+000C 4200223E+6363 000000CA+000C 42002C8C+6363 0000003C+000C 4200304C+6363 0000000D+000C"
+    },
+    {
+      "title": "All Navi blocks compressed",
+      "code": "42002154+FFFF 0000000B+0002"
+    },
+    {
+      "title": "Choose any chip in battle",
+      "code": "72001B8A+0001 420365C6+0000 00000008+000C"
+    }
+  ]
+}

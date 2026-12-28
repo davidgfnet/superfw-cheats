@@ -1,0 +1,50 @@
+{
+  "filename": "Fire Emblem.gba",
+  "game-codes": [
+    "AE7E-00",
+    "AE7X-00",
+    "AE7Y-00"
+  ],
+  "codes": [
+    {
+      "title": "Max gold",
+      "code": "8202BC00+423F 8202BC02+000F"
+    },
+    {
+      "title": "No fog of war",
+      "code": "3202BC05+0000"
+    },
+    {
+      "title": "Infinite turns (allies 1-4)",
+      "code": "7202BD5C+0002 3202BD5C+0000 7202BD5C+0042 3202BD5C+0000 7202BDA4+0002 3202BDA4+0000 7202BDA4+0042 3202BDA4+0000 7202BDEC+0002 3202BDEC+0000 7202BDEC+0042 3202BDEC+0000 7202BE34+0002 3202BE34+0000 7202BE34+0042 3202BE34+0000"
+    },
+    {
+      "title": "Infinite turns (allies 5-8)",
+      "code": "7202BE7C+0002 3202BE7C+0000 7202BE7C+0042 3202BE7C+0000 7202BEC4+0002 3202BEC4+0000 7202BEC4+0042 3202BEC4+0000 7202BF0C+0002 3202BF0C+0000 7202BF0C+0042 3202BF0C+0000 7202BF54+0002 3202BF54+0000 7202BF54+0042 3202BF54+0000"
+    },
+    {
+      "title": "Infinite turns (allies 9-12)",
+      "code": "7202BF9C+0002 3202BF9C+0000 7202BF9C+0042 3202BF9C+0000 7202BFE4+0002 3202BFE4+0000 7202BFE4+0042 3202BFE4+0000 7202C02C+0002 3202C02C+0000 7202C02C+0042 3202C02C+0000 7202C074+0002 3202C074+0000 7202C074+0042 3202C074+0000"
+    },
+    {
+      "title": "Max & infinite HP (all allies)",
+      "code": "4202BD62+6363 00000016+0048"
+    },
+    {
+      "title": "Max stats (all allies)",
+      "code": "4202BD64+1414 00000016+0048 4202BD66+1414 00000016+0048 4202BD68+1E14 00000016+0048"
+    },
+    {
+      "title": "Max movement (all allies)",
+      "code": "4202BD6C+6300 00000016+0048"
+    },
+    {
+      "title": "Max weapon ranks (all allies)",
+      "code": "4202BD78+FAFA 00000016+0048 4202BD7A+FAFA 00000016+0048 4202BD7C+FAFA 00000016+0048 4202BD7E+FAFA 00000016+0048"
+    },
+    {
+      "title": "Quick level up",
+      "code": "3203E0D6+00FF"
+    }
+  ]
+}

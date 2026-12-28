@@ -1,0 +1,48 @@
+{
+  "filename": "Fire Emblem - Rekka no Ken (Japan).gba",
+  "game-codes": [
+    "AE7J-00"
+  ],
+  "codes": [
+    {
+      "title": "Max gold",
+      "code": "8202BBFC+423F 8202BBFE+000F"
+    },
+    {
+      "title": "No fog of war",
+      "code": "3202BC01+0000"
+    },
+    {
+      "title": "Infinite turns (allies 1-4)",
+      "code": "7202BD58+0002 3202BD58+0000 7202BD58+0042 3202BD58+0000 7202BDA0+0002 3202BDA0+0000 7202BDA0+0042 3202BDA0+0000 7202BDE8+0002 3202BDE8+0000 7202BDE8+0042 3202BDE8+0000 7202BE30+0002 3202BE30+0000 7202BE30+0042 3202BE30+0000"
+    },
+    {
+      "title": "Infinite turns (allies 5-8)",
+      "code": "7202BE78+0002 3202BE78+0000 7202BE78+0042 3202BE78+0000 7202BEC0+0002 3202BEC0+0000 7202BEC0+0042 3202BEC0+0000 7202BF08+0002 3202BF08+0000 7202BF08+0042 3202BF08+0000 7202BF50+0002 3202BF50+0000 7202BF50+0042 3202BF50+0000"
+    },
+    {
+      "title": "Infinite turns (allies 9-12)",
+      "code": "7202BF98+0002 3202BF98+0000 7202BF98+0042 3202BF98+0000 7202BFE0+0002 3202BFE0+0000 7202BFE0+0042 3202BFE0+0000 7202C028+0002 3202C028+0000 7202C028+0042 3202C028+0000 7202C070+0002 3202C070+0000 7202C070+0042 3202C070+0000"
+    },
+    {
+      "title": "Max & infinite HP (all allies)",
+      "code": "4202BD5E+6363 00000016+0048"
+    },
+    {
+      "title": "Max stats (all allies)",
+      "code": "4202BD60+1414 00000016+0048 4202BD62+1414 00000016+0048 4202BD64+1E14 00000016+0048"
+    },
+    {
+      "title": "Max movement (all allies)",
+      "code": "4202BD68+6300 00000016+0048"
+    },
+    {
+      "title": "Max weapon ranks (all allies)",
+      "code": "4202BD74+FAFA 00000016+0048 4202BD76+FAFA 00000016+0048 4202BD78+FAFA 00000016+0048 4202BD7A+FAFA 00000016+0048"
+    },
+    {
+      "title": "Quick level up",
+      "code": "3203E0AE+00FF"
+    }
+  ]
+}

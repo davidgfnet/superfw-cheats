@@ -1,0 +1,62 @@
+{
+  "filename": "Megaman - Battle Network.gba",
+  "game-codes": [
+    "AREE-00",
+    "AREP-00",
+    "AREJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP (in battle)",
+      "code": "820066D0+03E7"
+    },
+    {
+      "title": "Invincible (in battle)",
+      "code": "320075F0+00FF"
+    },
+    {
+      "title": "Max zenny",
+      "code": "82000284+E0FF 82000286+05F5"
+    },
+    {
+      "title": "No random battles",
+      "code": "320003F4+0000"
+    },
+    {
+      "title": "Always full custom gauge",
+      "code": "3200374F+00FF"
+    },
+    {
+      "title": "Always 0 delete time",
+      "code": "82003730+0000"
+    },
+    {
+      "title": "Max attack",
+      "code": "32000224+0004"
+    },
+    {
+      "title": "Max rapid",
+      "code": "32000225+0004"
+    },
+    {
+      "title": "Max charge",
+      "code": "32000226+0004"
+    },
+    {
+      "title": "Enemies have no HP",
+      "code": "32006790+0000 32006850+0000 32006910+0000"
+    },
+    {
+      "title": "Infinite IceBlocks",
+      "code": "320002D1+0006"
+    },
+    {
+      "title": "Infinite battery power",
+      "code": "320003D5+0010"
+    },
+    {
+      "title": "Have all library data",
+      "code": "4200001C+FFFF 00000010+0002"
+    }
+  ]
+}

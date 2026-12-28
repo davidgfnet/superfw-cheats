@@ -1,0 +1,68 @@
+{
+  "filename": "Tactics Ogre Gaiden - The Knight of Lodis (Japan).gba",
+  "game-codes": [
+    "ATOJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Max Goth",
+      "code": "82001864+E0FF 82001866+05F5"
+    },
+    {
+      "title": "Infinite HP (main character)",
+      "code": "82001B40+03E7"
+    },
+    {
+      "title": "Max HP (main character)",
+      "code": "82001B42+03E7"
+    },
+    {
+      "title": "Infinite MP (main character)",
+      "code": "82001B44+03E7"
+    },
+    {
+      "title": "Max MP (main character)",
+      "code": "82001B46+03E7"
+    },
+    {
+      "title": "Max STR (main character)",
+      "code": "82001B48+03E7"
+    },
+    {
+      "title": "Max INT (main character)",
+      "code": "82001B4A+03E7"
+    },
+    {
+      "title": "Max AGL (main character)",
+      "code": "82001B4C+03E7"
+    },
+    {
+      "title": "Level 50 (main character)",
+      "code": "32001B52+0032"
+    },
+    {
+      "title": "Quick level up (any action)",
+      "code": "3202BCFA+0064"
+    },
+    {
+      "title": "Control all units in battle",
+      "code": "3200190D+0000"
+    },
+    {
+      "title": "Press Select for more turns",
+      "code": "74000B60+03FB 4200218C+0000 00000008+001C"
+    },
+    {
+      "title": "Have all class medals (main character)",
+      "code": "82000714+FFFF 82000716+FFFF"
+    },
+    {
+      "title": "Have all emblems (main character)",
+      "code": "82000718+FFFF 8200071A+FFFF"
+    },
+    {
+      "title": "Play time always 0:00",
+      "code": "3200186D+0000 8200186E+0000"
+    }
+  ]
+}

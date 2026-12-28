@@ -1,0 +1,64 @@
+{
+  "filename": "Final Fantasy V Advance (Europe).gba",
+  "game-codes": [
+    "BZ5P-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP in battle (all)",
+      "code": "4201E1A0+270F 00000004+0008"
+    },
+    {
+      "title": "Infinite MP in battle (all)",
+      "code": "4201E1A4+03E7 00000004+0008"
+    },
+    {
+      "title": "Max & infinite HP outside battle (all)",
+      "code": "4200D878+270F 00000004+0064 4200D87A+270F 00000004+0064"
+    },
+    {
+      "title": "Max gil",
+      "code": "8200DE88+967F 8200DE8A+0098"
+    },
+    {
+      "title": "Max ABP (all)",
+      "code": "4200D8B6+03E7 00000004+0064"
+    },
+    {
+      "title": "No random battles",
+      "code": "3200DF9B+0080"
+    },
+    {
+      "title": "No random battles (alternative)",
+      "code": "3200E0E2+0000 3200E0E8+0000 8200EE24+0000"
+    },
+    {
+      "title": "Save anywhere",
+      "code": "3200946D+0080"
+    },
+    {
+      "title": "Have all jobs",
+      "code": "8200DD30+FFFF 8200DD32+FFFF"
+    },
+    {
+      "title": "Have all abilities",
+      "code": "4200DE08+FFFF 00000007+0002 4200DE18+FFFF 00000003+0002"
+    },
+    {
+      "title": "Have 99 of all items",
+      "code": "4200DC20+6363 00000103+0002 4200DA00+0001 00010103+0002"
+    },
+    {
+      "title": "Press L+R to win battle",
+      "code": "72009328+0300 82020A08+0080"
+    },
+    {
+      "title": "Complete bestiary",
+      "code": "4200F276+0063 000001FF+0002"
+    },
+    {
+      "title": "Gil Turtle never attacks",
+      "code": "3200EE22+0000"
+    }
+  ]
+}
