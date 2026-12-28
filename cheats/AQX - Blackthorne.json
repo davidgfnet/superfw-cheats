@@ -1,0 +1,53 @@
+{
+  "filename": "Blackthorne.gba",
+  "game-codes": [
+    "AQXE-00",
+    "AQXP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "33000FC8+000C"
+    },
+    {
+      "title": "Invincible to guns",
+      "code": "33001018+0044"
+    },
+    {
+      "title": "Have best gun",
+      "code": "3300021C+0003"
+    },
+    {
+      "title": "Have iron key",
+      "code": "83001878+0200"
+    },
+    {
+      "title": "Have heal potion",
+      "code": "8300187A+0400"
+    },
+    {
+      "title": "Have hover bomb",
+      "code": "8300187C+0500"
+    },
+    {
+      "title": "Have levitator",
+      "code": "8300187E+0600"
+    },
+    {
+      "title": "Have bridge key",
+      "code": "83001880+0700"
+    },
+    {
+      "title": "Have remote wasp",
+      "code": "83001882+0800"
+    },
+    {
+      "title": "Have fire bomb",
+      "code": "83001884+0A00"
+    },
+    {
+      "title": "Hold R+B for safe fall",
+      "code": "74000130+02FD 83000D70+00FE"
+    }
+  ]
+}

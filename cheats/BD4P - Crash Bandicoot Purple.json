@@ -1,0 +1,32 @@
+{
+  "filename": "Crash Bandicoot Fusion (Europe).gba",
+  "game-codes": [
+    "BD4P-00"
+  ],
+  "codes": [
+    {
+      "title": "Max Wumpa fruit",
+      "code": "82006F2C+270F"
+    },
+    {
+      "title": "Press L+R to always get a gem in bonus",
+      "code": "7400063C+00FF 82006F34+0000 7400063C+00FF 82006F38+0000"
+    },
+    {
+      "title": "Unlock all gates",
+      "code": "82006EF0+FFFF"
+    },
+    {
+      "title": "Unlock all portals",
+      "code": "42006ECC+FFFF 00000005+0002"
+    },
+    {
+      "title": "Have all 25 silver & purple gems",
+      "code": "42006EDC+FFFF 00000008+0002 82006EDA+00D2 82006EEC+00DF"
+    },
+    {
+      "title": "Have all cards and bonus games",
+      "code": "4200F4D0+FFFF 0000000D+0002"
+    }
+  ]
+}

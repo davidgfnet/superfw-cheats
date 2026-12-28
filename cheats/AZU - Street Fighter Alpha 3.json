@@ -1,0 +1,34 @@
+{
+  "filename": "Street Fighter Alpha 3.gba",
+  "game-codes": [
+    "AZUE-00",
+    "AZUP-00",
+    "AZUJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health (P1)",
+      "code": "32000818+0090"
+    },
+    {
+      "title": "Max ism bar (P1)",
+      "code": "3200090E+0090"
+    },
+    {
+      "title": "Win first round (P1)",
+      "code": "72000916+1000 32000916+0001 3200091A+0041"
+    },
+    {
+      "title": "Unlock all modes",
+      "code": "320064E8+00FF"
+    },
+    {
+      "title": "Unlock all fighters",
+      "code": "320064E9+00FF"
+    },
+    {
+      "title": "Unlock all options",
+      "code": "82006500+FFFF 82006502+FFFF"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "filename": "LEGO Star Wars II - The Original Trilogy (Europe).gba",
+  "game-codes": [
+    "BL7P-00"
+  ],
+  "codes": [
+    {
+      "title": "Max studs (total)",
+      "code": "83004798+967F 8300479A+0098"
+    },
+    {
+      "title": "Max studs (in level)",
+      "code": "83004840+967F 83004842+0098"
+    },
+    {
+      "title": "Have 10 superkits",
+      "code": "33004B2F+000A"
+    }
+  ]
+}

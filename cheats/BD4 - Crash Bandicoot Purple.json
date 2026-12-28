@@ -1,0 +1,33 @@
+{
+  "filename": "Crash Bandicoot Purple - Ripto's Rampage.gba",
+  "game-codes": [
+    "BD4E-00",
+    "BD4E-01"
+  ],
+  "codes": [
+    {
+      "title": "Max Wumpa fruit",
+      "code": "82006E4C+270F"
+    },
+    {
+      "title": "Press L+R to always get a gem in bonus",
+      "code": "74000130+00FF 82006E54+0000 74000130+00FF 82006E58+0000"
+    },
+    {
+      "title": "Unlock all gates",
+      "code": "82006E10+FFFF"
+    },
+    {
+      "title": "Unlock all portals",
+      "code": "42006DEC+FFFF 00000005+0002"
+    },
+    {
+      "title": "Have all 25 silver & purple gems",
+      "code": "42006DFC+FFFF 00000008+0002 82006DFA+00D2 82006E0C+00DF"
+    },
+    {
+      "title": "Have all cards and bonus games",
+      "code": "4200EFC4+FFFF 0000000D+0002"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "filename": "Gunstar Super Heroes.gba",
+  "game-codes": [
+    "BHGE-00",
+    "BHGP-00"
+  ],
+  "codes": [
+    {
+      "title": "Double spray weapon",
+      "code": "3300275D+0000"
+    },
+    {
+      "title": "Single spray weapon",
+      "code": "3300275D+0001"
+    },
+    {
+      "title": "Burst shot weapon",
+      "code": "3300275D+0002"
+    },
+    {
+      "title": "Straight blue laser weapon",
+      "code": "3300275D+0003"
+    },
+    {
+      "title": "Homing green laser weapon",
+      "code": "3300275D+0004"
+    }
+  ]
+}

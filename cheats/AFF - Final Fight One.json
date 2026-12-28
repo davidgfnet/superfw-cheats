@@ -1,0 +1,41 @@
+{
+  "filename": "Final Fight One.gba",
+  "game-codes": [
+    "AFFE-00",
+    "AFFP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "82024E5A+004D"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "32024EDB+0005"
+    },
+    {
+      "title": "Infinite continues",
+      "code": "320215F5+0003"
+    },
+    {
+      "title": "Infinite time",
+      "code": "82021608+001E"
+    },
+    {
+      "title": "Invincible",
+      "code": "32024E54+0009"
+    },
+    {
+      "title": "Max score",
+      "code": "82021360+967F 82021362+0098"
+    },
+    {
+      "title": "Play as Alpha Guy",
+      "code": "32024E59+0006"
+    },
+    {
+      "title": "Play as Alpha Cody",
+      "code": "32024E59+0008"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "filename": "Bomberman Tournament.gba",
+  "game-codes": [
+    "ABSE-00",
+    "ABSJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "32035194+0014"
+    },
+    {
+      "title": "Max health",
+      "code": "32035195+0014"
+    },
+    {
+      "title": "Max bombs",
+      "code": "32035196+0009"
+    },
+    {
+      "title": "Max explosion",
+      "code": "32035197+0009"
+    },
+    {
+      "title": "Max coins",
+      "code": "82035198+03E7"
+    },
+    {
+      "title": "Max stats (all Charaboms)",
+      "code": "420351A0+FFFF 0000001A+0008 420351A2+FFFF 0000001A+0008 420351A4+FFFF 0000001A+0008"
+    }
+  ]
+}

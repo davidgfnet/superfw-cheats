@@ -1,0 +1,53 @@
+{
+  "filename": "Pac-Man World.gba",
+  "game-codes": [
+    "BPAE-00",
+    "BPAP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "32001C3B+0003"
+    },
+    {
+      "title": "Infinite lives",
+      "code": "32001C3A+0009"
+    },
+    {
+      "title": "Infinite Pac-Dots",
+      "code": "32001C38+0063"
+    },
+    {
+      "title": "Invincible",
+      "code": "32000AEA+0004"
+    },
+    {
+      "title": "Max all fruit",
+      "code": "42001C42+0909 00000003+0002"
+    },
+    {
+      "title": "Moon jump",
+      "code": "72000B84+0409 82000B84+05A9"
+    },
+    {
+      "title": "Pac-Dots max charged",
+      "code": "32000AF2+005A"
+    },
+    {
+      "title": "Power Pellet always active",
+      "code": "32001E61+0001"
+    },
+    {
+      "title": "Rev Roll max charged",
+      "code": "72000AEE+0000 32000AEE+001E"
+    },
+    {
+      "title": "Walk underwater",
+      "code": "32000AEC+0001"
+    },
+    {
+      "title": "Access all stages",
+      "code": "82001C4C+FFFF 82001C4E+FFFF"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "filename": "Breath of Fire II - Shimei no Ko (Japan).gba",
+  "game-codes": [
+    "AB2J-00"
+  ],
+  "codes": [
+    {
+      "title": "Max zenny",
+      "code": "82006870+FFFF"
+    },
+    {
+      "title": "Max zenny in bank",
+      "code": "820069DC+FFFF"
+    },
+    {
+      "title": "No random battles",
+      "code": "830046F0+0000"
+    },
+    {
+      "title": "Max luck (all)",
+      "code": "42006A12+03E7 00000009+0038"
+    },
+    {
+      "title": "Invincible (physical attacks)",
+      "code": "830026FA+0008"
+    },
+    {
+      "title": "Have all shamans",
+      "code": "82006E66+3F00"
+    },
+    {
+      "title": "Infinite time underwater at Sky Tower",
+      "code": "83004C6C+0003"
+    }
+  ]
+}

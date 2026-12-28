@@ -1,0 +1,30 @@
+{
+  "filename": "Guilty Gear X - Advance Edition.gba",
+  "game-codes": [
+    "AGXE-00",
+    "AGXP-00",
+    "AGXJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Unlock extra fighters",
+      "code": "32000024+0003"
+    },
+    {
+      "title": "Unlock extra options",
+      "code": "32000028+000F"
+    },
+    {
+      "title": "Max level in Survival mode",
+      "code": "8200060C+03E6"
+    },
+    {
+      "title": "Infinite Death meter",
+      "code": "82002F7E+03E8"
+    },
+    {
+      "title": "Always have Death meter",
+      "code": "72002F74+0002 82002F74+0001"
+    }
+  ]
+}

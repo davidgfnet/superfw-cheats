@@ -1,0 +1,41 @@
+{
+  "filename": "Spider-Man 3.gba",
+  "game-codes": [
+    "BI3E-00",
+    "BI3P-00",
+    "BI3D-00",
+    "BI3F-00",
+    "BI3I-00",
+    "BI3S-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "32008CFC+0069"
+    },
+    {
+      "title": "Max health",
+      "code": "32008D4C+0003"
+    },
+    {
+      "title": "Infinite rage",
+      "code": "82008D10+0190"
+    },
+    {
+      "title": "Max strength",
+      "code": "32008D7C+0009"
+    },
+    {
+      "title": "Have yellow key",
+      "code": "32008DA0+0002"
+    },
+    {
+      "title": "Have blue key",
+      "code": "32008DA4+0002"
+    },
+    {
+      "title": "Press Select+L to skip level",
+      "code": "74000130+01FB 3200AEAC+0026"
+    }
+  ]
+}

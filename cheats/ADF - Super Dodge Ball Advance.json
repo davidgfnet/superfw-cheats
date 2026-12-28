@@ -1,0 +1,27 @@
+{
+  "filename": "Super Dodge Ball Advance.gba",
+  "game-codes": [
+    "ADFE-00",
+    "ADFE-01",
+    "ADFP-00",
+    "ADFJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health (team 1 player 1)",
+      "code": "820010EE+1818"
+    },
+    {
+      "title": "Infinite health (team 1 player 2)",
+      "code": "82001216+1818"
+    },
+    {
+      "title": "Infinite health (team 1 player 3)",
+      "code": "8200133E+1818"
+    },
+    {
+      "title": "Infinite health (team 1 player 4)",
+      "code": "82001466+1818"
+    }
+  ]
+}

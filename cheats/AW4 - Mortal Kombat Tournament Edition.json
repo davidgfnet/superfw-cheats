@@ -1,0 +1,48 @@
+{
+  "filename": "Mortal Kombat - Tournament Edition.gba",
+  "game-codes": [
+    "AW4E-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite time",
+      "code": "83000E60+0064"
+    },
+    {
+      "title": "Infinite health (P1)",
+      "code": "33000790+006F"
+    },
+    {
+      "title": "No health (P1)",
+      "code": "33000790+0000"
+    },
+    {
+      "title": "Infinite health (P2)",
+      "code": "330007A5+006F"
+    },
+    {
+      "title": "No health (P2)",
+      "code": "330007A5+0000"
+    },
+    {
+      "title": "Infinite sapphire coins",
+      "code": "830022D0+FFFF"
+    },
+    {
+      "title": "Infinite gold coins",
+      "code": "830022D4+FFFF"
+    },
+    {
+      "title": "Press L+R for full Test Your Might bar",
+      "code": "74000130+00FF 43007D84+3200 00000002+0028"
+    },
+    {
+      "title": "Unlock everything (except endings)",
+      "code": "43002376+FFFF 0000002A+0002"
+    },
+    {
+      "title": "Have all endings",
+      "code": "830022CC+FFFF 830022CE+FFFF"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "filename": "Harry Potter and the Sorcerer's Stone.gba",
+  "game-codes": [
+    "AHRE-00",
+    "AHRJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite health",
+      "code": "3200F217+0005"
+    },
+    {
+      "title": "Invincible",
+      "code": "2200F1F0+0020"
+    },
+    {
+      "title": "Max stars",
+      "code": "83003734+0006"
+    },
+    {
+      "title": "Have all items",
+      "code": "83003564+FFFF"
+    },
+    {
+      "title": "Have all spells",
+      "code": "33006D84+001F"
+    },
+    {
+      "title": "Max house points",
+      "code": "830038E8+270F"
+    },
+    {
+      "title": "Walk through walls",
+      "code": "3200F1F1+0000"
+    }
+  ]
+}

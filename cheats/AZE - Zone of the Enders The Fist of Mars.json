@@ -1,0 +1,13 @@
+{
+  "filename": "Zone of the Enders - The Fist of Mars.gba",
+  "game-codes": [
+    "AZEE-00",
+    "AZEP-00"
+  ],
+  "codes": [
+    {
+      "title": "Max money",
+      "code": "83001CD0+423F 83001CD2+000F"
+    }
+  ]
+}
