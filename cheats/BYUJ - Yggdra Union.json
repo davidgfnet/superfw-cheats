@@ -1,0 +1,68 @@
+{
+  "filename": "Yggdra Union (Japan).gba",
+  "game-codes": [
+    "BYUJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite moves",
+      "code": "33004875+000C"
+    },
+    {
+      "title": "Max total moves",
+      "code": "330037D4+00FF"
+    },
+    {
+      "title": "Max power (current card)",
+      "code": "83004876+270F"
+    },
+    {
+      "title": "Infinite attacks per turn",
+      "code": "330048FD+0000"
+    },
+    {
+      "title": "Instant win",
+      "code": "83003CAE+0000"
+    },
+    {
+      "title": "Max gauge",
+      "code": "83003D04+0D80"
+    },
+    {
+      "title": "Max card gauge",
+      "code": "83003796+0D80"
+    },
+    {
+      "title": "Max & infinite morale (Milanor)",
+      "code": "82017D10+270F 82017D12+270F"
+    },
+    {
+      "title": "Max & infinite morale (Yggdra)",
+      "code": "82017D38+270F 82017D3A+270F"
+    },
+    {
+      "title": "Max & infinite morale (followers)",
+      "code": "82017EC8+270F 82017ECA+270F"
+    },
+    {
+      "title": "Max power (Steal)",
+      "code": "83004E7C+270F"
+    },
+    {
+      "title": "Have all items",
+      "code": "43004EAE+FFFF 00000012+0002"
+    },
+    {
+      "title": "Have all cards",
+      "code": "83004E6C+FFFF 83004E6E+FFFF"
+    },
+    {
+      "title": "Special attack always enabled",
+      "code": "33004F24+0009"
+    },
+    {
+      "title": "Ace weapons",
+      "code": "33003C78+0006"
+    }
+  ]
+}

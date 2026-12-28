@@ -1,0 +1,69 @@
+{
+  "filename": "Yggdra Union - We'll Never Fight Alone.gba",
+  "game-codes": [
+    "BYUE-00",
+    "BYUP-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite moves",
+      "code": "33004909+000C"
+    },
+    {
+      "title": "Max total moves",
+      "code": "330037D4+00FF"
+    },
+    {
+      "title": "Max power (current card)",
+      "code": "8300490A+270F"
+    },
+    {
+      "title": "Infinite attacks per turn",
+      "code": "33004991+0000"
+    },
+    {
+      "title": "Instant win",
+      "code": "83003CAE+0000"
+    },
+    {
+      "title": "Max gauge",
+      "code": "83003D04+0D80"
+    },
+    {
+      "title": "Max card gauge",
+      "code": "83003796+0D80"
+    },
+    {
+      "title": "Max & infinite morale (Milanor)",
+      "code": "82017D30+270F 82017D32+270F"
+    },
+    {
+      "title": "Max & infinite morale (Yggdra)",
+      "code": "82017D58+270F 82017D5A+270F"
+    },
+    {
+      "title": "Max & infinite morale (followers)",
+      "code": "82017EE8+270F 82017EEA+270F"
+    },
+    {
+      "title": "Max power (Steal)",
+      "code": "83004F10+270F"
+    },
+    {
+      "title": "Have all items",
+      "code": "43004F42+FFFF 00000012+0002"
+    },
+    {
+      "title": "Have all cards",
+      "code": "83004F00+FFFF 83004F02+FFFF"
+    },
+    {
+      "title": "Special attack always enabled",
+      "code": "33004FB8+0009"
+    },
+    {
+      "title": "Ace weapons",
+      "code": "33003C78+0006"
+    }
+  ]
+}

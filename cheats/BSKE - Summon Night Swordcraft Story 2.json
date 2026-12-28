@@ -1,0 +1,48 @@
+{
+  "filename": "Summon Night - Swordcraft Story 2.gba",
+  "game-codes": [
+    "BSKE-00"
+  ],
+  "codes": [
+    {
+      "title": "Max & infinite HP",
+      "code": "8200101E+270F 82001020+270F"
+    },
+    {
+      "title": "Max money",
+      "code": "82001524+967F 82001526+0098"
+    },
+    {
+      "title": "Level up after next battle",
+      "code": "82001050+0001"
+    },
+    {
+      "title": "Gain 999 allocation points after battle",
+      "code": "82001046+03E7"
+    },
+    {
+      "title": "Max weapon stats",
+      "code": "42001022+FFFF 0000000F+0002"
+    },
+    {
+      "title": "One-hit kill (first enemy)",
+      "code": "83000938+0001"
+    },
+    {
+      "title": "Max Craftknight rank",
+      "code": "32001002+0004"
+    },
+    {
+      "title": "Have 99 of all items",
+      "code": "4200142A+6363 00000016+0002 4200145C+6363 0000000B+0002"
+    },
+    {
+      "title": "Max fishing points",
+      "code": "82001572+FFFF"
+    },
+    {
+      "title": "Walk on ice",
+      "code": "8200FD68+0000"
+    }
+  ]
+}

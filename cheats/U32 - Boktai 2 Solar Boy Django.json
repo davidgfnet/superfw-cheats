@@ -1,0 +1,71 @@
+{
+  "filename": "Boktai 2 - Solar Boy Django.gba",
+  "game-codes": [
+    "U32E-00",
+    "U32P-00",
+    "U32J-00",
+    "U32J-01"
+  ],
+  "codes": [
+    {
+      "title": "Max Soll in bank",
+      "code": "8203CD10+270F"
+    },
+    {
+      "title": "Max sunlight",
+      "code": "3200146E+000A"
+    },
+    {
+      "title": "Max Vitality",
+      "code": "3203C418+0063"
+    },
+    {
+      "title": "Max Spirit",
+      "code": "3203C41A+0063"
+    },
+    {
+      "title": "Max Strength",
+      "code": "3203C41C+0063"
+    },
+    {
+      "title": "Max Agility",
+      "code": "3203C41E+0063"
+    },
+    {
+      "title": "250 stat points",
+      "code": "3203C442+00FA"
+    },
+    {
+      "title": "Infinite status points",
+      "code": "32006E20+00FF"
+    },
+    {
+      "title": "Max EXP",
+      "code": "8203C450+E0FF 8203C452+05F5"
+    },
+    {
+      "title": "Life restored on entry",
+      "code": "8203C428+03DE"
+    },
+    {
+      "title": "Energy restored on entry",
+      "code": "8203C42C+0253"
+    },
+    {
+      "title": "Have all magic",
+      "code": "8203C454+FFFF 3203C456+00FF"
+    },
+    {
+      "title": "Have Judgment card",
+      "code": "3203C470+0030"
+    },
+    {
+      "title": "Have maps",
+      "code": "3203C660+000F"
+    },
+    {
+      "title": "Access all menus",
+      "code": "72003D78+0101 42003D7A+0101 00000004+0002"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "filename": "Summon Night - Craft Sword Monogatari 2 (Japan).gba",
+  "game-codes": [
+    "BSKJ-00"
+  ],
+  "codes": [
+    {
+      "title": "Max & infinite HP",
+      "code": "82001012+270F 82001014+270F"
+    },
+    {
+      "title": "Max money",
+      "code": "8200158C+967F 8200158E+0098"
+    },
+    {
+      "title": "Level up after next battle",
+      "code": "82001044+0001"
+    },
+    {
+      "title": "Gain 999 allocation points after battle",
+      "code": "8200103A+03E7"
+    },
+    {
+      "title": "Max weapon stats",
+      "code": "42001016+FFFF 0000000F+0002"
+    },
+    {
+      "title": "One-hit kill (first enemy)",
+      "code": "83000938+0001"
+    },
+    {
+      "title": "Max Craftknight rank",
+      "code": "32001002+0004"
+    },
+    {
+      "title": "Have 99 of all items",
+      "code": "4200148A+6363 00000016+0002 420014BC+6363 0000000B+0002"
+    },
+    {
+      "title": "Max fishing points",
+      "code": "820015B6+FFFF"
+    },
+    {
+      "title": "Walk on ice",
+      "code": "8200FD68+0000"
+    }
+  ]
+}

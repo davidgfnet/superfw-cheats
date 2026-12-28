@@ -1,0 +1,40 @@
+{
+  "filename": "Tales of Phantasia (Japan).gba",
+  "game-codes": [
+    "AN8J-00"
+  ],
+  "codes": [
+    {
+      "title": "Infinite HP (all)",
+      "code": "42021E9C+270F 00000004+0288"
+    },
+    {
+      "title": "Infinite TP (all)",
+      "code": "42021EA8+03E7 00000004+0288"
+    },
+    {
+      "title": "Max gald",
+      "code": "83000F94+967F 83000F96+0098"
+    },
+    {
+      "title": "Gain more gald",
+      "code": "720033EC+0002 820326DC+C350"
+    },
+    {
+      "title": "No random battles",
+      "code": "33001524+0020"
+    },
+    {
+      "title": "Have 9 of all items",
+      "code": "33000FC5+0099 43000FC6+9999 0000004C+0002 4300109C+0052 00010042+0002 83001120+0095 43001122+0097 00010004+0002 4300112A+009C 00010004+0002 43001132+00A1 000100E3+0002"
+    },
+    {
+      "title": "Have all recipes",
+      "code": "83001638+FFFF 8300163A+01FF"
+    },
+    {
+      "title": "All skills mastered",
+      "code": "430014EC+FFFF 0000000F+0002"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "filename": "Summon Night - Craft Sword Monogatari (Japan).gba",
+  "game-codes": [
+    "AB4J-00"
+  ],
+  "codes": [
+    {
+      "title": "Max money",
+      "code": "8200000C+E0FF 8200000E+05F5"
+    },
+    {
+      "title": "Max EXP",
+      "code": "82002034+E0FF 82002036+05F5"
+    },
+    {
+      "title": "Level up after next battle",
+      "code": "82002038+0001"
+    },
+    {
+      "title": "Max EXP (Guardian Beast)",
+      "code": "82002108+E0FF 8200210A+05F5"
+    },
+    {
+      "title": "Level up after next battle (Guardian Beast)",
+      "code": "8200210C+0001"
+    },
+    {
+      "title": "Max magic (Guardian Beast)",
+      "code": "82002112+03E7"
+    },
+    {
+      "title": "Infinite HP in battle",
+      "code": "730006DC+0004 43000728+C350 00000002+0004 730006DC+0004 83000734+C350"
+    },
+    {
+      "title": "Invincible after the first hit (in battle)",
+      "code": "730006DC+0004 33000775+0002 730006DC+0004 330006D7+0002"
+    },
+    {
+      "title": "Infinite summons in battle",
+      "code": "730006DC+0004 83000758+0006"
+    },
+    {
+      "title": "Fast summoning in battle",
+      "code": "730006DC+0004 330005B0+0000"
+    },
+    {
+      "title": "Infinite summon magic in battle",
+      "code": "730006DC+0004 33000723+0063 730006DC+0004 83000724+6363 730006DC+0004 33000726+0063"
+    },
+    {
+      "title": "Infinite weapon durability in battle",
+      "code": "730006DC+0004 4300073A+07D0 00000006+0002 730006DC+0004 83000746+0000 730006DC+0004 83000748+07D0 730006DC+0004 4300074C+07D0 00000006+0002"
+    },
+    {
+      "title": "Fast charge in battle",
+      "code": "730005B4+0002 830005B4+00FF"
+    },
+    {
+      "title": "Press Select+Up to set enemy HP to 1",
+      "code": "74000130+03BB 430008E4+0001 00000004+01BC"
+    },
+    {
+      "title": "Press Select+Down to break enemy weapons",
+      "code": "74000130+037B 430008F6+0000 00000004+01BC 74000130+037B 430008F8+0000 00000004+01BC 74000130+037B 430008FA+0000 00000004+01BC"
+    },
+    {
+      "title": "Hold Select+Right for infinite level up points",
+      "code": "74000130+03EB 33001477+0009"
+    },
+    {
+      "title": "Gain 9999 EXP after battle",
+      "code": "83001434+270F"
+    },
+    {
+      "title": "Gain 9999 money after battle",
+      "code": "8300143C+270F"
+    },
+    {
+      "title": "Gain 9999 bonus after battle",
+      "code": "83001438+270F"
+    },
+    {
+      "title": "No random battles",
+      "code": "7200BB70+0000 3200BB70+0001"
+    },
+    {
+      "title": "Have 9 of all weapons",
+      "code": "32002189+0009 4200218A+0909 0000005A+0002 3200223E+0009"
+    },
+    {
+      "title": "Have 9 of all items",
+      "code": "3200223F+0009 42002240+0909 00000045+0002"
+    },
+    {
+      "title": "Have all techniques",
+      "code": "8200214C+FFFF 8200214E+FFFF 82002150+FF0F 82002152+FFFF 82002154+01FF 82002156+FFFF 82002158+FFFF 8200215A+FF0F 8200215C+FFFF 8200215E+01FF 82002160+FFFF 82002162+FFFF"
+    },
+    {
+      "title": "Complete bestiary",
+      "code": "4200217E+FFFF 00000005+0002"
+    }
+  ]
+}
