@@ -25,7 +25,7 @@
     },
     {
       "title": "Press Select for fully-expanded house",
-      "code": "74000130+03FB 82005000+009A 74000130+03FB 82005001+FF9A 74000130+03FB 82005003+FF00 74000130+03FB 82005004+FFFF 74000130+03FB 82005005+FFFF"
+      "code": "74000130+03FB 82005000+FF9A 74000130+03FB 82005002+FF00 74000130+03FB 82005004+FFFF"
     },
     {
       "title": "Infinite horse race medals",
