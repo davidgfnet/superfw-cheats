@@ -53,39 +53,39 @@
       "code": "42000182+03E7 00000014+0108"
     },
     {
-      "title": "Level-Up all in battle",
+      "title": "Level-up all in battle",
       "code": "4200008A+0063 00000014+0108"
     },
     {
-      "title": "Level-Up Player 1",
+      "title": "Level-up player 1",
       "code": "3200008A+0063"
     },
     {
-      "title": "Level-Up Player 2",
+      "title": "Level-up player 2",
       "code": "32000192+0063"
     },
     {
-      "title": "Level-Up Player 3",
+      "title": "Level-up player 3",
       "code": "3200029A+0063"
     },
     {
-      "title": "Level-Up Player 4",
+      "title": "Level-up player 4",
       "code": "320003A2+0063"
     },
     {
-      "title": "Level-Up Player 5",
+      "title": "Level-up player 5",
       "code": "320004AA+0063"
     },
     {
-      "title": "Level-Up Player 6",
+      "title": "Level-up player 6",
       "code": "320005B2+0063"
     },
     {
-      "title": "Level-Up Player 7",
+      "title": "Level-up player 7",
       "code": "320006BA+0063"
     },
     {
-      "title": "Level-Up Player 8",
+      "title": "Level-up player 8",
       "code": "320007C2+0063"
     }
   ]

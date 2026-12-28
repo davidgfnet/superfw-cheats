@@ -43,11 +43,11 @@
       "code": "82034660+FFFF 82034670+FFFF"
     },
     {
-      "title": "Multi Jump",
+      "title": "Multi jump",
       "code": "D0000020+0001 33000E3C+0004 D0000020+0001 83000EA6+FFFC"
     },
     {
-      "title": "Quick Rev",
+      "title": "Quick rev",
       "code": "7300114C+0007 3300114C+000F"
     }
   ]

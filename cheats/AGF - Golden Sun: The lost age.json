@@ -14,7 +14,7 @@
       "code": "82000250+E0FF 82000252+05F5"
     },
     {
-      "title": "Access all Summons",
+      "title": "Access all summons",
       "code": "8200024C+FFFF 8200024E+FFFF"
     },
     {
@@ -26,7 +26,7 @@
       "code": "82000498+0000"
     },
     {
-      "title": "Hold L to Multi-Hit",
+      "title": "Hold L to multi-hit",
       "code": "D0000020+0200 82030870+0000"
     },
     {
@@ -38,11 +38,11 @@
       "code": "4200055A+07CF 00000008+014C"
     },
     {
-      "title": "Infinite Summons",
+      "title": "Infinite summons",
       "code": "32000257+00FF"
     },
     {
-      "title": "9,999,999 EXP From Single Battle",
+      "title": "9,999,999 EXP from single battle",
       "code": "820305A0+967F 820305A2+0098"
     },
     {
@@ -50,35 +50,35 @@
       "code": "4200208C+6363 0000003D+0002"
     },
     {
-      "title": "Felix have all Djinni In-Battle",
+      "title": "Felix have all Djinni in-battle",
       "code": "72000060+0018 42000B58+FFFF 00000004+0004 72000060+0050 42000B58+0000 00000004+0004"
     },
     {
-      "title": "Garret have all Djinni In-Battle",
+      "title": "Garret have all Djinni in-battle",
       "code": "72000060+0018 42000774+FFFF 00000004+0004 72000060+0050 42000774+0000 00000004+0004"
     },
     {
-      "title": "Isaac have all Djinni In-Battle",
+      "title": "Isaac have all Djinni in-battle",
       "code": "72000060+0018 42000628+FFFF 00000004+0004 72000060+0050 42000628+0000 00000004+0004"
     },
     {
-      "title": "Ivan have all Djinni In-Battle",
+      "title": "Ivan have all Djinni in-battle",
       "code": "72000060+0018 420008C0+FFFF 00000004+0004 72000060+0050 420008C0+0000 00000004+0004"
     },
     {
-      "title": "Jenna have all Djinni In-Battle",
+      "title": "Jenna have all Djinni in-battle",
       "code": "72000060+0018 42000CA4+FFFF 00000004+0004 72000060+0050 42000CA4+0000 00000004+0004"
     },
     {
-      "title": "Mia have all Djinni In-Battle",
+      "title": "Mia have all Djinni in-battle",
       "code": "72000060+0018 42000A0C+FFFF 00000004+0004 72000060+0050 42000A0C+0000 00000004+0004"
     },
     {
-      "title": "Piers have all Djinni In-Battle",
+      "title": "Piers have all Djinni in-battle",
       "code": "72000060+0018 42000F3C+FFFF 00000004+0004 72000060+0050 42000F3C+0000 00000004+0004"
     },
     {
-      "title": "Sheba have all Djinni In-Battle",
+      "title": "Sheba have all Djinni in-battle",
       "code": "72000060+0018 42000DF0+FFFF 00000004+0004 72000060+0050 42000DF0+0000 00000004+0004"
     }
   ]

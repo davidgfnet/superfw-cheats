@@ -22,7 +22,7 @@
       "code": "72000020+FF28 32000020+000A"
     },
     {
-      "title": "1-Hit death P1",
+      "title": "1-hit death P1",
       "code": "72000020+FF28 32000020+0001"
     },
     {
@@ -46,7 +46,7 @@
       "code": "72000088+FF28 32000088+000A"
     },
     {
-      "title": "1-Hit death P2",
+      "title": "1-hit death P2",
       "code": "72000088+FF28 32000088+0001"
     },
     {
@@ -122,7 +122,7 @@
       "code": "3202F6A8+000B"
     },
     {
-      "title": "P1 always Sub Zero (Unmasked)",
+      "title": "P1 always Sub Zero (unmasked)",
       "code": "3202F6A8+000C"
     },
     {

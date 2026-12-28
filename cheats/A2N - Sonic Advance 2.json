@@ -7,11 +7,11 @@
   ],
   "codes": [
     {
-      "title": "Max Rings",
+      "title": "Max rings",
       "code": "830053F0+03E7"
     },
     {
-      "title": "All SP Rings",
+      "title": "All SP rings",
       "code": "330054F4+0007"
     },
     {
@@ -19,11 +19,11 @@
       "code": "33005A0C+0002"
     },
     {
-      "title": "Infinite Lives",
+      "title": "Infinite lives",
       "code": "33005448+000A"
     },
     {
-      "title": "Multi Jump",
+      "title": "Multi jump",
       "code": "74000130+03FE 830059F2+FDD0"
     },
     {
@@ -31,7 +31,7 @@
       "code": "83005490+0000"
     },
     {
-      "title": "Unlock all Characters",
+      "title": "Unlock all characters",
       "code": "A200266C+1C18 8200266A+FFFF"
     },
     {
@@ -39,23 +39,23 @@
       "code": "A200266C+1C18 3200266C+0001"
     },
     {
-      "title": "Open all Zones",
+      "title": "Open all zones",
       "code": "3200265F+001F 82002660+1F1F 82002662+1F1F"
     },
     {
-      "title": "Unlock Extra Zone (Sonic Only)",
+      "title": "Unlock extra zone (Sonic only)",
       "code": "32002672+0001"
     },
     {
-      "title": "Unlock Sound Test",
+      "title": "Unlock sound test",
       "code": "32002669+0001"
     },
     {
-      "title": "All Gems",
+      "title": "All gems",
       "code": "82002664+7F7F 82002666+7F7F 32002668+007F"
     },
     {
-      "title": "Auto-Right movement",
+      "title": "Auto-right movement",
       "code": "330059F5+0007"
     },
     {
@@ -71,7 +71,7 @@
       "code": "33005A02+0004"
     },
     {
-      "title": "Infinite Air-Attack",
+      "title": "Infinite air-attack",
       "code": "33005A03+0004"
     }
   ]

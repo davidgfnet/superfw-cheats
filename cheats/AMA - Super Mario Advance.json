@@ -7,7 +7,7 @@
   ],
   "codes": [
     {
-      "title": "Infinite Health",
+      "title": "Infinite health",
       "code": "33001C76+003F"
     },
     {
@@ -19,15 +19,15 @@
       "code": "74000130+02FB 82003500+0000 72003500+0000 83001C88+0400"
     },
     {
-      "title": "Infinite Bonus Room Time",
+      "title": "Infinite bonus room time",
       "code": "33001CCF+0060"
     },
     {
-      "title": "Moon Jump",
+      "title": "Moon jump",
       "code": "D0000020+0001 83001C5A+FFC8"
     },
     {
-      "title": "Access All Worlds",
+      "title": "Access all worlds",
       "code": "33001BD3+0013"
     }
   ]

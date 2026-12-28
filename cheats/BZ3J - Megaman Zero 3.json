@@ -5,7 +5,7 @@
   ],
   "codes": [
     {
-      "title": "Unlock bonus Mini-Game menu",
+      "title": "Unlock bonus mini-game menu",
       "code": "820021CA+443E"
     },
     {
@@ -13,27 +13,27 @@
       "code": "820021CA+443E 820021CC+504A 820021CE+5C56 320021D0+0061"
     },
     {
-      "title": "No misses (Ciel Mini-Game)",
+      "title": "No misses (Ciel mini-game)",
       "code": "32031973+0000"
     },
     {
-      "title": "Press L+R to refill timer (Leviathan Mini-Game)",
+      "title": "Press L+R to refill timer (Leviathan mini-game)",
       "code": "74000130+00FF 8203194C+0708"
     },
     {
-      "title": "Infinite lives (Phantom Mini-Game)",
+      "title": "Infinite lives (Phantom mini-game)",
       "code": "72031A00+0203 82031A00+0303"
     },
     {
-      "title": "Infinite lives (Zero, Copy X & Harpuia Mini-Games)",
+      "title": "Infinite lives (Zero, Copy X & Harpuia mini-games)",
       "code": "72031938+0002 82031938+0003"
     },
     {
-      "title": "Unlock EXE Enemies in Cyberspace",
+      "title": "Unlock EXE enemies in cyberspace",
       "code": "820021F0+FFFF"
     },
     {
-      "title": "Infinite lives (Mini-Game 1)",
+      "title": "Infinite lives (mini-game 1)",
       "code": "32031938+0004"
     },
     {
@@ -45,7 +45,7 @@
       "code": "82036F7C+0000"
     },
     {
-      "title": "S Rank",
+      "title": "S rank",
       "code": "32036F71+0006"
     },
     {
@@ -69,7 +69,7 @@
       "code": "82037D1A+270F"
     },
     {
-      "title": "Infinite Dash",
+      "title": "Infinite dash",
       "code": "32037D70+00FF"
     },
     {
@@ -125,7 +125,7 @@
       "code": "8202FFE4+0690"
     },
     {
-      "title": "1-Kill needed to pass timed event",
+      "title": "1-kill needed to pass timed event",
       "code": "7202FFE8+0000 8202FFE8+0018"
     },
     {

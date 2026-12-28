@@ -24,7 +24,7 @@
       "code": "3300431D+0001"
     },
     {
-      "title": "Always get S-Rank",
+      "title": "Always get S-rank",
       "code": "3201ABCA+0005"
     },
     {
@@ -70,39 +70,39 @@
     },
 
     {
-      "title": "P1 Infinite CO Power",
+      "title": "P1 infinite CO power",
       "code": "8201ABBC+FFFF"
     },
     {
-      "title": "P1 No CO Power",
+      "title": "P1 no CO power",
       "code": "8201ABBC+0000"
     },
     {
-      "title": "P2 Infinite CO Power",
+      "title": "P2 infinite CO power",
       "code": "8201AC24+FFFF"
     },
     {
-      "title": "P2 No CO Power",
+      "title": "P2 no CO power",
       "code": "8201AC24+0000"
     },
     {
-      "title": "P3 Infinite CO Power",
+      "title": "P3 infinite CO power",
       "code": "8201AC8C+FFFF"
     },
     {
-      "title": "P3 No CO Power",
+      "title": "P3 no CO power",
       "code": "8201AC8C+0000"
     },
     {
-      "title": "P4 Infinite CO Power",
+      "title": "P4 infinite CO power",
       "code": "8201ACF4+FFFF"
     },
     {
-      "title": "P4 No CO Power",
+      "title": "P4 no CO power",
       "code": "8201ACF4+0000"
     },
     {
-      "title": "P2 Has No Buildings Captured",
+      "title": "P2 has no buildings captured",
       "code": "3201AC14+0000"
     },
     {
@@ -152,92 +152,92 @@
     },
 
     {
-      "title": "Nell Always CO",
+      "title": "Nell always CO",
       "code": "3201ABB9+0000"
     },
     {
-      "title": "Andy Always CO",
+      "title": "Andy always CO",
       "code": "3201ABB9+0001"
     },
     {
-      "title": "Max Always CO",
+      "title": "Max always CO",
       "code": "3201ABB9+0002"
     },
     {
-      "title": "Olaf Always CO",
+      "title": "Olaf always CO",
       "code": "3201ABB9+0003"
     },
     {
-      "title": "Sami Always CO",
+      "title": "Sami always CO",
       "code": "3201ABB9+0004"
     },
     {
-      "title": "Grit Always CO",
+      "title": "Grit always CO",
       "code": "3201ABB9+0005"
     },
     {
-      "title": "Kanbei Always CO",
+      "title": "Kanbei always CO",
       "code": "3201ABB9+0006"
     },
     {
-      "title": "Sonja Always CO",
+      "title": "Sonja always CO",
       "code": "3201ABB9+0007"
     },
     {
-      "title": "Eagle Always CO",
+      "title": "Eagle always CO",
       "code": "3201ABB9+0008"
     },
     {
-      "title": "Drake Always CO",
+      "title": "Drake always CO",
       "code": "3201ABB9+0009"
     },
     {
-      "title": "Sturm Always CO",
+      "title": "Sturm always CO",
       "code": "3201ABB9+000A"
     },
 
     {
-      "title": "Play Against Nell",
+      "title": "Play against Nell",
       "code": "3201AC21+0000"
     },
     {
-      "title": "Play Against Andy",
+      "title": "Play against Andy",
       "code": "3201AC21+0001"
     },
     {
-      "title": "Play Against Max",
+      "title": "Play against Max",
       "code": "3201AC21+0002"
     },
     {
-      "title": "Play Against Olaf",
+      "title": "Play against Olaf",
       "code": "3201AC21+0003"
     },
     {
-      "title": "Play Against Sami",
+      "title": "Play against Sami",
       "code": "3201AC21+0004"
     },
     {
-      "title": "Play Against Grit",
+      "title": "Play against Grit",
       "code": "3201AC21+0005"
     },
     {
-      "title": "Play Against Kanbei",
+      "title": "Play against Kanbei",
       "code": "3201AC21+0006"
     },
     {
-      "title": "Play Against Sonja",
+      "title": "Play against Sonja",
       "code": "3201AC21+0007"
     },
     {
-      "title": "Play Against Eagle",
+      "title": "Play against Eagle",
       "code": "3201AC21+0008"
     },
     {
-      "title": "Play Against Drake",
+      "title": "Play against Drake",
       "code": "3201AC21+0009"
     },
     {
-      "title": "Play Against Sturm",
+      "title": "Play against Sturm",
       "code": "3201AC21+000A"
     }
   ]

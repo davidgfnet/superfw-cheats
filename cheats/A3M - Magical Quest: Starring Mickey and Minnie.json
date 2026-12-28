@@ -11,31 +11,31 @@
       "code": "720008DE+0000 820008DE+0004"
     },
     {
-      "title": "Infinite Health",
+      "title": "Infinite health",
       "code": "320008EA+0004"
     },
     {
-      "title": "Infinite Lives",
+      "title": "Infinite lives",
       "code": "32000985+0009"
     },
     {
-      "title": "Infinite Magic",
+      "title": "Infinite magic",
       "code": "320008F1+0020"
     },
     {
-      "title": "Infinite Water",
+      "title": "Infinite water",
       "code": "320008F3+0020"
     },
     {
-      "title": "999 Coins",
+      "title": "999 coins",
       "code": "820008E4+0999"
     },
     {
-      "title": "Have All Costumes",
+      "title": "Have all costumes",
       "code": "320008FB+0001 820008FC+0101"
     },
     {
-      "title": "Press A For Moon Jump",
+      "title": "Press A for moon jump",
       "code": "D0000020+0001 82000A2A+FFFB"
     }
   ]

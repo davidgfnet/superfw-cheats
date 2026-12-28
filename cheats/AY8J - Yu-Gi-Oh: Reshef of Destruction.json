@@ -45,11 +45,11 @@
       "code": "8201F740+270F"
     },
     {
-      "title": "Walk through walls (Hold R+Direction)",
+      "title": "Walk through walls (hold R+direction)",
       "code": "74000130+02EF E2021DA4+0001 74000130+02DF E2021DA4+FFFF 74000130+027F E2021DA6+0001 74000130+02BF E2021DA6+FFFF"
     },
     {
-      "title": "Press Right+B to activate infinite deck cards mode (In-Game)",
+      "title": "Press Right+B to activate infinite deck cards mode (in-game)",
       "code": "74000130+03ED 8201E9EC+0050"
     },
     {

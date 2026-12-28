@@ -18,7 +18,7 @@
       "code": "33001249+0001"
     },
     {
-      "title": "Fast shoot (No pause between shots)",
+      "title": "Fast shoot (no pause between shots)",
       "code": "3300124E+0000"
     },
     {
@@ -26,11 +26,11 @@
       "code": "83001252+A001"
     },
     {
-      "title": "Super Dash much sooner",
+      "title": "Super dash much sooner",
       "code": "33001253+009D"
     },
     {
-      "title": "Super Dash always charged",
+      "title": "Super dash always charged",
       "code": "330012DC+005F"
     },
     {
@@ -82,7 +82,7 @@
       "code": "83004D2C+02FF 83004D2E+01BE 83004D30+00D3 83004D36+020F 83004D40+0108 83004D44+31E8 83004D46+28A6"
     },
     {
-      "title": "Access Debug-Room",
+      "title": "Access debug-room",
       "code": "3203821D+0007 3203821F+0000"
     }
   ]

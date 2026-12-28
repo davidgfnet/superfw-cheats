@@ -7,23 +7,23 @@
   ],
   "codes": [
     {
-      "title": "Instant Level-Up",
+      "title": "Instant level-up",
       "code": "3202566A+0001"
     },
     {
-      "title": "Max Strength",
+      "title": "Max strength",
       "code": "82025646+270F 82025648+270F"
     },
     {
-      "title": "Max Defense",
+      "title": "Max defense",
       "code": "8202564E+270F 82025650+270F"
     },
     {
-      "title": "Max Intelligence",
+      "title": "Max intelligence",
       "code": "82025656+270F 82025658+270F"
     },
     {
-      "title": "Max Luck",
+      "title": "Max luck",
       "code": "8202565E+270F 82025660+270F"
     },
     {
@@ -35,11 +35,11 @@
       "code": "82025636+270F"
     },
     {
-      "title": "Infinite Hearts",
+      "title": "Infinite hearts",
       "code": "8202563C+270F"
     },
     {
-      "title": "Max Level [999]",
+      "title": "Max level [999]",
       "code": "82025664+03E7"
     },
 
@@ -56,15 +56,15 @@
       "code": "D0000020+0200 320048E0+0007"
     },
     {
-      "title": "Max Stats",
+      "title": "Max stats",
       "code": "42025646+270F 00000004+0008 42025648+270F 00000004+0008"
     },
     {
-      "title": "Max Experience",
+      "title": "Max experience",
       "code": "82025668+E0FF 8202566A+05F5"
     },
     {
-      "title": "Instant Level-Up to max level",
+      "title": "Instant level-up to max level",
       "code": "3202566A+0020"
     },
     {

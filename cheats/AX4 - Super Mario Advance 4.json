@@ -23,11 +23,11 @@
       "code": "33002A6C+0062"
     },
     {
-      "title": "Mario always has 98 Coins",
+      "title": "Mario always has 98 coins",
       "code": "33002C58+0062"
     },
     {
-      "title": "Luigi always has 98 Coins",
+      "title": "Luigi always has 98 coins",
       "code": "33002C83+0062"
     },
     {
@@ -35,19 +35,19 @@
       "code": "74000130+01FF 33003D06+00FF"
     },
     {
-      "title": "P-Meter always Full",
+      "title": "P-meter always full",
       "code": "33003C9F+007F 33003F48+00FF"
     },
     {
-      "title": "Infinite Turns Card Matching Game",
+      "title": "Infinite turns card matching game",
       "code": "33004F08+0001"
     },
     {
-      "title": "Press R For Pow Time",
+      "title": "Press R for pow time",
       "code": "74000130+02FF 33003CF8+00FF"
     },
     {
-      "title": "Infinite Star Power",
+      "title": "Infinite star power",
       "code": "33002C2E+00FF"
     },
     {
@@ -55,15 +55,15 @@
       "code": "33003F64+0035"
     },
     {
-      "title": "Start with 2 of every Power Up",
+      "title": "Start with 2 of every power up",
       "code": "83002C2E+0101 83002C30+0202 83002C32+0303 83002C34+0404 83002C36+0505 83002C38+0606 83002C3A+0707 83002C3C+0808 83002C3E+0909 83002C40+0A0A 83002C42+0B0B 83002C44+0C0C 83002C46+0D0D 83002C48+0E0E 83002C4A+0F0F"
     },
     {
-      "title": "Start With 2 Of Every Power Up (Alternate)",
+      "title": "Start with 2 of every power up (alternate)",
       "code": "43002C2E+0101 0101000F+0002"
     },
     {
-      "title": "Disappear At Level Start",
+      "title": "Disappear at level start",
       "code": "33003F66+0003"
     },
     {
@@ -71,11 +71,11 @@
       "code": "33003F61+0004"
     },
     {
-      "title": "Invincible and Invisible",
+      "title": "Invincible and invisible",
       "code": "33003F64+0007"
     },
     {
-      "title": "Starman Type Invincibility",
+      "title": "Starman type invincibility",
       "code": "33003F65+0005"
     },
     {
@@ -83,23 +83,23 @@
       "code": "33003F69+0007"
     },
     {
-      "title": "Face Forward",
+      "title": "Face forward",
       "code": "33003F6A+000A"
     },
     {
-      "title": "Mario Walks Away",
+      "title": "Mario walks away",
       "code": "33003F6B+0006"
     },
     {
-      "title": "Mario's On A Conveyor Belt",
+      "title": "Mario's on a conveyor belt",
       "code": "33003F6E+000C"
     },
     {
-      "title": "Ducking Jumps",
+      "title": "Ducking jumps",
       "code": "33003F70+000F"
     },
     {
-      "title": "Splash Always On Mario",
+      "title": "Splash always on Mario",
       "code": "33003F75+0001"
     },
     {
@@ -111,15 +111,15 @@
       "code": "33003F78+0007"
     },
     {
-      "title": "Low Jump",
+      "title": "Low jump",
       "code": "33003F79+0009"
     },
     {
-      "title": "Max P Meter (You Can't Fly)",
+      "title": "Max P meter (you can't fly)",
       "code": "33003F7B+000A"
     },
     {
-      "title": "Fly Anytime",
+      "title": "Fly anytime",
       "code": "33003F49+0007"
     },
     {
@@ -131,91 +131,91 @@
       "code": "33003F7E+000C"
     },
     {
-      "title": "No Flash Starman Invincibility",
+      "title": "No flash Starman invincibility",
       "code": "33003F84+0003"
     },
     {
-      "title": "Always Start As Small Mario",
+      "title": "Always start as small Mario",
       "code": "33003F87+0005"
     },
     {
-      "title": "P Meter Won't Charge",
+      "title": "P meter won't charge",
       "code": "33003F91+0002"
     },
     {
-      "title": "Stand Still To Slide Backwards",
+      "title": "Stand still to slide backwards",
       "code": "33003F3C+0001"
     },
     {
-      "title": "No Jump Or Coin Sounds",
+      "title": "No jump or coin sounds",
       "code": "33003F3D+000D"
     },
     {
-      "title": "Auto Right Movement",
+      "title": "Auto right movement",
       "code": "33003F44+000F"
     },
     {
-      "title": "No Jump",
+      "title": "No jump",
       "code": "33003F45+0005"
     },
     {
-      "title": "Flip Mode",
+      "title": "Flip mode",
       "code": "33003F46+0006"
     },
     {
-      "title": "Spin Jump",
+      "title": "Spin jump",
       "code": "33003FA2+000F"
     },
     {
-      "title": "No Enemies Or Goal",
+      "title": "No enemies or goal",
       "code": "83003CF2+000F"
     },
     {
-      "title": "Fall Through The Ground",
+      "title": "Fall through the ground",
       "code": "83003CF4+0003"
     },
     {
-      "title": "Mario Goes Up, Mushrooms Come Down",
+      "title": "Mario goes up, mushrooms come down",
       "code": "83003CFA+0005"
     },
     {
-      "title": "Mario Goes Up, Super Mario World P-Switch Music Plays",
+      "title": "Mario goes up, Super Mario World P-switch music plays",
       "code": "83003CFB+000B"
     },
     {
-      "title": "Press L + Up To Recatch Boomerang (Sometimes Vegetables)",
+      "title": "Press L + Up to recatch boomerang (sometimes vegetables)",
       "code": "74000130+01BF 330046C6+0004"
     },
     {
-      "title": "Hold L To Walk On Air",
+      "title": "Hold L to walk on air",
       "code": "D0000020+0200 33003F5D+0000"
     },
     {
-      "title": "Always Open Blue Toad House",
+      "title": "Always open blue Toad house",
       "code": "330037A0+0054"
     },
     {
-      "title": "Infinite Time To Hold Bricks",
+      "title": "Infinite time to hold bricks",
       "code": "33004284+0064 33004214+0064 330041A4+0064"
     },
     {
-      "title": "Infinite Time To Hold Turtle Shells",
+      "title": "Infinite time to hold turtle shells",
       "code": "330046E4+00BF 33004604+00CC"
     },
     {
-      "title": "Open All Mushroom Levels In World-E",
+      "title": "Open all mushroom levels in World-E",
       "code": "33004FD6+0050"
     },
     {
-      "title": "Infinite 99999 Coins In World-E",
+      "title": "Infinite 99999 coins in World-E",
       "code": "8300399C+869F 3300399E+0001"
     },
     {
-      "title": "Have Maximum Score",
+      "title": "Have maximum score",
       "code": "83003854+423F 33003856+000F"
     },
     {
-      "title": "Get No More Spade Matching Games",
+      "title": "Get no more spade matching games",
       "code": "83002D48+0F00 83002D4A+4042"
     }
   ]

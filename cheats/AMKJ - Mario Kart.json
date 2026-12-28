@@ -5,7 +5,7 @@
   ],
   "codes": [
     {
-      "title": "Always low Time",
+      "title": "Always low time",
       "code": "83006000+0000"
     },
     {
@@ -13,63 +13,63 @@
       "code": "3300000C+0003"
     },
     {
-      "title": "Max Coins",
+      "title": "Max coins",
       "code": "33004090+0063"
     },
     {
-      "title": "Always have single Green Shell",
+      "title": "Always have single green shell",
       "code": "83004092+1000"
     },
     {
-      "title": "Always have triple Green Shell",
+      "title": "Always have triple green shell",
       "code": "83004092+1001"
     },
     {
-      "title": "Always have single Red Shell",
+      "title": "Always have single red shell",
       "code": "83004092+1002"
     },
     {
-      "title": "Always have triple Red Shell",
+      "title": "Always have triple red shell",
       "code": "83004092+1003"
     },
     {
-      "title": "Always have Blue Shell",
+      "title": "Always have blue shell",
       "code": "83004092+1004"
     },
     {
-      "title": "Always have Single Banana",
+      "title": "Always have single banana",
       "code": "83004092+1005"
     },
     {
-      "title": "Always have Triple Banana",
+      "title": "Always have triple banana",
       "code": "83004092+1006"
     },
     {
-      "title": "Always have Single Mushroom",
+      "title": "Always have single mushroom",
       "code": "83004092+1007"
     },
     {
-      "title": "Always have Triple Mushroom",
+      "title": "Always have triple mushroom",
       "code": "83004092+1008"
     },
     {
-      "title": "Always have Star",
+      "title": "Always have star",
       "code": "83004092+100A"
     },
     {
-      "title": "Always have Ghost",
+      "title": "Always have ghost",
       "code": "83004092+100B"
     },
     {
-      "title": "Always have Lightning Bolt",
+      "title": "Always have lightning bolt",
       "code": "83004092+100C"
     },
     {
-      "title": "Can Drive More Places",
+      "title": "Can drive more places",
       "code": "83003F9D+0040"
     },
     {
-      "title": "Always Babomb (Has Mario Portrait)",
+      "title": "Always Babomb (has Mario portrait)",
       "code": "83003F64+0008"
     },
     {

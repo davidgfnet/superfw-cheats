@@ -31,11 +31,11 @@
       "code": "82037F00+0F0F"
     },
     {
-      "title": "Infinite Dash",
+      "title": "Infinite dash",
       "code": "32037E74+00FE"
     },
     {
-      "title": "Rapid Fire",
+      "title": "Rapid fire",
       "code": "32037FAA+0000"
     },
     {
@@ -51,7 +51,7 @@
       "code": "32036BB5+0006"
     },
     {
-      "title": "Multi Jump",
+      "title": "Multi jump",
       "code": "74000130+03FE 82037D50+FD40 74000130+03FE 82037D52+FFFF"
     },
     {

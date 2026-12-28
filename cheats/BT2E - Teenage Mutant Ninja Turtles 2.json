@@ -25,31 +25,31 @@
       "code": "82002DB8+6DB6 82002DBA+010A"
     },
     {
-      "title": "Unlock all courses (Race Mode & Battle Mode)",
+      "title": "Unlock all courses (Race mode & Battle mode)",
       "code": "83003C64+FFFF 83003C66+FFFF 83003C94+FFFF 83003C96+FFFF"
     },
     {
-      "title": "Have all crystals - World 1",
+      "title": "Have all crystals - world 1",
       "code": "83003BF8+1414 83003BFA+140A 83003BFC+140A"
     },
     {
-      "title": "Have all crystals - World 2",
+      "title": "Have all crystals - world 2",
       "code": "83003BFE+0A14 83003C00+0A14 83003C02+1414"
     },
     {
-      "title": "Have all crystals - World 3",
+      "title": "Have all crystals - world 3",
       "code": "83003C04+0A14 83003C06+0A14 83003C08+1414"
     },
     {
-      "title": "Have all crystals - World 4",
+      "title": "Have all crystals - world 4",
       "code": "83003C0A+0A14 83003C0C+0A14 83003C0E+1414"
     },
     {
-      "title": "Have all crystals - World 5",
+      "title": "Have all crystals - world 5",
       "code": "83003C10+0A23 83003C12+0A23 83003C14+0005"
     },
     {
-      "title": "Press Select for Taunt",
+      "title": "Press Select for taunt",
       "code": "74000130+03FB 33000842+00F0"
     },
     {

@@ -43,19 +43,19 @@
       "code": "83001690+03E7"
     },
     {
-      "title": "Have all Cars",
+      "title": "Have all cars",
       "code": "82008C18+FFFF 82008C1A+FFFF"
     },
     {
-      "title": "Have all Cups Open",
+      "title": "Have all cups open",
       "code": "82008C2C+FFFF 82008C28+FFFF"
     },
     {
-      "title": "Have all Grand Prix Races won",
+      "title": "Have all Grand Prix races won",
       "code": "82008C2A+FFFF"
     },
     {
-      "title": "Have all Zero Test classes Open",
+      "title": "Have all Zero Test classes open",
       "code": "32008C48+0004"
     },
     {
@@ -63,7 +63,7 @@
       "code": "42008CAC+FFFF 00000008+0002"
     },
     {
-      "title": "Max Cash in story mode",
+      "title": "Max cash in story mode",
       "code": "42008C38+FFFF 00000004+0002"
     },
     {

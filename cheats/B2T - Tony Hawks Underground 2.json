@@ -19,7 +19,7 @@
       "code": "8200812C+FFFF"
     },
     {
-      "title": "Story mode stages complete / Have all free-style levels",
+      "title": "Story mode stages complete / have all free-style levels",
       "code": "420089E4+0100 02020065+0002"
     },
     {
@@ -27,19 +27,19 @@
       "code": "3200844C+000F"
     },
     {
-      "title": "Infinite time (Tennis Shooter Mini Game)",
+      "title": "Infinite time (Tennis Shooter mini game)",
       "code": "8201DB3C+0E43"
     },
     {
-      "title": "Infinite ammo (Tennis Shooter Mini Game)",
+      "title": "Infinite ammo (Tennis Shooter mini game)",
       "code": "3201DB6C+0063"
     },
     {
-      "title": "Infinite time (Stylin Mini Game)",
+      "title": "Infinite time (Stylin mini game)",
       "code": "820196C8+0E43"
     },
     {
-      "title": "Have 0 misses (Taggin Mini Game)",
+      "title": "Have 0 misses (Taggin mini game)",
       "code": "320152F0+0000"
     }
   ]

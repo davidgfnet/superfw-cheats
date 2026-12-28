@@ -25,7 +25,7 @@
       "code": "330042EC+0003"
     },
     {
-      "title": "No PowerUp - Small Mario",
+      "title": "No PowerUp - small Mario",
       "code": "330042EC+0000"
     },
     {
@@ -33,7 +33,7 @@
       "code": "D0000020+0001 33003F99+00C0"
     },
     {
-      "title": "Get 99 Stars",
+      "title": "Get 99 stars",
       "code": "330042E9+0063"
     }
   ]

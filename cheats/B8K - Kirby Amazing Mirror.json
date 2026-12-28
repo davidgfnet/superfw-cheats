@@ -20,7 +20,7 @@
       "code": "32020FBC+0003"
     },
     {
-      "title": "All Levels/Doors accessed",
+      "title": "All levels/doors accessed",
       "code": "42028CA0+FFFF 0000010D+0002"
     },
     {
@@ -32,23 +32,23 @@
       "code": "32038970+00FF"
     },
     {
-      "title": "Have all spray paint in Collection",
+      "title": "Have all spray paint in collection",
       "code": "82038974+3FFF"
     },
     {
-      "title": "Have Sound Player and all Music/Sounds In Collection",
+      "title": "Have sound player and all music/sounds in collection",
       "code": "82038978+07FF"
     },
     {
-      "title": "Have all Maps in Collection",
+      "title": "Have all maps in collection",
       "code": "8203897C+03FF"
     },
     {
-      "title": "Have all Vitality upgrades in Collection",
+      "title": "Have all vitality upgrades in collection",
       "code": "32038980+0004"
     },
     {
-      "title": "Have all Chests/Switches opened",
+      "title": "Have all chests/switches opened",
       "code": "42038960+FFFF 00000005+0002 3203896A+000F"
     }
   ]

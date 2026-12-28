@@ -25,11 +25,11 @@
       "code": "82008FCE+0000"
     },
     {
-      "title": "Max Rumble meter (P1)",
+      "title": "Max rumble meter (P1)",
       "code": "8200D9CC+0006"
     },
     {
-      "title": "No Rumble meter (P1)",
+      "title": "No rumble meter (P1)",
       "code": "8200D9CC+0000"
     },
     {
@@ -37,11 +37,11 @@
       "code": "8200B51E+0000"
     },
     {
-      "title": "Max Rumble meter (P2/CPU)",
+      "title": "Max rumble meter (P2/CPU)",
       "code": "8200DA08+0006"
     },
     {
-      "title": "No Rumble meter (P2/CPU)",
+      "title": "No rumble meter (P2/CPU)",
       "code": "8200DA08+0000"
     },
     {

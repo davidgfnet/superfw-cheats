@@ -27,27 +27,27 @@
       "code": "33001A84+0063"
     },
     {
-      "title": "Press Select+Up for Spread",
+      "title": "Press Select+Up for spread",
       "code": "74000130+03BB 33002CA8+0001"
     },
     {
-      "title": "Press Select+Down for C Missiles",
+      "title": "Press Select+Down for C missiles",
       "code": "74000130+037B 33002CA8+0002"
     },
     {
-      "title": "Press Select+Left for Homing Missiles",
+      "title": "Press Select+Left for homing missiles",
       "code": "74000130+03DB 33002CA8+0003"
     },
     {
-      "title": "Press Select+Right for Flamethrower",
+      "title": "Press Select+Right for flamethrower",
       "code": "74000130+03EB 33002CA8+0004"
     },
     {
-      "title": "Press Select+L Trigger for Laser",
+      "title": "Press Select+L trigger for laser",
       "code": "74000130+01FB 33002CA8+0005"
     },
     {
-      "title": "Press Select+R Trigger for Tank Missile",
+      "title": "Press Select+R trigger for tank missile",
       "code": "74000130+02FB 33002CA8+0006"
     }
   ]

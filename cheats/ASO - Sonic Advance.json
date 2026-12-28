@@ -8,7 +8,7 @@
   ],
   "codes": [
     {
-      "title": "Get Best Time For The End Of A Zone",
+      "title": "Get best time for the end of a zone",
       "code": "83005034+0001"
     },
     {
@@ -16,11 +16,11 @@
       "code": "83004FEC+03E7"
     },
     {
-      "title": "Infinite Lives",
+      "title": "Infinite lives",
       "code": "33005024+000A"
     },
     {
-      "title": "Quick Score Gain",
+      "title": "Quick score gain",
       "code": "83005030+FFFF"
     },
     {
@@ -28,7 +28,7 @@
       "code": "83005030+967F 83005032+0098"
     },
     {
-      "title": "Max rings (Special stage)",
+      "title": "Max rings (special stage)",
       "code": "33005078+00FF"
     },
     {
@@ -36,11 +36,11 @@
       "code": "3300517C+007F"
     },
     {
-      "title": "Normal Shield Effects",
+      "title": "Normal shield effects",
       "code": "33005A46+0001"
     },
     {
-      "title": "Lightning Shield Effects",
+      "title": "Lightning shield effects",
       "code": "33005A46+0008"
     },
     {

@@ -29,11 +29,11 @@
       "code": "33003658+00FF"
     },
     {
-      "title": "Quick Exp. gain",
+      "title": "Quick exp. gain",
       "code": "33003646+00FF"
     },
     {
-      "title": "Hyper Mode",
+      "title": "Hyper mode",
       "code": "330039A4+0000"
     },
     {
@@ -41,7 +41,7 @@
       "code": "3300470F+00FF"
     },
     {
-      "title": "50,000 Gems",
+      "title": "50,000 gems",
       "code": "8300364C+C350"
     }
   ]

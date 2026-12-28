@@ -27,7 +27,7 @@
       "code": "3200234D+00A0"
     },
     {
-      "title": "Max Unlimited health",
+      "title": "Max unlimited health",
       "code": "8200234C+A0A0"
     },
     {
@@ -67,7 +67,7 @@
       "code": "3200232A+0001"
     },
     {
-      "title": "Have Lamp",
+      "title": "Have lamp",
       "code": "3200232C+0001"
     },
     {
@@ -75,7 +75,7 @@
       "code": "3200232D+0001"
     },
     {
-      "title": "Have Flute",
+      "title": "Have flute",
       "code": "3200232E+0002"
     },
     {
@@ -87,7 +87,7 @@
       "code": "32002330+0001"
     },
     {
-      "title": "Have Shovel",
+      "title": "Have shovel",
       "code": "32002332+0001"
     },
     {
@@ -151,11 +151,11 @@
       "code": "74000130+037B 83002C40+0000"
     },
     {
-      "title": "Press L+R+Up for Dig-Mode on",
+      "title": "Press L+R+Up for dig-mode on",
       "code": "74000130+00BF 33003AC4+0001"
     },
     {
-      "title": "Press L+R+Down for Dig-Mode off",
+      "title": "Press L+R+Down for dig-mode off",
       "code": "74000130+007F 33003AC4+0000"
     }
   ]

@@ -5,7 +5,7 @@
   ],
   "codes": [
     {
-      "title": "Max Exp",
+      "title": "Max exp",
       "code": "83003D78+967F 83003D7A+0098"
     },
     {
@@ -17,11 +17,11 @@
       "code": "83003CD0+270F"
     },
     {
-      "title": "Infinite Spirit points",
+      "title": "Infinite spirit points",
       "code": "83003D7E+03E7"
     },
     {
-      "title": "Max Spirit points",
+      "title": "Max spirit points",
       "code": "83003CD2+03E7"
     },
     {
@@ -33,23 +33,23 @@
       "code": "83003D86+FFFF"
     },
     {
-      "title": "Infinite Skill points",
+      "title": "Infinite skill points",
       "code": "33003D9E+0063"
     },
     {
-      "title": "Infinite Stats points",
+      "title": "Infinite stats points",
       "code": "33003D9D+0063"
     },
     {
-      "title": "Max Melee armor",
+      "title": "Max melee armor",
       "code": "83003CBE+03E7"
     },
     {
-      "title": "Max Missile armor",
+      "title": "Max missile armor",
       "code": "83003CC0+03E7"
     },
     {
-      "title": "Max Healing herbs",
+      "title": "Max healing herbs",
       "code": "33003DAA+0099"
     },
     {
@@ -61,11 +61,11 @@
       "code": "33003DA8+0007"
     },
     {
-      "title": "Have all Runes",
+      "title": "Have all runes",
       "code": "83003D8E+FFFF"
     },
     {
-      "title": "Have all Artifacts",
+      "title": "Have all artifacts",
       "code": "33005823+00FF"
     },
     {

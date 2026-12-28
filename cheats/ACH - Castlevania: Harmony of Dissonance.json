@@ -7,15 +7,15 @@
   ],
   "codes": [
     {
-      "title": "Start with 99 Mill",
+      "title": "Start with 99 mill",
       "code": "7201879E+0000 8201879C+E0FF 7201879E+0000 8201879E+05F5"
     },
     {
-      "title": "Quick Level-Up",
+      "title": "Quick level-up",
       "code": "3201879A+000F"
     },
     {
-      "title": "Super-Jump",
+      "title": "Super-jump",
       "code": "D0000020+0001 3200046D+0000"
     },
     {
